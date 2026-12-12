@@ -1,0 +1,18 @@
+{
+ "ext_ne": {"title": "P13/P14 - exterior 3/4 from the north-east at mid height", "sub": "aisle buttresses, pinnacles and the row of flyers against the clerestory",
+  "eye": [8, 38, 22], "at": [-12, 10, 16], "fov": 46, "clay": true, "shadow": 45, "sunTarget": [-12, 10, 12], "sunDir": [10, 16, 18]},
+ "ext_ne_low": {"title": "P13/P14 - north flank, three bays, from the north-east below", "sub": "stepped buttress faces, saint niches, gargoyle seats, flyers",
+  "eye": [-30, 30, 9], "at": [-14, 12, 12], "fov": 44, "clay": true, "shadow": 45, "sunTarget": [-14, 10, 10], "sunDir": [6, 16, 16]},
+ "side_elev": {"title": "P13/P14 - side elevation looking west through the x=-14 bay (clipped at x=-13.6)", "sub": "buttress - flyer - clerestory strip profile, aisle lean-to line",
+  "eye": [60, 0, 14], "at": [-14, 0, 14], "ortho": 30, "clay": true, "shadow": 45, "clip": {"n": [-1, 0, 0], "c": -13.6}, "sunTarget": [-14, 5, 12], "sunDir": [10, 10, 16], "far": 300},
+ "head_close": {"title": "P14 - close-up of a flyer head landing on the clerestory strip (x=-14)", "sub": "coping, crockets, quatrefoil web, soffit, strip face y=6.3",
+  "eye": [-10, 17, 22], "at": [-14, 8, 20], "fov": 36, "clay": true, "shadow": 20, "sunTarget": [-14, 8, 20], "sunDir": [8, 12, 16]},
+ "tail_close": {"title": "P13/P14 - buttress head with flyer tail, pinnacle and gargoyle seat", "sub": "tail bonds into the buttress head below the pinnacle",
+  "eye": [-9, 20, 18], "at": [-14, 13, 15], "fov": 40, "clay": true, "shadow": 20, "sunTarget": [-14, 13, 15], "sunDir": [8, 12, 16]},
+ "apse_east": {"title": "P14 - radial apse flyers from the east above", "sub": "four radial flyers from P20 buttress heads to the apse strips",
+  "eye": [58, -14, 34], "at": [26, 0, 16], "fov": 46, "clay": true, "shadow": 40, "sunTarget": [28, 0, 12], "sunDir": [12, -10, 16]},
+ "apse_top": {"title": "P14 - apse flyers, plan (ortho, top)", "sub": "radial frames at -54, -18, 18, 54 deg",
+  "eye": [26, 0, 120], "at": [26, 0, 0], "ortho": 26, "clay": true, "shadow": 40, "sunTarget": [26, 0, 12], "sunDir": [12, -10, 16], "far": 300},
+ "buttress_elev": {"title": "P13 - north elevation (ortho) of three buttresses", "sub": "set-offs, panels, niches, gargoyle seats, pinnacles",
+  "eye": [-14, 80, 12], "at": [-14, 12, 12], "ortho": 26, "clay": true, "shadow": 40, "sunTarget": [-14, 12, 12], "sunDir": [8, 16, 12], "far": 300}
+}
