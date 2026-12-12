@@ -1,0 +1,283 @@
+{
+ "persp34": {
+  "title": "P06+P07 piers - 3/4 perspective from south-west (with floor + pool)",
+  "sub": "10 nave/choir piers, 4 apse columns, 4 crossing piers; vault shafts to z 19.0",
+  "eye": [
+   -34,
+   -30,
+   26
+  ],
+  "at": [
+   8,
+   0,
+   8
+  ],
+  "fov": 42,
+  "shadow": 45,
+  "sunDir": [
+   -10,
+   -14,
+   24
+  ],
+  "sunTarget": [
+   5,
+   0,
+   0
+  ],
+  "far": 300
+ },
+ "elev": {
+  "title": "P06 piers - orthographic elevation of the south arcade line y=-5 (looking north)",
+  "sub": "capitals at 6.0 / 7.6 / 19.0, shaft rings; crossing piers at x 0 and 10",
+  "eye": [
+   0,
+   -60,
+   10
+  ],
+  "at": [
+   0,
+   0,
+   10
+  ],
+  "ortho": 24,
+  "far": 200,
+  "shadow": 40,
+  "sunDir": [
+   -4,
+   -10,
+   8
+  ],
+  "sunTarget": [
+   0,
+   -5,
+   8
+  ]
+ },
+ "crossing": {
+  "title": "P07 crossing piers + pool (ortho, top)",
+  "sub": "pool af 5.0 at (5,0) between piers at (0,+-5), (10,+-5); clearance >= 1.0 m (actual 3.0 m)",
+  "eye": [
+   5,
+   0,
+   60
+  ],
+  "at": [
+   5,
+   0,
+   0
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "ortho": 24,
+  "shadow": 18,
+  "sunDir": [
+   -3,
+   -5,
+   30
+  ],
+  "sunTarget": [
+   5,
+   0,
+   0
+  ]
+ },
+ "interior": {
+  "title": "P06/P07 interior view down the nave toward the crossing, floor and pool",
+  "sub": "eye height 1.7 m on the nave axis",
+  "eye": [
+   -30,
+   0,
+   1.7
+  ],
+  "at": [
+   5,
+   0,
+   6
+  ],
+  "fov": 55,
+  "shadow": 40,
+  "sunDir": [
+   -6,
+   -4,
+   16
+  ],
+  "sunTarget": [
+   -10,
+   0,
+   5
+  ],
+  "far": 200
+ },
+ "section": {
+  "title": "P06/P07 piers - section (clip z>12 removed), 3/4 from above",
+  "sub": "base, shafts, capital bands at 6.0 and aisle capitals 7.6",
+  "eye": [
+   -24,
+   -20,
+   22
+  ],
+  "at": [
+   -9,
+   0,
+   3
+  ],
+  "fov": 40,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 12
+  },
+  "shadow": 30,
+  "sunDir": [
+   -6,
+   -10,
+   18
+  ],
+  "sunTarget": [
+   -10,
+   0,
+   4
+  ]
+ },
+ "cap6": {
+  "title": "P06 close-up: capital band at 6.0 and aisle capital 7.6 with corbel seat",
+  "sub": "foliage band, abacus af 2.2 for a 1.0 m wall arch; seat ledge z 6.4-6.52",
+  "eye": [
+   -17.5,
+   -9.5,
+   6.2
+  ],
+  "at": [
+   -14,
+   -5.0,
+   6.8
+  ],
+  "fov": 40,
+  "shadow": 12,
+  "sunDir": [
+   -6,
+   -10,
+   10
+  ],
+  "sunTarget": [
+   -14,
+   -5,
+   6
+  ]
+ },
+ "cap19": {
+  "title": "P06 close-up: vault capital at z 19.0",
+  "sub": "three vaulting shafts, rings, foliage band, abacus top at 19.0",
+  "eye": [
+   -10,
+   -1.5,
+   19.8
+  ],
+  "at": [
+   -14,
+   -4.2,
+   18.2
+  ],
+  "fov": 40,
+  "shadow": 12,
+  "sunDir": [
+   -6,
+   -4,
+   12
+  ],
+  "sunTarget": [
+   -14,
+   -4,
+   18
+  ]
+ },
+ "base": {
+  "title": "P06 close-up: plinth, attic base and shaft cluster",
+  "sub": "octagonal plinth, torus mouldings, 16-sided core + 8 shafts",
+  "eye": [
+   -11,
+   -8.5,
+   1.6
+  ],
+  "at": [
+   -14,
+   -5,
+   0.9
+  ],
+  "fov": 40,
+  "shadow": 10,
+  "sunDir": [
+   -4,
+   -8,
+   8
+  ],
+  "sunTarget": [
+   -14,
+   -5,
+   1
+  ]
+ },
+ "crossing_cap": {
+  "title": "P07 close-up: crossing pier capital band and vault capital",
+  "sub": "core + 12 shafts, big crossing shaft, quadrant core to 19.0",
+  "eye": [
+   6.5,
+   -2.0,
+   9.5
+  ],
+  "at": [
+   0.6,
+   4.4,
+   12.5
+  ],
+  "fov": 50,
+  "shadow": 20,
+  "sunDir": [
+   -4,
+   -8,
+   14
+  ],
+  "sunTarget": [
+   1,
+   4,
+   10
+  ]
+ },
+ "apse": {
+  "title": "P06 apse ring columns (ortho, top) with floor",
+  "sub": "4 slender columns R=5 around (24,0)",
+  "eye": [
+   28,
+   0,
+   60
+  ],
+  "at": [
+   28,
+   0,
+   0
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "ortho": 22,
+  "shadow": 20,
+  "sunDir": [
+   -3,
+   -5,
+   30
+  ],
+  "sunTarget": [
+   28,
+   0,
+   0
+  ]
+ }
+}

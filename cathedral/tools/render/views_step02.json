@@ -1,0 +1,196 @@
+{
+ "persp34": {
+  "title": "P01 floor slab - 3/4 perspective from south-west",
+  "sub": "footprint: tower bay, nave+aisles, crossing+transept, choir, apse, 5 chapels; pool cut at (5,0)",
+  "eye": [
+   -48,
+   -40,
+   34
+  ],
+  "at": [
+   2,
+   0,
+   0
+  ],
+  "fov": 40,
+  "shadow": 48,
+  "sunDir": [
+   -10,
+   -14,
+   24
+  ],
+  "sunTarget": [
+   0,
+   0,
+   0
+  ]
+ },
+ "plan": {
+  "title": "P01 floor slab - plan (ortho, top)",
+  "sub": "courses along the nave axis, tomb row x -26..-2, pool cut af 5.0 at (5,0)",
+  "eye": [
+   2,
+   0,
+   80
+  ],
+  "at": [
+   2,
+   0,
+   0
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "ortho": 50,
+  "shadow": 48,
+  "sunDir": [
+   -4,
+   -6,
+   30
+  ],
+  "sunTarget": [
+   2,
+   0,
+   0
+  ]
+ },
+ "nave": {
+  "title": "P01 floor slab - nave looking east, tomb row",
+  "sub": "incised slabs on the centre line, worn flags, grooved joints",
+  "eye": [
+   -34,
+   0.3,
+   1.7
+  ],
+  "at": [
+   -8,
+   0,
+   0
+  ],
+  "fov": 42,
+  "shadow": 30,
+  "sunDir": [
+   -8,
+   -5,
+   10
+  ],
+  "sunTarget": [
+   -14,
+   0,
+   0
+  ]
+ },
+ "tombs": {
+  "title": "P01 floor slab - close-up: incised tomb slabs",
+  "sub": "cross + border grooves, V-joints, sunk and tilted stones",
+  "eye": [
+   -20,
+   -3.2,
+   2.2
+  ],
+  "at": [
+   -19,
+   0,
+   0
+  ],
+  "fov": 42,
+  "shadow": 10,
+  "sunDir": [
+   -5,
+   -7,
+   6
+  ],
+  "sunTarget": [
+   -19,
+   0,
+   0
+  ]
+ },
+ "pool_joint": {
+  "title": "P01 floor slab - close-up: pool cut meets pool rim",
+  "sub": "slab cut at af 5.0 touches rim outer face; plinth laps 0.06 onto the floor",
+  "eye": [
+   0.8,
+   -3.8,
+   1.2
+  ],
+  "at": [
+   3.2,
+   -1.6,
+   0
+  ],
+  "fov": 42,
+  "clay": false,
+  "shadow": 10,
+  "sunDir": [
+   -5,
+   -7,
+   6
+  ],
+  "sunTarget": [
+   3.2,
+   -1.5,
+   0
+  ],
+  "hide": []
+ },
+ "apse": {
+  "title": "P01 floor slab - apse and chapel floors (ortho, top)",
+  "sub": "half-decagon ring + 5 chapels; chapel floors start at r 9.8 (no gap at the thresholds)",
+  "eye": [
+   30,
+   0,
+   60
+  ],
+  "at": [
+   30,
+   0,
+   0
+  ],
+  "up": [
+   0,
+   1,
+   0
+  ],
+  "ortho": 34,
+  "shadow": 30,
+  "sunDir": [
+   -4,
+   -6,
+   30
+  ],
+  "sunTarget": [
+   30,
+   0,
+   0
+  ]
+ },
+ "edge": {
+  "title": "P01 floor slab - close-up: slab edge and joint detail at the aisle wall line",
+  "sub": "flat cut edge z -0.5..0, V joints, sunk/tilted stones",
+  "eye": [
+   -27,
+   -14.5,
+   1.6
+  ],
+  "at": [
+   -27.5,
+   -10.5,
+   -0.15
+  ],
+  "fov": 45,
+  "shadow": 10,
+  "sunDir": [
+   -5,
+   -9,
+   7
+  ],
+  "sunTarget": [
+   -27,
+   -10.5,
+   0
+  ]
+ }
+}

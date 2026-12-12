@@ -1,0 +1,5 @@
+{
+ "p15_west_elev": {"title":"P15 west wall exterior elevation (ortho, looking east)","eye":[-40,15,15],"at":[0,15,15],"ortho":36,"clay":true,"shadow":30,"sunTarget":[0,15,14],"sunDir":[-10,-8,10]},
+ "p15_persp_nw": {"title":"P15 NW 3/4","eye":[-22,2,24],"at":[0,15,15],"fov":45,"clay":true,"shadow":30,"sunTarget":[0,13,14],"sunDir":[-10,-8,10]},
+ "p15_int": {"title":"P15 interior, east wall from transept centre (clip)","eye":[2.5,8,6],"at":[10,16,13],"fov":60,"clay":true,"clip":{"n":[0,0,-1],"c":29},"shadow":25,"sunTarget":[5,13,10],"sunDir":[-6,-9,14]}
+}

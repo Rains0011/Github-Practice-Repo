@@ -1,0 +1,90 @@
+[
+ {
+  "family": "W_transept_side",
+  "center": [
+   0.0,
+   17.0
+  ],
+  "u_axis": [
+   0.0,
+   1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 4.0,
+  "sill": 3.0,
+  "spring": 21.0,
+  "apex": 25.0,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.7
+ },
+ {
+  "family": "W_transept_side",
+  "center": [
+   10.0,
+   17.0
+  ],
+  "u_axis": [
+   0.0,
+   1.0
+  ],
+  "normal": [
+   1.0,
+   0.0
+  ],
+  "width": 4.0,
+  "sill": 3.0,
+  "spring": 21.0,
+  "apex": 25.0,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.7
+ },
+ {
+  "family": "W_transept_side",
+  "center": [
+   0.0,
+   -17.0
+  ],
+  "u_axis": [
+   0.0,
+   1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 4.0,
+  "sill": 3.0,
+  "spring": 21.0,
+  "apex": 25.0,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.7
+ },
+ {
+  "family": "W_transept_side",
+  "center": [
+   10.0,
+   -17.0
+  ],
+  "u_axis": [
+   0.0,
+   1.0
+  ],
+  "normal": [
+   1.0,
+   0.0
+  ],
+  "width": 4.0,
+  "sill": 3.0,
+  "spring": 21.0,
+  "apex": 25.0,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.7
+ }
+]
