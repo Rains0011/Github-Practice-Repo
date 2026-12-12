@@ -1,0 +1,442 @@
+[
+ {
+  "family": "W_apse",
+  "center": [
+   25.4695,
+   -4.5225
+  ],
+  "u_axis": [
+   0.95106,
+   0.30902
+  ],
+  "normal": [
+   0.30902,
+   -0.95106
+  ],
+  "width": 2.4,
+  "sill": 14.5,
+  "spring": 23.3,
+  "apex": 25.5,
+  "depth": 0.9511,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_apse",
+  "center": [
+   27.8471,
+   -2.7951
+  ],
+  "u_axis": [
+   0.58779,
+   0.80902
+  ],
+  "normal": [
+   0.80902,
+   -0.58779
+  ],
+  "width": 2.4,
+  "sill": 14.5,
+  "spring": 23.3,
+  "apex": 25.5,
+  "depth": 0.9511,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_apse",
+  "center": [
+   28.7553,
+   0.0
+  ],
+  "u_axis": [
+   -0.0,
+   1.0
+  ],
+  "normal": [
+   1.0,
+   0.0
+  ],
+  "width": 2.4,
+  "sill": 14.5,
+  "spring": 23.3,
+  "apex": 25.5,
+  "depth": 0.9511,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_apse",
+  "center": [
+   27.8471,
+   2.7951
+  ],
+  "u_axis": [
+   -0.58779,
+   0.80902
+  ],
+  "normal": [
+   0.80902,
+   0.58779
+  ],
+  "width": 2.4,
+  "sill": 14.5,
+  "spring": 23.3,
+  "apex": 25.5,
+  "depth": 0.9511,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_apse",
+  "center": [
+   25.4695,
+   4.5225
+  ],
+  "u_axis": [
+   -0.95106,
+   0.30902
+  ],
+  "normal": [
+   0.30902,
+   0.95106
+  ],
+  "width": 2.4,
+  "sill": 14.5,
+  "spring": 23.3,
+  "apex": 25.5,
+  "depth": 0.9511,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   26.9765,
+   -14.7177
+  ],
+  "u_axis": [
+   0.89101,
+   -0.45399
+  ],
+  "normal": [
+   -0.45399,
+   -0.89101
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   28.8207,
+   -14.8365
+  ],
+  "u_axis": [
+   0.95106,
+   0.30902
+  ],
+  "normal": [
+   0.30902,
+   -0.95106
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   30.2428,
+   -13.6564
+  ],
+  "u_axis": [
+   0.45399,
+   0.89101
+  ],
+  "normal": [
+   0.89101,
+   -0.45399
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   35.0589,
+   -10.1573
+  ],
+  "u_axis": [
+   0.98769,
+   0.15643
+  ],
+  "normal": [
+   0.15643,
+   -0.98769
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   36.6207,
+   -9.1694
+  ],
+  "u_axis": [
+   0.58779,
+   0.80902
+  ],
+  "normal": [
+   0.80902,
+   -0.58779
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   37.0776,
+   -7.3789
+  ],
+  "u_axis": [
+   -0.15643,
+   0.98769
+  ],
+  "normal": [
+   0.98769,
+   0.15643
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   38.9172,
+   -1.7172
+  ],
+  "u_axis": [
+   0.70711,
+   0.70711
+  ],
+  "normal": [
+   0.70711,
+   -0.70711
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   39.6,
+   0.0
+  ],
+  "u_axis": [
+   0.0,
+   1.0
+  ],
+  "normal": [
+   1.0,
+   0.0
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   38.9172,
+   1.7172
+  ],
+  "u_axis": [
+   -0.70711,
+   0.70711
+  ],
+  "normal": [
+   0.70711,
+   0.70711
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   37.0776,
+   7.3789
+  ],
+  "u_axis": [
+   0.15643,
+   0.98769
+  ],
+  "normal": [
+   0.98769,
+   -0.15643
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   36.6207,
+   9.1694
+  ],
+  "u_axis": [
+   -0.58779,
+   0.80902
+  ],
+  "normal": [
+   0.80902,
+   0.58779
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   35.0589,
+   10.1573
+  ],
+  "u_axis": [
+   -0.98769,
+   0.15643
+  ],
+  "normal": [
+   0.15643,
+   0.98769
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   30.2428,
+   13.6564
+  ],
+  "u_axis": [
+   -0.45399,
+   0.89101
+  ],
+  "normal": [
+   0.89101,
+   0.45399
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   28.8207,
+   14.8365
+  ],
+  "u_axis": [
+   -0.95106,
+   0.30902
+  ],
+  "normal": [
+   0.30902,
+   0.95106
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ },
+ {
+  "family": "W_chapel",
+  "center": [
+   26.9765,
+   14.7177
+  ],
+  "u_axis": [
+   -0.89101,
+   -0.45399
+  ],
+  "normal": [
+   -0.45399,
+   0.89101
+  ],
+  "width": 1.8,
+  "sill": 3.0,
+  "spring": 8.2,
+  "apex": 10.0,
+  "depth": 0.8,
+  "lights": 2,
+  "splay_inside": 0.12
+ }
+]

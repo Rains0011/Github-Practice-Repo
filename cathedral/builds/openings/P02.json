@@ -1,0 +1,138 @@
+[
+ {
+  "family": "W_tower",
+  "center": [
+   -37.0,
+   9.5
+  ],
+  "u_axis": [
+   0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 3.0,
+  "sill": 22.0,
+  "spring": 29.8,
+  "apex": 33.0,
+  "depth": 2.0,
+  "lights": 2,
+  "splay_inside": 0.5,
+  "tower": "N"
+ },
+ {
+  "family": "W_tower",
+  "center": [
+   -33.0,
+   13.5
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.0,
+  "sill": 22.0,
+  "spring": 29.8,
+  "apex": 33.0,
+  "depth": 2.0,
+  "lights": 2,
+  "splay_inside": 0.5,
+  "tower": "N"
+ },
+ {
+  "family": "W_tower",
+  "center": [
+   -37.0,
+   -9.5
+  ],
+  "u_axis": [
+   0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   -0.0
+  ],
+  "width": 3.0,
+  "sill": 22.0,
+  "spring": 29.8,
+  "apex": 33.0,
+  "depth": 2.0,
+  "lights": 2,
+  "splay_inside": 0.5,
+  "tower": "S"
+ },
+ {
+  "family": "W_tower",
+  "center": [
+   -33.0,
+   -13.5
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.0,
+  "sill": 22.0,
+  "spring": 29.8,
+  "apex": 33.0,
+  "depth": 2.0,
+  "lights": 2,
+  "splay_inside": 0.5,
+  "tower": "S"
+ },
+ {
+  "family": "D_side",
+  "center": [
+   -37.0,
+   9.5
+  ],
+  "u_axis": [
+   0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 3.2,
+  "sill": 0.0,
+  "spring": 5.0,
+  "apex": 8.0,
+  "depth": 2.0,
+  "splay_outside": 0.6,
+  "orders": 3
+ },
+ {
+  "family": "D_side",
+  "center": [
+   -37.0,
+   -9.5
+  ],
+  "u_axis": [
+   0.0,
+   1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 3.2,
+  "sill": 0.0,
+  "spring": 5.0,
+  "apex": 8.0,
+  "depth": 2.0,
+  "splay_outside": 0.6,
+  "orders": 3
+ }
+]

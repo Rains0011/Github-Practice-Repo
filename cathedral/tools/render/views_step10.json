@@ -1,0 +1,8 @@
+{
+ "west_elev": {"title":"P05 + P02 - west elevation (ortho)","sub":"clay; hero facade","eye":[-90,0,22],"at":[-34,0,22],"ortho":46,"clay":true,"shadow":45,"sunTarget":[-36,0,20],"sunDir":[-12,-9,14]},
+ "persp_sw_low": {"title":"West facade 3/4 from south-west, eye level","sub":"clay","eye":[-58,-22,2.2],"at":[-37,-1,24],"fov":60,"clay":true,"shadow":45,"sunTarget":[-36,0,20],"sunDir":[-12,-14,14]},
+ "main_portal": {"title":"P05 - main portal close-up","sub":"clay","eye":[-50,5,3.0],"at":[-38.5,0,7],"fov":55,"clay":true,"shadow":25,"sunTarget":[-38,0,7],"sunDir":[-12,-6,12]},
+ "pinnacle_cluster": {"title":"P05/P02 - pinnacle cluster at the gable foot","sub":"clay","eye":[-46,-3,34],"at":[-37.5,3,33],"fov":50,"clay":true,"shadow":30,"sunTarget":[-37,3,32],"sunDir":[-12,-8,14]},
+ "int_west": {"title":"Interior looking west from the nave (clip)","sub":"clay, section","eye":[-12,0,3.5],"at":[-36,0,12],"fov":65,"clay":true,"clip":{"n":[0,0,-1],"c":30},"shadow":30,"sunTarget":[-30,0,10],"sunDir":[-6,-3,16]},
+ "joint": {"title":"P02/P05 joint - tower buttress meets canopy","sub":"clay","eye":[-50,0,14],"at":[-39,4.5,9],"fov":55,"clay":true,"shadow":25,"sunTarget":[-39,3,9],"sunDir":[-12,-8,12]}
+}

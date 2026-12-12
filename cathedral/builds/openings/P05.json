@@ -1,0 +1,53 @@
+[
+ {
+  "family": "D_main",
+  "center": [
+   -37.0,
+   0.0
+  ],
+  "u_axis": [
+   0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 5.0,
+  "sill": 0.0,
+  "spring": 6.0,
+  "apex": 10.5,
+  "depth": 2.0,
+  "canopy_depth": 1.0,
+  "splay_depth": 2.0,
+  "orders": 5,
+  "trumeau": true,
+  "lintel_z": [
+   4.3,
+   4.8
+  ],
+  "door_leaves": 2
+ },
+ {
+  "family": "W_west",
+  "center": [
+   -37.0,
+   0.0
+  ],
+  "u_axis": [
+   0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 6.5,
+  "sill": 14.0,
+  "spring": 22.4,
+  "apex": 28.0,
+  "depth": 2.0,
+  "lights": 6,
+  "splay_inside": 0.6
+ }
+]

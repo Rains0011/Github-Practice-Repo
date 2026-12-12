@@ -1,0 +1,167 @@
+[
+ {
+  "name": "P05_saint_jamb_N1",
+  "kind": "saint",
+  "pos": [
+   -37.2,
+   2.65,
+   1.05
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.1
+ },
+ {
+  "name": "P05_saint_jamb_N3",
+  "kind": "saint",
+  "pos": [
+   -37.95,
+   3.05,
+   1.05
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.1
+ },
+ {
+  "name": "P05_saint_jamb_N5",
+  "kind": "saint",
+  "pos": [
+   -38.7,
+   3.45,
+   1.05
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.1
+ },
+ {
+  "name": "P05_saint_jamb_S1",
+  "kind": "saint",
+  "pos": [
+   -37.2,
+   -2.65,
+   1.05
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.1
+ },
+ {
+  "name": "P05_saint_jamb_S3",
+  "kind": "saint",
+  "pos": [
+   -37.95,
+   -3.05,
+   1.05
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.1
+ },
+ {
+  "name": "P05_saint_jamb_S5",
+  "kind": "saint",
+  "pos": [
+   -38.7,
+   -3.45,
+   1.05
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.1
+ },
+ {
+  "name": "P05_saint_trumeau",
+  "kind": "saint",
+  "pos": [
+   -37.28,
+   0.0,
+   1.15
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 2.0
+ },
+ {
+  "name": "P05_gargoyle_wimperg_S",
+  "kind": "gargoyle",
+  "pos": [
+   -39.12,
+   -3.85,
+   12.45
+  ],
+  "facing": [
+   -1.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.9
+ },
+ {
+  "name": "P05_gargoyle_wimperg_N",
+  "kind": "gargoyle",
+  "pos": [
+   -39.12,
+   3.85,
+   12.45
+  ],
+  "facing": [
+   -1.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.9
+ },
+ {
+  "name": "P05_angel_gable_S",
+  "kind": "angel",
+  "pos": [
+   -37.0,
+   -3.95,
+   32.57
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P05_angel_gable_N",
+  "kind": "angel",
+  "pos": [
+   -37.0,
+   3.95,
+   32.57
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.1
+ }
+]

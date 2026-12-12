@@ -1,0 +1,199 @@
+{
+ "west_elev": {
+  "title": "P02 west tower bases - west elevation (ortho)",
+  "sub": "clay; hero facade",
+  "eye": [
+   -90,
+   0,
+   26
+  ],
+  "at": [
+   -33,
+   0,
+   26
+  ],
+  "ortho": 50,
+  "clay": true,
+  "shadow": 45,
+  "sunTarget": [
+   -36,
+   0,
+   22
+  ],
+  "sunDir": [
+   -12,
+   -9,
+   14
+  ]
+ },
+ "persp_sw_low": {
+  "title": "P02 - 3/4 from south-west, eye level",
+  "sub": "clay",
+  "eye": [
+   -62,
+   -30,
+   2.5
+  ],
+  "at": [
+   -36,
+   -6,
+   26
+  ],
+  "fov": 58,
+  "clay": true,
+  "shadow": 45,
+  "sunTarget": [
+   -36,
+   0,
+   22
+  ],
+  "sunDir": [
+   -12,
+   -14,
+   14
+  ]
+ },
+ "buttress_pinn": {
+  "title": "P02 - buttress pinnacle cluster, NW corner",
+  "sub": "clay",
+  "eye": [
+   -50,
+   22,
+   41
+  ],
+  "at": [
+   -38.5,
+   14.5,
+   42
+  ],
+  "fov": 42,
+  "clay": true,
+  "shadow": 30,
+  "sunTarget": [
+   -38,
+   13,
+   42
+  ],
+  "sunDir": [
+   -10,
+   10,
+   14
+  ]
+ },
+ "side_portal": {
+  "title": "P02 - north side portal",
+  "sub": "clay",
+  "eye": [
+   -47,
+   9.5,
+   4
+  ],
+  "at": [
+   -38,
+   9.5,
+   6
+  ],
+  "fov": 55,
+  "clay": true,
+  "shadow": 25,
+  "sunTarget": [
+   -38,
+   9.5,
+   6
+  ],
+  "sunDir": [
+   -10,
+   -8,
+   12
+  ]
+ },
+ "tower_top": {
+  "title": "P02 - tower top: parapet, platform, cornices",
+  "sub": "clay",
+  "eye": [
+   -52,
+   -2,
+   52
+  ],
+  "at": [
+   -34,
+   10,
+   40
+  ],
+  "fov": 50,
+  "clay": true,
+  "shadow": 35,
+  "sunTarget": [
+   -35,
+   10,
+   42
+  ],
+  "sunDir": [
+   -10,
+   -8,
+   14
+  ]
+ },
+ "int_porch": {
+  "title": "P02 - porch interior, looking west (clip)",
+  "sub": "clay, section",
+  "eye": [
+   -30.3,
+   12.0,
+   2.4
+  ],
+  "at": [
+   -36,
+   8.3,
+   7.0
+  ],
+  "fov": 85,
+  "clay": true,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 19.3
+  },
+  "shadow": 20,
+  "sunTarget": [
+   -34,
+   9.5,
+   6
+  ],
+  "sunDir": [
+   -4,
+   -2,
+   16
+  ]
+ },
+ "persp_sw_context": {
+  "title": "P02 with built neighbours - 3/4 from south-west, high",
+  "sub": "clay; all built parts",
+  "eye": [
+   -70,
+   -45,
+   35
+  ],
+  "at": [
+   -20,
+   -2,
+   16
+  ],
+  "fov": 45,
+  "clay": true,
+  "shadow": 60,
+  "sunTarget": [
+   -25,
+   0,
+   15
+  ],
+  "sunDir": [
+   -12,
+   -14,
+   14
+  ]
+ }
+}

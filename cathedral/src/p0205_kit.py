@@ -201,21 +201,19 @@ def glb_trimeshes(path):
     return out
 
 
-def portal_orders(face, uc, w, spring, apex, steps, depth_total, roll_r=0.075, jamb_z0=0.35, hood=True,
-                  min_depth=0.5):
-    """Splayed portal: through opening w (narrowest) + stepped archivolt orders widening outward.
+def portal_orders(face, uc, w, spring, apex, steps, depth_total, first_depth, min_depth, roll_r=0.075, jamb_z0=0.35,
+                  hood=True):
+    """Splayed portal: through opening w (narrowest, deepest part of the wall) + stepped archivolt orders widening outward.
 
-    steps: per-side width step of each order (len = number of orders). Order k recess is sunk D_k from the face
-    (deepest = innermost). Returns dict(cuts=[...], trim=[...], widths=[W0..Wn], depths=[D1..Dn], apexes=[...])."""
+    steps: per-side width step of each order. Order k recess is sunk D_k from the face (innermost deepest, linear to
+    min_depth for the outermost). Returns dict(cuts, trim, widths, depths, apexes)."""
     n_o = len(steps)
     cuts, trim = [], []
     W = [w]
     for s in steps:
         W.append(W[-1] + 2 * s)
     ap = [spring + (apex - spring) * Wk / w for Wk in W]
-    D = [depth_total - (depth_total - min_depth) * (k / max(1, n_o - 1)) for k in range(n_o)]   # inner deepest
-    D = [max(min_depth, depth_total - (depth_total - min_depth) * 0.0 - (depth_total - min_depth) * k / max(1, n_o - 1)) for k in range(n_o)]
-    D = [d * 0.97 for d in D]
+    D = [first_depth - (first_depth - min_depth) * k / max(1, n_o - 1) for k in range(n_o)]
     cuts.append(face.cut(G.arch(w, spring, apex, 0.0), depth_total + 0.15, uc))
     for k in range(1, n_o + 1):
         cuts.append(face.cut(G.arch(W[k], spring, ap[k], 0.0), D[k - 1], uc))

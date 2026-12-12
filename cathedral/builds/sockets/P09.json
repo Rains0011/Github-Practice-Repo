@@ -1,0 +1,92 @@
+[
+ {
+  "name": "boss_nave_1_c",
+  "kind": "corbel",
+  "pos": [
+   -17.5,
+   0.0,
+   26.73
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 0.5
+ },
+ {
+  "name": "boss_nave_3_c",
+  "kind": "corbel",
+  "pos": [
+   -3.25,
+   0.0,
+   26.73
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 0.5
+ },
+ {
+  "name": "boss_choir_0_c",
+  "kind": "corbel",
+  "pos": [
+   13.25,
+   0.0,
+   26.73
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 0.5
+ },
+ {
+  "name": "boss_transN_1_c",
+  "kind": "corbel",
+  "pos": [
+   5.0,
+   17.0,
+   26.73
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 0.5
+ },
+ {
+  "name": "boss_transS_1_c",
+  "kind": "corbel",
+  "pos": [
+   5.0,
+   -17.0,
+   26.73
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 0.5
+ },
+ {
+  "name": "boss_aisleN_nave2_c",
+  "kind": "corbel",
+  "pos": [
+   -10.5,
+   8.0,
+   11.47
+  ],
+  "facing": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 0.5
+ }
+]
