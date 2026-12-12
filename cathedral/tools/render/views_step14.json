@@ -1,0 +1,11 @@
+{
+ "aerial_se": {"title":"P21 + P18 - whole building, aerial 3/4 from the south-east","sub":"all built parts, lead/iron/stone preview colours","eye":[92,-78,70],"at":[-2,0,24],"fov":38,"shadow":62,"sunTarget":[0,0,20],"sunDir":[30,-24,36],"far":600},
+ "north_elev": {"title":"P21 + P18 - north elevation (ortho)","sub":"roof lines, lean-tos, cresting, fleche","eye":[0,160,32],"at":[0,0,32],"ortho":84,"shadow":62,"sunTarget":[0,0,20],"sunDir":[-14,30,36],"far":600},
+ "crossing_valley": {"title":"Crossing valleys + fleche base","sub":"lead roofs, standing seams, lantern buttresses","eye":[22,-16,47],"at":[5,0,37],"fov":42,"shadow":30,"sunTarget":[5,0,34],"sunDir":[18,-22,30]},
+ "fleche": {"title":"Fleche: lantern, spire, finial","sub":"8 openings W_fleche, buttresses with pinnacles","eye":[22,-26,40],"at":[5,0,44],"fov":42,"shadow":30,"sunTarget":[5,0,44],"sunDir":[20,-16,30]},
+ "cresting_sky": {"title":"Ridge cresting silhouette against the sky","sub":"low angle along the nave ridge","eye":[-27,-14,24],"at":[-8,0,37.5],"fov":38,"shadow":50,"sunTarget":[-8,0,32],"sunDir":[-20,-30,12],"bg":"#8a8f9a","fog":0.004},
+ "leanto_flyers": {"title":"Aisle lean-to under the flying buttresses","sub":"south aisle, nave","eye":[-6,-30,20],"at":[-14,-8,13],"fov":50,"shadow":34,"sunTarget":[-14,-8,12],"sunDir":[10,-26,26]},
+ "chevet_roofs": {"title":"Apse hip + ambulatory lean-to + chapel roofs","sub":"chevet from the south-east","eye":[58,-34,38],"at":[26,0,22],"fov":42,"shadow":30,"sunTarget":[28,0,20],"sunDir":[18,-22,30]},
+ "section_roof": {"title":"Roof section through the crossing (clip)","sub":"hollow shell, vault below, light shaft","eye":[-10,-46,38],"at":[-6,0,30],"fov":42,"clip":{"n":[0,0,-1],"c":0.0},"shadow":30,"sunTarget":[5,0,30],"sunDir":[10,-20,30]},
+ "section_cross": {"title":"Section x=5 through the crossing: roof shell, vault oculus, light shaft, lantern","sub":"clip keeps x<=5, view from the east","eye":[62,0,34],"at":[5,0,34],"fov":40,"clip":{"n":[-1,0,0],"c":5.0},"shadow":30,"sunTarget":[5,0,34],"sunDir":[30,-10,30]}
+}

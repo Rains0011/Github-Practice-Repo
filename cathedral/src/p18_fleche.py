@@ -127,9 +127,13 @@ def buttresses_solid():
     return union([buttress(dv) for dv in vertex_dirs()])
 
 
+def sill_band():
+    return oct_lathe([(H - 0.02, 36.3), (H + 0.1, 36.3), (H + 0.1, 36.4), (H - 0.02, 36.5)], C)
+
+
 def lantern_footprint_cutter():
     """Solid P21 subtracts from the roof shell so the lantern + buttresses stand in the roof without overlap."""
-    return union([oct_prism(AF, 33.0, 46.0, C), buttresses_solid()])
+    return union([oct_prism(AF, 33.0, 46.0, C), buttresses_solid(), sill_band()])
 
 
 def pinnacle_on_buttress(dv):
@@ -153,9 +157,8 @@ def hood_moulds():
 def trim_solid():
     parts = [buttresses_solid(), hood_moulds()]
     parts += [pinnacle_on_buttress(dv) for dv in vertex_dirs()]
-    # string course above the roof ridge line and a sill band under the openings
-    parts.append(oct_lathe([(H - 0.02, 37.45), (H + 0.12, 37.45), (H + 0.12, 37.62), (H + 0.05, 37.72), (H - 0.02, 37.72)], C))
-    parts.append(oct_lathe([(H - 0.02, 36.3), (H + 0.1, 36.3), (H + 0.1, 36.4), (H - 0.02, 36.5)], C))
+    # sill band under the openings (the openings are free of any transom course)
+    parts.append(sill_band())
     return union(parts)
 
 

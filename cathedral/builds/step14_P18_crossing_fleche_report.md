@@ -5,7 +5,7 @@ Overall: **ALL PASS**
 | Check | Result | Detail |
 |---|---|---|
 | manifold lead | PASS | status NoError, genus 8 |
-| manifold trim | PASS | status NoError, genus 17 |
+| manifold trim | PASS | status NoError, genus 9 |
 | manifold iron | PASS | status NoError, genus -8 |
 | manifold lining | PASS | status NoError, genus 1 |
 | finial top 56 (iron spike tip) | PASS | top hit z=56.0 |
@@ -21,18 +21,18 @@ Overall: **ALL PASS**
 | openings registered: 8 W_fleche (width 1.0, lights 1) | PASS | builds/openings/P18.json |
 | lead bbox within massing + 0.35 (cornice 0.2, crockets, gablets) | PASS | max radial overshoot 0.281 m |
 | trim (buttresses/pinnacles) within massing + 0.35 (radial, vertex radius) | PASS | max radial overshoot 0.348 m (buttress to r 2.5, pinnacle tips) |
-| triangle budget 80k (nanite) | PASS | {'lead': 26742, 'trim': 23588, 'iron': 740, 'lining': 256} total 51326 |
+| triangle budget 80k (nanite) | PASS | {'lead': 26742, 'trim': 23264, 'iron': 740, 'lining': 256} total 51002 |
 
 ## Meshes
 
 | Node | Material | Triangles |
 |---|---|---|
 | SM_Fleche | M_Roof_Lead | 26742 |
-| SM_Fleche_Trim | M_Stone_Trim_Carved | 23580 |
+| SM_Fleche_Trim | M_Stone_Trim_Carved | 23210 |
 | SM_Fleche_Iron | M_Iron_Wrought | 740 |
 | SM_Fleche_ShaftLining | M_Stone_Sandstone_Soot | 256 |
 
-Export dropped 1 loose fragment(s) under 20 cm^3 (chip slivers).
+Export dropped 2 loose fragment(s) under 20 cm^3 (chip slivers).
 
 ## Notes
 
