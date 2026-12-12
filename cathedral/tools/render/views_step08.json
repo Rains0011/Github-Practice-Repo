@@ -1,0 +1,7 @@
+{
+ "nave_up": {"title":"P09 - nave rib vaults looking east (worm's-eye)","sub":"quadripartite bays, ridge ribs, bosses","eye":[-33,-2.5,8],"at":[-8,0,24],"fov":70,"clay":true,"clip":{"n":[0,0,-1],"c":3.5},"shadow":50,"sunTarget":[-10,0,20],"sunDir":[-4,-6,16],"hemi":1.2},
+ "crossing_up": {"title":"P09 - crossing vault and oculus, looking up","sub":"2.0 m oculus ring, heavy arches","eye":[5,-1.5,1.5],"at":[5,0,28],"fov":75,"clay":true,"shadow":30,"sunTarget":[5,0,20],"sunDir":[2,-3,16],"hemi":1.3},
+ "aisle": {"title":"P09 - north aisle vault","sub":"springing 7.6, crown 11.9","eye":[-26,6.2,3],"at":[-12,8.5,10.5],"fov":70,"clay":true,"shadow":40,"sunTarget":[-14,8,9],"sunDir":[-4,-6,16],"hemi":1.3},
+ "section": {"title":"P09 - section through a nave bay x=-17.5 (looking east)","sub":"vault, wall, pier, aisle vault","eye":[-60,0,18],"at":[-17.5,0,18],"ortho":30,"clay":true,"clip":{"n":[1,0,0],"c":17.5},"shadow":40,"sunTarget":[-17.5,0,18],"sunDir":[-6,-6,14],"hemi":1.2},
+ "top": {"title":"P09 - exterior top view, extrados","sub":"roofs not built here","eye":[-6,0,90],"at":[-6,0,0],"ortho":30,"clay":true,"shadow":50,"sunTarget":[-6,0,20],"sunDir":[6,-6,14]}
+}

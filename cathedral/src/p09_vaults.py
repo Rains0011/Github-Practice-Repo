@@ -360,7 +360,7 @@ def oculus_ring(xc, yc, zc, r_in):
 def corbel(cx, cy, z0, clip_boxes):
     """Stub corbel (0.35 tall) under a springing point that has no pier capital; clipped to open space."""
     top = box((cx - 0.42, cy - 0.42, z0 - 0.06), (cx + 0.42, cy + 0.42, z0))
-    bot = box((cx - 0.14, cy - 0.14, z0 - 0.35), (cx + 0.14, cy + 0.14, z0 - 0.30))
+    bot = box((cx - 0.14, cy - 0.14, z0 - 0.30), (cx + 0.14, cy + 0.14, z0 - 0.25))
     h = Manifold.batch_hull([top, bot])
     free = union([box(*b) for b in clip_boxes])
     return h ^ free
