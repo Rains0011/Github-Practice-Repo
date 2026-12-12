@@ -1,0 +1,9 @@
+{
+  "persp34":   {"title":"P25 pool — 3/4 perspective from south-west","sub":"clay stone · 1.80 m figures for scale · water 55% opaque","eye":[-0.8,-6.8,3.6],"at":[5,0,-0.2],"fov":38,"clay":true},
+  "beauty":    {"title":"P25 pool — material preview","sub":"marble, wrought iron, lantern glass, dark water (UE materials will replace these)","eye":[0.6,-5.2,1.6],"at":[5.2,0.4,0.2],"fov":40,"bg":"#14161a","env":0.35,"waterOpacity":0.85,"hide":["CTX_Figures_1m80"],"lantern":[[6.59,1.59,2.31],[3.41,1.59,2.31],[3.41,-1.59,2.31],[6.59,-1.59,2.31]]},
+  "west_elev": {"title":"P25 pool — west elevation (ortho, looking east)","sub":"entry flat faces the nave; grid ref: rim top 0.45, lamps 2.65","eye":[-10,0,0.6],"at":[5,0,0.6],"ortho":4.6,"clay":true},
+  "section":   {"title":"P25 pool — section at y = 0 (ortho, looking north)","sub":"steps 0.0 / −0.35 / −0.70 · floor −1.0 · ledge −0.35 · water +0.25","eye":[5,-10,-0.2],"at":[5,0,-0.2],"ortho":3.6,"clay":true,"clip":{"n":[0,0,-1],"c":0},"waterOpacity":0.35},
+  "closeup":   {"title":"P25 pool — close-up: rim lip, plinth, lamp base, carved band","sub":"joint check: coping overhang, plinth chamfer, quatrefoil recesses, lamp plate on rim","eye":[1.6,-2.3,1.1],"at":[3.4,-0.4,-0.1],"fov":42,"clay":true,"waterOpacity":0.25,"hide":["CTX_Figures_1m80"]},
+  "steps":     {"title":"P25 pool — close-up: entry steps (from the east)","sub":"joint check: steps keyed into west wall, 20 mm nosings, rises 0.45 / 0.35 / 0.35 / 0.30","eye":[7.3,-0.6,1.7],"at":[3.5,0.15,-0.45],"fov":44,"clay":true,"waterOpacity":0.2,"hide":["CTX_Figures_1m80"]},
+  "top":       {"title":"P25 pool — top (ortho)","sub":"steps west, ledge east, lamps on the diagonal flats","eye":[5,0,12],"at":[5,0,0],"up":[0,1,0],"ortho":7,"clay":true,"waterOpacity":0.3}
+}

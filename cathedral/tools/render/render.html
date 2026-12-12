@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#20242a;overflow:hidden}#cap{position:fixed;left:8px;top:8px;padding:6px 10px 7px;background:rgba(16,18,22,.78);border-radius:4px}#lbl{color:#eee;font:600 18px Helvetica,Arial}#sub{color:#c4c4c4;font:13px Helvetica,Arial;margin-top:3px}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="cap"><div id="lbl"></div><div id="sub"></div></div>
+<script type="module">
+// Renders GLBs exported in the church frame (Z-up metres, converted to glTF Y-up on export).
+// Query: ?glb=a.glb,b.glb&view=<name>   Views are defined in Z-up church coordinates below.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const q = new URLSearchParams(location.search);
+const T = ([x, y, z]) => new THREE.Vector3(x, z, -y);           // church Z-up -> three Y-up
+const VIEWS = JSON.parse(await (await fetch(q.get('views'))).text());
+const V = VIEWS[q.get('view')];
+document.getElementById('lbl').textContent = V.title; document.getElementById('sub').textContent = V.sub || '';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(devicePixelRatio);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.localClippingEnabled = true;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(V.bg || '#2a2e35');
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = V.env ?? 0.6;
+scene.add(new THREE.HemisphereLight('#cfd8e6', '#3a3430', 0.8));
+const sun = new THREE.DirectionalLight('#fff4e0', 2.2); sun.position.copy(T([-6, -9, 14])); sun.target.position.copy(T([5, 0, 0]));
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, near: 1, far: 50 });
+sun.shadow.bias = -0.0005; scene.add(sun, sun.target);
+const clip = V.clip ? [new THREE.Plane(new THREE.Vector3(...V.clip.n), V.clip.c)] : [];
+const loader = new GLTFLoader();
+for (const f of q.get('glb').split(',')) {
+  const g = await loader.loadAsync(f);
+  g.scene.traverse(o => {
+    if (!o.isMesh) return;
+    o.castShadow = o.receiveShadow = true;
+    const m = o.material; m.clippingPlanes = clip; m.clipShadows = true;
+    if (clip.length) m.side = THREE.DoubleSide;
+    if (V.clay && m.name === 'M_Stone_PoolMarble') { m.color.set('#b9b2a6'); m.roughness = 0.8; }
+    if (m.name === 'M_Water') { m.transparent = true; m.opacity = V.waterOpacity ?? 0.55; m.depthWrite = false; o.castShadow = false; o.renderOrder = 2; }
+    if (m.name === 'M_Glass_Stained') { m.transparent = true; o.castShadow = false; }
+    if (m.name === 'CTX_Figure' && V.figureOpacity !== undefined) { m.transparent = true; m.opacity = V.figureOpacity; }
+    if (V.hide && V.hide.includes(o.name)) o.visible = false;
+  });
+  scene.add(g.scene);
+}
+let cam;
+if (V.ortho) { const h = V.ortho / 2, a = W / H; cam = new THREE.OrthographicCamera(-h * a, h * a, h, -h, 0.1, 200); }
+else cam = new THREE.PerspectiveCamera(V.fov || 35, W / H, 0.05, 200);
+cam.position.copy(T(V.eye)); cam.up.copy(V.up ? T(V.up) : new THREE.Vector3(0, 1, 0)); cam.lookAt(T(V.at));
+if (V.lantern) for (const p of V.lantern) { const l = new THREE.PointLight('#ffb347', 1.5, 4); l.position.copy(T(p)); scene.add(l); }
+renderer.render(scene, cam);
+window.READY = true;
+</script></body></html>

@@ -67,7 +67,7 @@
       "name": "baptismal_pool",
       "build_step": 1,
       "method": "procedural",
-      "description": "Sunken octagonal immersion pool at the center of the crossing, lit from above through an oculus in the crossing vault. Raised marble rim, 3 entry steps on the west (nave) side, seat ledge on the east side.",
+      "description": "Sunken octagonal immersion pool at the center of the crossing, lit from above through an oculus in the crossing vault. Raised marble rim, 3 entry steps on the west (nave) side, seat ledge on the east side. Plinth (0.06) and coping (0.04) mouldings project beyond the af 5.0 rim face.",
       "center": [5.0, 0.0],
       "dims": {
         "rim_outer_across_flats": 5.0,
@@ -84,8 +84,15 @@
           {"top_z": -0.7, "x": [3.8, 4.2]}
         ],
         "step_width_y": 1.6,
-        "seat_ledge": {"top_z": -0.55, "depth": 0.4, "on_flat": "+X"},
-        "lamp_posts": {"count": 4, "on_rim_vertices": [45, 135, 225, 315], "diameter": 0.08, "height_above_rim": 2.2}
+        "seat_ledge": {"top_z": -0.35, "depth": 0.4, "on_flat": "+X", "note": "water 0.60 m above seat = seated shoulder height"},
+        "lamp_posts": {
+          "count": 4,
+          "angles_deg": [45, 135, 225, 315],
+          "placement": "middle of each diagonal flat, on the rim centreline h=2.25",
+          "diameter": 0.08,
+          "height_above_rim": 2.2
+        },
+        "moulding_projection": 0.06
       },
       "massing": [
         {"type": "prism", "sides": 8, "rot_deg": 22.5, "centers": [[5.0, 0.0]], "across_flats": 5.0, "z": [0.0, 0.45], "role": "rim", "inner_af": 4.0},
@@ -113,9 +120,9 @@
         {"type": "box", "min": [3.0, -0.8, -1.0], "max": [3.4, 0.8, 0.0], "role": "step 1"},
         {"type": "box", "min": [3.4, -0.8, -1.0], "max": [3.8, 0.8, -0.35], "role": "step 2"},
         {"type": "box", "min": [3.8, -0.8, -1.0], "max": [4.2, 0.8, -0.7], "role": "step 3"},
-        {"type": "box", "min": [6.6, -0.83, -1.0], "max": [7.0, 0.83, -0.55], "role": "seat ledge"}
+        {"type": "box", "min": [6.6, -0.83, -1.0], "max": [7.0, 0.83, -0.35], "role": "seat ledge"}
       ],
-      "material_slots": ["M_Stone_PoolMarble", "M_Water", "M_Iron_Wrought"],
+      "material_slots": ["M_Stone_PoolMarble", "M_Water", "M_Iron_Wrought", "M_Glass_Stained"],
       "tri_budget": {"nanite": 40000, "water_mesh": 2000},
       "collision": "Rim and steps: simple boxes/convex. Water: no blocking collision; UE Physics Volume / Water Body for swimming.",
       "notes": "Exported as two meshes: SM_BaptismalPool (Nanite) and SM_BaptismalPool_Water (non-Nanite, translucent)."

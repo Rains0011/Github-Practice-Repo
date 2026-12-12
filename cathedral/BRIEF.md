@@ -99,7 +99,7 @@ Total is about 4.65 M Nanite triangles, which is normal for a Nanite hero buildi
 - Octagon at the crossing centre (5, 0). Rim: outer across-flats 5.0, inner 4.0, top +0.45.
 - Water surface +0.25, basin floor −1.0, so the water is **1.25 m deep**.
 - Entry on the nave (west) side over the rim, then 3 steps: tops 0.0, −0.35, −0.70, each 0.4 deep and 1.6 wide.
-- Seat ledge on the east flat, top −0.55, 0.4 deep. Seated, the water reaches about shoulder height.
+- Seat ledge on the east flat, top −0.35, 0.4 deep (raised from −0.55 in step 1: at −0.55 a seated adult had water at eye level). Water stands 0.60 m above the seat, about shoulder height.
 - Clear basin floor: 2.4 m (x) × 4.0 m (y).
 
 Verified in `refs/checks.md`:
@@ -167,3 +167,17 @@ images) should go in `refs/input/`, and they'll be compared against these views 
 2. **Pool location** [centre of the crossing, under the oculus]. Alternative: an axial chapel or a separate baptistery.
 3. **Interior completeness** [fully enterable nave, aisles, transept, choir, ambulatory; towers hollow but closed above the ground floor].
 4. **Organic props via Meshy** [deferred; needs `api.meshy.ai` allowed].
+
+## Build log
+
+| Step | Part | Backup | Checks | Renders |
+|---|---|---|---|---|
+| 1 | P25 baptismal pool | `builds/step01_P25_pool.glb` (+ `step01_context.glb`, render-only) | `builds/step01_P25_report.md`, all pass | `builds/renders/step01_*.png` |
+
+Rebuild and re-render a step:
+
+```bash
+pip install -r requirements.txt && (cd tools/render && npm install)
+python3 src/p25_pool.py
+node tools/render/render.js tools/render/views_step01.json builds/renders/step01 builds/step01_P25_pool.glb builds/step01_context.glb
+```
