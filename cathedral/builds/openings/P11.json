@@ -1,0 +1,266 @@
+[
+ {
+  "family": "W_aisle",
+  "center": [
+   -24.5,
+   11.0
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -17.5,
+   11.0
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -10.5,
+   11.0
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -3.5,
+   11.0
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   13.5,
+   11.0
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   20.5,
+   11.0
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -24.5,
+   -11.0
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -17.5,
+   -11.0
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -10.5,
+   -11.0
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   -3.5,
+   -11.0
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   13.5,
+   -11.0
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ },
+ {
+  "family": "W_aisle",
+  "center": [
+   20.5,
+   -11.0
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 3.4,
+  "sill": 2.5,
+  "spring": 7.3,
+  "apex": 10.5,
+  "depth": 1.0,
+  "lights": 3,
+  "splay_inside": 0.35
+ }
+]

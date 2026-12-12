@@ -1,0 +1,482 @@
+[
+ {
+  "name": "P08_corbel_N_-28_-1",
+  "kind": "corbel",
+  "pos": [
+   -26.05,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-28_1",
+  "kind": "corbel",
+  "pos": [
+   -22.95,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-21_-1",
+  "kind": "corbel",
+  "pos": [
+   -19.05,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-21_1",
+  "kind": "corbel",
+  "pos": [
+   -15.95,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-14_-1",
+  "kind": "corbel",
+  "pos": [
+   -12.05,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-14_1",
+  "kind": "corbel",
+  "pos": [
+   -8.95,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-7_-1",
+  "kind": "corbel",
+  "pos": [
+   -5.25,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_-7_1",
+  "kind": "corbel",
+  "pos": [
+   -2.15,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_10_-1",
+  "kind": "corbel",
+  "pos": [
+   12.15,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_10_1",
+  "kind": "corbel",
+  "pos": [
+   15.25,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_17_-1",
+  "kind": "corbel",
+  "pos": [
+   18.95,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_N_17_1",
+  "kind": "corbel",
+  "pos": [
+   22.05,
+   4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_gargoyle_N_-21",
+  "kind": "gargoyle",
+  "pos": [
+   -21.0,
+   6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_gargoyle_N_-14",
+  "kind": "gargoyle",
+  "pos": [
+   -14.0,
+   6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_gargoyle_N_-7",
+  "kind": "gargoyle",
+  "pos": [
+   -7.0,
+   6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_gargoyle_N_17",
+  "kind": "gargoyle",
+  "pos": [
+   17.0,
+   6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_corbel_S_-28_-1",
+  "kind": "corbel",
+  "pos": [
+   -26.05,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-28_1",
+  "kind": "corbel",
+  "pos": [
+   -22.95,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-21_-1",
+  "kind": "corbel",
+  "pos": [
+   -19.05,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-21_1",
+  "kind": "corbel",
+  "pos": [
+   -15.95,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-14_-1",
+  "kind": "corbel",
+  "pos": [
+   -12.05,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-14_1",
+  "kind": "corbel",
+  "pos": [
+   -8.95,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-7_-1",
+  "kind": "corbel",
+  "pos": [
+   -5.25,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_-7_1",
+  "kind": "corbel",
+  "pos": [
+   -2.15,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_10_-1",
+  "kind": "corbel",
+  "pos": [
+   12.15,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_10_1",
+  "kind": "corbel",
+  "pos": [
+   15.25,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_17_-1",
+  "kind": "corbel",
+  "pos": [
+   18.95,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_corbel_S_17_1",
+  "kind": "corbel",
+  "pos": [
+   22.05,
+   -4.24,
+   11.2
+  ],
+  "facing": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P08_gargoyle_S_-21",
+  "kind": "gargoyle",
+  "pos": [
+   -21.0,
+   -6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_gargoyle_S_-14",
+  "kind": "gargoyle",
+  "pos": [
+   -14.0,
+   -6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_gargoyle_S_-7",
+  "kind": "gargoyle",
+  "pos": [
+   -7.0,
+   -6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P08_gargoyle_S_17",
+  "kind": "gargoyle",
+  "pos": [
+   17.0,
+   -6.5,
+   28.52
+  ],
+  "facing": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "scale": 1.1
+ }
+]

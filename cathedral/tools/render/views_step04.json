@@ -1,0 +1,242 @@
+{
+ "persp34": {
+  "title": "P08 nave/choir walls - 3/4 from north-east",
+  "sub": "clay; strips, parapet, pinnacles, hoods",
+  "eye": [
+   18,
+   36,
+   26
+  ],
+  "at": [
+   -6,
+   5,
+   17
+  ],
+  "fov": 42,
+  "clay": true,
+  "shadow": 45,
+  "sunTarget": [
+   -2,
+   5,
+   12
+  ],
+  "sunDir": [
+   8,
+   -10,
+   14
+  ]
+ },
+ "elev_north": {
+  "title": "P08 - north elevation (ortho)",
+  "sub": "exterior: clerestory, strips, cornice, parapet, pinnacles",
+  "eye": [
+   -2,
+   70,
+   15
+  ],
+  "at": [
+   -2,
+   0,
+   15
+  ],
+  "ortho": 42,
+  "clay": true,
+  "shadow": 45,
+  "sunTarget": [
+   -2,
+   5,
+   12
+  ],
+  "sunDir": [
+   8,
+   -12,
+   14
+  ]
+ },
+ "interior": {
+  "title": "P08 - interior looking east along the nave (south wall clipped)",
+  "sub": "arcade, triforium, clerestory splays",
+  "eye": [
+   -26.8,
+   -2.5,
+   3.5
+  ],
+  "at": [
+   -6,
+   5,
+   13
+  ],
+  "fov": 62,
+  "clay": true,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 3.5
+  },
+  "shadow": 45,
+  "sunTarget": [
+   -10,
+   0,
+   12
+  ],
+  "sunDir": [
+   -6,
+   -4,
+   16
+  ],
+  "hemi": 1.1
+ },
+ "interior_b": {
+  "title": "P08 - interior, triforium + clerestory splay close-up",
+  "sub": "4 trefoil lights/bay, shafts, string courses, corbels",
+  "eye": [
+   -12,
+   -3.2,
+   8.0
+  ],
+  "at": [
+   -17,
+   4.5,
+   14
+  ],
+  "fov": 62,
+  "clay": true,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 3.5
+  },
+  "shadow": 30,
+  "sunTarget": [
+   -17,
+   2,
+   14
+  ],
+  "sunDir": [
+   -6,
+   -4,
+   16
+  ],
+  "hemi": 1.2
+ },
+ "joint_strip": {
+  "title": "P08 - joint: landing strip, cornice, parapet, pinnacle",
+  "sub": "weathered offsets, gargoyle seat, pierced parapet",
+  "eye": [
+   -15,
+   12,
+   31
+  ],
+  "at": [
+   -21,
+   6,
+   26
+  ],
+  "fov": 45,
+  "clay": true,
+  "shadow": 25,
+  "sunTarget": [
+   -21,
+   6,
+   24
+  ],
+  "sunDir": [
+   8,
+   -10,
+   14
+  ]
+ },
+ "joint_cross": {
+  "title": "P08 - joint: wall running into crossing pier region (x 0), from north-east",
+  "sub": "wall end at x=0 (P07 not yet built)",
+  "eye": [
+   8,
+   16,
+   16
+  ],
+  "at": [
+   -1,
+   5,
+   14
+  ],
+  "fov": 50,
+  "clay": true,
+  "shadow": 30,
+  "sunTarget": [
+   -1,
+   5,
+   14
+  ],
+  "sunDir": [
+   8,
+   -10,
+   14
+  ]
+ },
+ "section_x": {
+  "title": "P08 - cross-section at x=-17.5 (looking east)",
+  "sub": "arcade arch, triforium recess, window splay, parapet",
+  "eye": [
+   -60,
+   5,
+   17
+  ],
+  "at": [
+   -17.5,
+   5,
+   17
+  ],
+  "ortho": 26,
+  "clay": true,
+  "clip": {
+   "n": [
+    1,
+    0,
+    0
+   ],
+   "c": 17.5
+  }
+ },
+ "elev_south_in": {
+  "title": "P08 - interior elevation of north wall from the nave (ortho)",
+  "sub": "arcade, triforium, sill courses, clerestory splays",
+  "eye": [
+   -10,
+   -30,
+   14
+  ],
+  "at": [
+   -10,
+   5,
+   14
+  ],
+  "ortho": 34,
+  "clay": true,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 3.5
+  },
+  "shadow": 45,
+  "sunTarget": [
+   -10,
+   0,
+   12
+  ],
+  "sunDir": [
+   -6,
+   -12,
+   14
+  ],
+  "hemi": 1.2
+ }
+}
