@@ -1,0 +1,178 @@
+{
+ "west_elev": {
+  "title": "P04 spires - west elevation (ortho, whole west front)",
+  "sub": "clay; all built steps",
+  "eye": [
+   -110,
+   0,
+   43
+  ],
+  "at": [
+   -34,
+   0,
+   43
+  ],
+  "ortho": 94,
+  "clay": true,
+  "shadow": 60,
+  "sunTarget": [
+   -34,
+   0,
+   45
+  ],
+  "sunDir": [
+   -12,
+   -9,
+   14
+  ]
+ },
+ "hero_sw_low": {
+  "title": "West spires, 3/4 low from the south-west looking up",
+  "sub": "clay",
+  "eye": [
+   -72,
+   -36,
+   4
+  ],
+  "at": [
+   -34,
+   0,
+   66
+  ],
+  "fov": 60,
+  "clay": true,
+  "shadow": 70,
+  "sunTarget": [
+   -34,
+   0,
+   45
+  ],
+  "sunDir": [
+   -12,
+   -14,
+   14
+  ],
+  "far": 400
+ },
+ "spire_face_sky": {
+  "title": "Spire face close-up: openwork against the sky",
+  "sub": "clay",
+  "eye": [
+   -60,
+   9.5,
+   70
+  ],
+  "at": [
+   -33,
+   9.5,
+   68
+  ],
+  "fov": 40,
+  "clay": true,
+  "shadow": 25,
+  "sunTarget": [
+   -33,
+   9.5,
+   62
+  ],
+  "sunDir": [
+   -12,
+   -8,
+   14
+  ],
+  "hide": [
+   "SM_WestFacadeCenter",
+   "SM_WestFacadeCenter_Trim",
+   "SM_WestFacadeCenter_Finials_Trim"
+  ]
+ },
+ "spire_top": {
+  "title": "Spire crown and cross-flower finial",
+  "sub": "clay",
+  "eye": [
+   -45,
+   3,
+   83
+  ],
+  "at": [
+   -33,
+   9.5,
+   81.5
+  ],
+  "fov": 38,
+  "clay": true,
+  "shadow": 15,
+  "sunTarget": [
+   -33,
+   9.5,
+   74
+  ],
+  "sunDir": [
+   -12,
+   -8,
+   14
+  ]
+ },
+ "belfry_spire_joint": {
+  "title": "Belfry gallery / spire base joint",
+  "sub": "clay",
+  "eye": [
+   -43,
+   3,
+   61
+  ],
+  "at": [
+   -34,
+   9.5,
+   58
+  ],
+  "fov": 48,
+  "clay": true,
+  "shadow": 25,
+  "sunTarget": [
+   -34,
+   9.5,
+   57
+  ],
+  "sunDir": [
+   -12,
+   -8,
+   14
+  ]
+ },
+ "spire_section": {
+  "title": "Spire section through y=9.5 (clip), looking south",
+  "sub": "clay, section",
+  "eye": [
+   -33,
+   40,
+   68
+  ],
+  "at": [
+   -33,
+   9.5,
+   68
+  ],
+  "fov": 42,
+  "clay": true,
+  "clip": {
+   "n": [
+    0,
+    0,
+    1
+   ],
+   "c": 9.5
+  },
+  "shadow": 25,
+  "sunTarget": [
+   -33,
+   9.5,
+   62
+  ],
+  "sunDir": [
+   -6,
+   8,
+   14
+  ]
+ }
+}
