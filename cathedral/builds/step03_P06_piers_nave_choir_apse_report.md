@@ -27,4 +27,4 @@ Overall: **ALL PASS**
 
 ## Notes
 
-Blueprint deviations: 16-gon cores are rotated so flats (af) face the axes (so the af is the arch-seat width); shafts beyond the core flat: pier AABB half-width 1.1 (P06), 0.7 (apse), 1.5 (P07) within 0.35 m of the massing prisms. Mortar-free: chips (about 30 per pier) keep z>1.0 intact so plinth/base top faces stay clean.
+Blueprint deviations: 16-gon cores are rotated so flats (af) face the axes (so the af is the arch-seat width); shafts beyond the core flat: pier AABB half-width 1.1 (P06), 0.7 (apse), 1.5 (P07) within 0.35 m of the massing prisms. Chips (about 30 per pier) keep z>1.0 intact so plinth/base top faces stay clean.
