@@ -21,7 +21,9 @@ Overall: **ALL PASS**
 | Node | Material | Triangles |
 |---|---|---|
 | SM_PiersCrossing | M_Stone_Sandstone_Soot | 7034 |
-| SM_PiersCrossing_Trim | M_Stone_Trim_Carved | 38270 |
+| SM_PiersCrossing_Trim | M_Stone_Trim_Carved | 38266 |
+
+Export dropped 1 loose fragment(s) under 20 cm^3 (chip slivers).
 
 ## Notes
 
