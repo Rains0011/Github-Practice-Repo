@@ -1,0 +1,96 @@
+[
+ {
+  "family": "D_transept",
+  "center": [
+   5.0,
+   21.5
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 4.2,
+  "sill": 0.0,
+  "spring": 5.0,
+  "apex": 9.0,
+  "depth": 1.0,
+  "lights": 0
+ },
+ {
+  "family": "W_transept_great",
+  "center": [
+   5.0,
+   21.5
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 8.0,
+  "sill": 11.0,
+  "spring": 21.0,
+  "apex": 27.0,
+  "depth": 1.0,
+  "lights": 6,
+  "rose": {
+   "d": 7.0,
+   "cv": 22.5
+  },
+  "splay_inside": 0.8
+ },
+ {
+  "family": "D_transept",
+  "center": [
+   5.0,
+   -21.5
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 4.2,
+  "sill": 0.0,
+  "spring": 5.0,
+  "apex": 9.0,
+  "depth": 1.0,
+  "lights": 0
+ },
+ {
+  "family": "W_transept_great",
+  "center": [
+   5.0,
+   -21.5
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 8.0,
+  "sill": 11.0,
+  "spring": 21.0,
+  "apex": 27.0,
+  "depth": 1.0,
+  "lights": 6,
+  "rose": {
+   "d": 7.0,
+   "cv": 22.5
+  },
+  "splay_inside": 0.8
+ }
+]

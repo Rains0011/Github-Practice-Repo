@@ -1,0 +1,602 @@
+[
+ {
+  "name": "P16_saint_front_-1",
+  "kind": "saint",
+  "pos": [
+   1.66,
+   22.94,
+   1.2
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_front_1",
+  "kind": "saint",
+  "pos": [
+   8.34,
+   22.94,
+   1.2
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_side_-1",
+  "kind": "saint",
+  "pos": [
+   1.35,
+   22.5,
+   1.2
+  ],
+  "facing": [
+   -1.0,
+   0,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_side_1",
+  "kind": "saint",
+  "pos": [
+   8.65,
+   22.5,
+   1.2
+  ],
+  "facing": [
+   1.0,
+   0,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_jamb_-1_1",
+  "kind": "saint",
+  "pos": [
+   2.76,
+   22.0,
+   0.5
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_jamb_-1_2",
+  "kind": "saint",
+  "pos": [
+   2.54,
+   22.4,
+   0.5
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_jamb_1_1",
+  "kind": "saint",
+  "pos": [
+   7.24,
+   22.0,
+   0.5
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_jamb_1_2",
+  "kind": "saint",
+  "pos": [
+   7.46,
+   22.4,
+   0.5
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_angel_2.45",
+  "kind": "angel",
+  "pos": [
+   2.45,
+   22.33,
+   10.15
+  ],
+  "facing": [
+   -0.35,
+   0.94,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P16_angel_7.55",
+  "kind": "angel",
+  "pos": [
+   7.55,
+   22.33,
+   10.15
+  ],
+  "facing": [
+   0.35,
+   0.94,
+   0.0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P16_corbel_gw_-1",
+  "kind": "corbel",
+  "pos": [
+   0.55,
+   22.1,
+   20.88
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P16_corbel_gw_1",
+  "kind": "corbel",
+  "pos": [
+   9.45,
+   22.1,
+   20.88
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P16_gargoyle_0.35",
+  "kind": "gargoyle",
+  "pos": [
+   0.35,
+   22.3,
+   28.15
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_gargoyle_9.65",
+  "kind": "gargoyle",
+  "pos": [
+   9.65,
+   22.3,
+   28.15
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_saint_flank_0.65",
+  "kind": "saint",
+  "pos": [
+   0.65,
+   21.88,
+   1.2
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_saint_flank_9.35",
+  "kind": "saint",
+  "pos": [
+   9.35,
+   21.88,
+   1.2
+  ],
+  "facing": [
+   0,
+   1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_chimera_L_1125",
+  "kind": "chimera",
+  "pos": [
+   -2.158,
+   24.088,
+   31.27
+  ],
+  "facing": [
+   -0.383,
+   0.924,
+   0.0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_chimera_L_1575",
+  "kind": "chimera",
+  "pos": [
+   -3.088,
+   23.158,
+   31.27
+  ],
+  "facing": [
+   -0.924,
+   0.383,
+   0.0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_chimera_R_675",
+  "kind": "chimera",
+  "pos": [
+   12.158,
+   24.088,
+   31.27
+  ],
+  "facing": [
+   0.383,
+   0.924,
+   0.0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_chimera_R_225",
+  "kind": "chimera",
+  "pos": [
+   13.088,
+   23.158,
+   31.27
+  ],
+  "facing": [
+   0.924,
+   0.383,
+   0.0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_S_saint_front_-1",
+  "kind": "saint",
+  "pos": [
+   1.66,
+   -22.94,
+   1.2
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_front_1",
+  "kind": "saint",
+  "pos": [
+   8.34,
+   -22.94,
+   1.2
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_side_-1",
+  "kind": "saint",
+  "pos": [
+   1.35,
+   -22.5,
+   1.2
+  ],
+  "facing": [
+   -1.0,
+   0,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_side_1",
+  "kind": "saint",
+  "pos": [
+   8.65,
+   -22.5,
+   1.2
+  ],
+  "facing": [
+   1.0,
+   0,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_jamb_-1_1",
+  "kind": "saint",
+  "pos": [
+   2.76,
+   -22.0,
+   0.5
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_jamb_-1_2",
+  "kind": "saint",
+  "pos": [
+   2.54,
+   -22.4,
+   0.5
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_jamb_1_1",
+  "kind": "saint",
+  "pos": [
+   7.24,
+   -22.0,
+   0.5
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_jamb_1_2",
+  "kind": "saint",
+  "pos": [
+   7.46,
+   -22.4,
+   0.5
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_angel_2.45",
+  "kind": "angel",
+  "pos": [
+   2.45,
+   -22.33,
+   10.15
+  ],
+  "facing": [
+   -0.35,
+   -0.94,
+   0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P16_S_angel_7.55",
+  "kind": "angel",
+  "pos": [
+   7.55,
+   -22.33,
+   10.15
+  ],
+  "facing": [
+   0.35,
+   -0.94,
+   0
+  ],
+  "scale": 1.1
+ },
+ {
+  "name": "P16_S_corbel_gw_-1",
+  "kind": "corbel",
+  "pos": [
+   0.55,
+   -22.1,
+   20.88
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P16_S_corbel_gw_1",
+  "kind": "corbel",
+  "pos": [
+   9.45,
+   -22.1,
+   20.88
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 0.3
+ },
+ {
+  "name": "P16_S_gargoyle_0.35",
+  "kind": "gargoyle",
+  "pos": [
+   0.35,
+   -22.3,
+   28.15
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_S_gargoyle_9.65",
+  "kind": "gargoyle",
+  "pos": [
+   9.65,
+   -22.3,
+   28.15
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_S_saint_flank_0.65",
+  "kind": "saint",
+  "pos": [
+   0.65,
+   -21.88,
+   1.2
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_saint_flank_9.35",
+  "kind": "saint",
+  "pos": [
+   9.35,
+   -21.88,
+   1.2
+  ],
+  "facing": [
+   0,
+   -1,
+   0
+  ],
+  "scale": 1.9
+ },
+ {
+  "name": "P16_S_chimera_L_1125",
+  "kind": "chimera",
+  "pos": [
+   -2.158,
+   -24.088,
+   31.27
+  ],
+  "facing": [
+   -0.383,
+   -0.924,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_S_chimera_L_1575",
+  "kind": "chimera",
+  "pos": [
+   -3.088,
+   -23.158,
+   31.27
+  ],
+  "facing": [
+   -0.924,
+   -0.383,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_S_chimera_R_675",
+  "kind": "chimera",
+  "pos": [
+   12.158,
+   -24.088,
+   31.27
+  ],
+  "facing": [
+   0.383,
+   -0.924,
+   0
+  ],
+  "scale": 1.0
+ },
+ {
+  "name": "P16_S_chimera_R_225",
+  "kind": "chimera",
+  "pos": [
+   13.088,
+   -23.158,
+   31.27
+  ],
+  "facing": [
+   0.924,
+   -0.383,
+   0
+  ],
+  "scale": 1.0
+ }
+]

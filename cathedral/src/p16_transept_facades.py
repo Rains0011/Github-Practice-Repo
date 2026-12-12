@@ -65,9 +65,9 @@ def build_turret(tu, broken, sock):
     c = (cx, cy)
     shaft = oct_prism(3.0, -0.5, 30.2, c)
     plinth = oct_lathe([(0, -0.5), (1.66, -0.5), (1.66, 0.5), (1.6, 0.75), (1.5, 0.82), (0, 0.82)], c)
-    trim, cuts = [plinth & CLIP], []
+    trim, cuts = [plinth ^ CLIP], []
     for z in (5.0, 10.5, 16.0, 21.5, 27.0):
-        trim.append(G.sweep(G.PROFILE_STRING_COURSE, oct_pts(c, 3.0, z), closed=True) & CLIP)
+        trim.append(G.sweep(G.PROFILE_STRING_COURSE, oct_pts(c, 3.0, z), closed=True) ^ CLIP)
     # slit windows, spiralling up the faces
     ang = [90, 135, 180, 90, 135, 180, 45]
     zs = [3.5, 8.0, 13.5, 18.0, 23.5, 26.0, 28.3]
