@@ -12,7 +12,7 @@ Overall: **ALL PASS**
 | no trim geometry in the transept gap x -0.5..10.5 | PASS | 0 vertices |
 | P15 touch: wall ends flush at x=-0.5 and x=10.5 | PASS | max x of west run -0.500, min x of east run 10.500 |
 | P15 touch (built GLB): transept wall faces at x=-0.5 / 10.5 meet the wall ends | PASS | P15 west wall min x -0.500, east wall max x 10.500 |
-| P11 wall does not overlap P15 mass (built GLB) | PASS | overlap 0.0000 m3 |
+| P11 wall does not overlap P15 mass (built GLB) | PASS | overlap -0.0000 m3 |
 | trim stays inside the wall runs | PASS | trim ends at x=-0.5 / 10.5 |
 | window pierce N x=-24.5: rays z 4/6.5/9 clear | PASS | no hit through the opening |
 | window pierce N x=-17.5: rays z 4/6.5/9 clear | PASS | no hit through the opening |

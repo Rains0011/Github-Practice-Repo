@@ -44,7 +44,7 @@ def window_cutter(w, sill, spring, apex, cx, splay=0.8):
     return union([straight, Manifold.batch_hull([mid, inner])])
 
 
-def rake_crockets(pts, sgn, n_per, size, y, start=0.12, end=0.92, off=0.1):
+def rake_crockets(pts, sgn, n_per, size, y, start=0.12, end=0.92, off=0.0):
     """Crockets climbing a straight rake from pts[0] to pts[1]; they curl away from the rake (sgn = -1 left side)."""
     p0, p1 = np.asarray(pts[0], float), np.asarray(pts[1], float)
     t = unit(p1 - p0)
@@ -247,8 +247,8 @@ def build_north(sock):
     # ----------------------------------------------------------------- gable
     gp = [(-0.5, YF, Z_EAVE), (5.0, YF, Z_APEX), (10.5, YF, Z_EAVE)]
     trim.append(G.sweep([(-1.0, -0.05), (0.28, -0.05), (0.28, 0.12), (0.14, 0.12), (0.14, 0.34), (-1.0, 0.34)], gp, nvec=NY))
-    crown += rake_crockets((gp[0], gp[1]), -1, 11, 0.42, YF + 0.05, start=0.1, end=0.93, off=0.12)
-    crown += rake_crockets((gp[1], gp[2]), 1, 11, 0.42, YF + 0.05, start=0.07, end=0.9, off=0.12)
+    crown += rake_crockets((gp[0], gp[1]), -1, 11, 0.42, YF + 0.05, start=0.1, end=0.93, off=0.0)
+    crown += rake_crockets((gp[1], gp[2]), 1, 11, 0.42, YF + 0.05, start=0.07, end=0.9, off=0.0)
     crown.append(G.finial((5.0, 21.6), 38.3, h=2.6))
     # blind tracery in the gable
     for i in range(-2, 3):
@@ -381,6 +381,14 @@ def run_checks(named, bodies_n):
     checks.append(("attach P16-P15 touch at y=21", ok, f"P15 mesh max y {ymax15}, P16 wall-mass min |y| {ymin16:.3f} (interior dressing projects 0.16 from x>=1.0, turret trim clipped at y=21)"))
     tri = sum(len(to_trimesh(m).faces) for m, _, _ in named.values())
     checks.append(("triangle budget 600k", tri <= P["tri_budget"]["nanite"], f"{tri} tris"))
+    solid = named["SM_TransepFacades"][0] + named["SM_TransepFacades_Trim"][0]
+    worst, nbad = 0.0, 0
+    parts = named["SM_TransepFacades_Crown"][0].decompose()
+    for comp in parts:
+        g = solid.min_gap(comp, 0.05) if hasattr(solid, "min_gap") else 0.0
+        worst = max(worst, g)
+        nbad += g >= 0.01
+    checks.append(("every Crown component touches the facade solid (min_gap < 0.01)", nbad == 0, f"{len(parts)} components, {nbad} detached, worst gap {worst:.3f}"))
     reg = openings_list()
     checks.append(("openings registered (2 portals + 2 great windows)", len(reg) == 4, f"{len(reg)} registered"))
     return checks

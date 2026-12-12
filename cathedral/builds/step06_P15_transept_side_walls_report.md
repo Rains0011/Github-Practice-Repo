@@ -36,9 +36,11 @@ Overall: **ALL PASS**
 
 | Node | Material | Triangles |
 |---|---|---|
-| SM_TransepSideWalls | M_Stone_Sandstone_Soot | 58356 |
+| SM_TransepSideWalls | M_Stone_Sandstone_Soot | 58300 |
 | SM_TransepSideWalls_Trim | M_Stone_Trim_Carved | 29612 |
 | SM_TransepSideWalls_Pinnacles | M_Stone_Trim_Carved | 28656 |
+
+Export dropped 6 loose fragment(s) under 20 cm^3 (chip slivers).
 
 ## Notes
 

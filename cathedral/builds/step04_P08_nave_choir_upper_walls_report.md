@@ -75,7 +75,7 @@ Overall: **ALL PASS**
 | P06 embed: wall overlaps pier at x=17 | PASS | overlap 29.722 m3 |
 | P06 embed: wall overlaps pier at x=24 | PASS | overlap 14.182 m3 |
 | P07 crossing piers (built GLB): wall embeds, overlap > 0 | PASS | overlap 57.49 m3 |
-| P06 nave/choir piers (built GLB): wall embeds, overlap > 0 | PASS | overlap 117.08 m3 |
+| P06 nave/choir piers (built GLB): wall embeds, overlap > 0 | PASS | overlap 117.04 m3 |
 | wall ends at x=-28 (tower butt) and x=24 | PASS | x -28.000..24.000 |
 | openings registered: 12 W_clerestory | PASS | 12 openings |
 | triangle budget 240k | PASS | {'wall': 43916, 'trim': 44596, 'pinnacles': 70428} total 158940 |
@@ -84,9 +84,11 @@ Overall: **ALL PASS**
 
 | Node | Material | Triangles |
 |---|---|---|
-| SM_NaveChoirWalls | M_Stone_Sandstone_Soot | 43916 |
+| SM_NaveChoirWalls | M_Stone_Sandstone_Soot | 43900 |
 | SM_NaveChoirWalls_Trim | M_Stone_Trim_Carved | 44596 |
-| SM_NaveChoirWalls_Pinnacles_Trim | M_Stone_Trim_Carved | 70428 |
+| SM_NaveChoirWalls_Pinnacles_Trim | M_Stone_Trim_Carved | 70246 |
+
+Export dropped 6 loose fragment(s) under 20 cm^3 (chip slivers).
 
 ## Notes
 
