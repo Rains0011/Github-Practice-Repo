@@ -55,7 +55,7 @@ def main():
     extra_ok = set()
     allowed = os.path.join(ROOT, "builds", "assembly_allowed_overlaps.json")
     if os.path.exists(allowed):
-        extra_ok = {frozenset(p) for p in json.load(open(allowed))}
+        extra_ok = {frozenset(e["pair"]) for e in json.load(open(allowed))}
 
     out = trimesh.Scene()
     solids, rows, tri_tot = {}, [], 0
@@ -130,7 +130,7 @@ def main():
     floating = [i for i in range(len(comps)) if i not in seen]
     checks.append(("floating pieces", not floating,
                    f"{len(comps)} components, {len(floating)} not connected to ground" +
-                   "".join(f"; {comps[i][0]}:{comps[i][1]} {comps[i][2].round(2).tolist()}" for i in floating[:12])))
+                   "".join(f"; {comps[i][0]}:{comps[i][1]} {comps[i][2].round(2).tolist()}" for i in floating[:60])))
 
     path = os.path.join(ROOT, "builds", "cathedral_full.glb")
     out.export(path)

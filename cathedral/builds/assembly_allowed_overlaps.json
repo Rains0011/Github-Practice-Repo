@@ -1,0 +1,44 @@
+[
+ {
+  "pair": [
+   "P01",
+   "P08"
+  ],
+  "why": "wall/pier-line foundation courses (z -0.5..0) bedded in the floor slab, hidden"
+ },
+ {
+  "pair": [
+   "P01",
+   "P15"
+  ],
+  "why": "transept wall foundation courses bedded in the slab edge, hidden"
+ },
+ {
+  "pair": [
+   "P06",
+   "P08"
+  ],
+  "why": "arcade walls embed into the clustered piers (as P07/P08)"
+ },
+ {
+  "pair": [
+   "P07",
+   "P15"
+  ],
+  "why": "transept aisle-junction arch springs from the crossing pier"
+ },
+ {
+  "pair": [
+   "P08",
+   "P15"
+  ],
+  "why": "clerestory/parapet corner bond at the crossing"
+ },
+ {
+  "pair": [
+   "P11",
+   "P15"
+  ],
+  "why": "aisle wall end mouldings returning into the transept wall corner"
+ }
+]

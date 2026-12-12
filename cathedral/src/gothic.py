@@ -563,7 +563,15 @@ def export_part(step, pid, slug, named, checks, notes=""):
     """
     meshes = {}
     tri_total = {}
+    dropped = 0
     for node, (geo, mat, crease) in named.items():
+        if isinstance(geo, Manifold):
+            # weathering chips can sever slivers off thin crockets/edges: drop loose fragments < 20 cm^3
+            pieces = geo.decompose()
+            keep = [pc for pc in pieces if pc.volume() >= 2e-5]
+            dropped += len(pieces) - len(keep)
+            if len(keep) != len(pieces) and keep:
+                geo = Manifold.batch_boolean(keep, _op("Add")) if len(keep) > 1 else keep[0]
         tm = textured(geo, MAT[mat], crease)
         meshes[node] = tm
         tri_total[node] = len(tm.faces)
@@ -575,6 +583,8 @@ def export_part(step, pid, slug, named, checks, notes=""):
     lines += [f"| {n} | {'PASS' if o else '**FAIL**'} | {d} |" for n, o, d in checks]
     lines += ["", "## Meshes", "", "| Node | Material | Triangles |", "|---|---|---|"]
     lines += [f"| {n} | {named[n][1]} | {tri_total[n]} |" for n in named]
+    if dropped:
+        lines += ["", f"Export dropped {dropped} loose fragment(s) under 20 cm^3 (chip slivers)."]
     if notes:
         lines += ["", "## Notes", "", notes]
     rep = os.path.join(ROOT, "builds", base + "_report.md")
