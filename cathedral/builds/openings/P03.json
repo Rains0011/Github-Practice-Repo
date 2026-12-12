@@ -1,0 +1,354 @@
+[
+ {
+  "family": "W_belfry",
+  "center": [
+   -29.4,
+   9.5
+  ],
+  "u_axis": [
+   -0.0,
+   1.0
+  ],
+  "normal": [
+   1.0,
+   0.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -30.4544,
+   12.0456
+  ],
+  "u_axis": [
+   -0.70711,
+   0.70711
+  ],
+  "normal": [
+   0.70711,
+   0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -33.0,
+   13.1
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -35.5456,
+   12.0456
+  ],
+  "u_axis": [
+   -0.70711,
+   -0.70711
+  ],
+  "normal": [
+   -0.70711,
+   0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -36.6,
+   9.5
+  ],
+  "u_axis": [
+   -0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -35.5456,
+   6.9544
+  ],
+  "u_axis": [
+   0.70711,
+   -0.70711
+  ],
+  "normal": [
+   -0.70711,
+   -0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -33.0,
+   5.9
+  ],
+  "u_axis": [
+   1.0,
+   -0.0
+  ],
+  "normal": [
+   -0.0,
+   -1.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -30.4544,
+   6.9544
+  ],
+  "u_axis": [
+   0.70711,
+   0.70711
+  ],
+  "normal": [
+   0.70711,
+   -0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "N"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -29.4,
+   -9.5
+  ],
+  "u_axis": [
+   -0.0,
+   -1.0
+  ],
+  "normal": [
+   1.0,
+   -0.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -30.4544,
+   -12.0456
+  ],
+  "u_axis": [
+   -0.70711,
+   -0.70711
+  ],
+  "normal": [
+   0.70711,
+   -0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -33.0,
+   -13.1
+  ],
+  "u_axis": [
+   -1.0,
+   -0.0
+  ],
+  "normal": [
+   0.0,
+   -1.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -35.5456,
+   -12.0456
+  ],
+  "u_axis": [
+   -0.70711,
+   0.70711
+  ],
+  "normal": [
+   -0.70711,
+   -0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -36.6,
+   -9.5
+  ],
+  "u_axis": [
+   -0.0,
+   1.0
+  ],
+  "normal": [
+   -1.0,
+   -0.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -35.5456,
+   -6.9544
+  ],
+  "u_axis": [
+   0.70711,
+   0.70711
+  ],
+  "normal": [
+   -0.70711,
+   0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -33.0,
+   -5.9
+  ],
+  "u_axis": [
+   1.0,
+   0.0
+  ],
+  "normal": [
+   -0.0,
+   1.0
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ },
+ {
+  "family": "W_belfry",
+  "center": [
+   -30.4544,
+   -6.9544
+  ],
+  "u_axis": [
+   0.70711,
+   -0.70711
+  ],
+  "normal": [
+   0.70711,
+   0.70711
+  ],
+  "width": 1.6,
+  "sill": 47.0,
+  "spring": 52.82,
+  "apex": 54.5,
+  "depth": 0.8,
+  "louvres": true,
+  "tower": "S"
+ }
+]
