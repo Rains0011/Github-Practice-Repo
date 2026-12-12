@@ -12,7 +12,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from p1516_kit import (G, CrossSection, Manifold, Probe, box, corbel, cut_slab, cylinder_between, relief_slab,  # noqa: E402
-                       shaft_cluster, to_trimesh, union, unit)
+                       shaft_cluster, to_trimesh, union, unit, U_of, hcourse)
 from geom import ROOT, load_blueprint, part  # noqa: E402
 
 PID = "P15"
@@ -33,9 +33,9 @@ SIDES = [
 def window_cutter(s, w, sill, spring, apex, cy, splay=0.7, wall_t=1.0):
     n = unit(s["n_out"])
     o = np.array([s["xc"], cy, 0.0])
-    straight = G.place(G.arch(w, spring, apex, sill), wall_t + 0.8, tuple(o), U, n)
-    mid = G.place(G.arch(w, spring, apex, sill), 0.01, tuple(o), U, n)
-    inner = G.place(G.arch(w + 2 * splay, spring + 0.3 * splay, apex + 1.1 * splay, sill), 0.01, tuple(o - n * (wall_t / 2 + 0.1)), U, n)
+    straight = G.place(G.arch(w, spring, apex, sill), wall_t + 0.8, tuple(o), U_of(n), n)
+    mid = G.place(G.arch(w, spring, apex, sill), 0.01, tuple(o), U_of(n), n)
+    inner = G.place(G.arch(w + 2 * splay, spring + 0.3 * splay, apex + 1.1 * splay, sill), 0.01, tuple(o - n * (wall_t / 2 + 0.1)), U_of(n), n)
     return union([straight, Manifold.batch_hull([mid, inner])])
 
 
@@ -51,10 +51,10 @@ def build_side(s, sock):
                    box((wx0, 10.0, -0.5), (wx1, 10.5, Z_SPRING_AISLE))]          # respond over the aisle junction
     # aisle arch: springing 7.6, apex 11.4, two recessed orders per face
     A = ARCH
-    cut_thru.append(G.place(G.arch(A["w"], A["spring"], A["apex"]), 1.8, (s["xc"], A["cy"], 0.0), U, n_out))
+    cut_thru.append(G.place(G.arch(A["w"], A["spring"], A["apex"]), 1.8, (s["xc"], A["cy"], 0.0), U_of(n_out), n_out))
     for face, nn in ((xe, n_out), (xi, n_in)):
-        cut_blind.append(cut_slab(G.arch(A["w"] + 0.5, A["spring"], A["apex"] + 0.25), (face, A["cy"]), nn, U, 0.2))
-        trim.append(G.hood_mould(A["w"] + 0.5, A["spring"], A["apex"] + 0.25, (s["xc"], A["cy"]), U, nn, 0.5, n=22))
+        cut_blind.append(cut_slab(G.arch(A["w"] + 0.5, A["spring"], A["apex"] + 0.25), (face, A["cy"]), nn, U_of(nn), 0.2))
+        trim.append(G.hood_mould(A["w"] + 0.5, A["spring"], A["apex"] + 0.25, (s["xc"], A["cy"]), U_of(nn), nn, 0.5, n=22))
         # impost block on the respond
         sgn = float(nn[0])
         x0, x1 = (face, face + sgn * 0.16)
@@ -65,8 +65,8 @@ def build_side(s, sock):
     cut_thru.append(window_cutter(s, Wn["w"], Wn["sill"], Wn["spring"], Wn["apex"], Wn["cy"]))
     for w_add, dep in ((0.34, 0.16), (0.68, 0.1)):                       # stepped reveals on the outside
         cut_blind.append(cut_slab(G.arch(Wn["w"] + w_add, Wn["spring"], Wn["apex"] + 0.18 * w_add / 0.34, Wn["sill"] - 0.0),
-                                  (xe, Wn["cy"]), n_out, U, dep))
-    hood = G.hood_mould(Wn["w"] + 0.68, Wn["spring"], Wn["apex"] + 0.36, (s["xc"], Wn["cy"]), U, n_out, 0.5, n=26)
+                                  (xe, Wn["cy"]), n_out, U_of(n_out), dep))
+    hood = G.hood_mould(Wn["w"] + 0.68, Wn["spring"], Wn["apex"] + 0.36, (s["xc"], Wn["cy"]), U_of(n_out), n_out, 0.5, n=26)
     trim.append(hood)
     for sgn in (-1, 1):
         sock.append(dict(name=f"P15_corbel_{s['name']}_{sgn}", kind="corbel",
@@ -75,10 +75,10 @@ def build_side(s, sock):
 
     # ---------------------------------------------------- exterior courses
     for z, y0 in ((Wn["sill"], 11.5), (12.5, 11.5), (14.5, 5.5), (19.0, 5.5), (26.0, 5.5)):
-        courses.append(G.straight_course((xe, y0, z), (xe, 21.0, z), n_out))
-    trim.append(G.sweep(G.PROFILE_PLINTH, [(xe, 11.5, 0.0), (xe, 21.0, 0.0)], nvec=n_out))
+        courses.append(hcourse((xe, y0, z), (xe, 21.0, z), n_out))
+    trim.append(hcourse((xe, 11.5, 0.0), (xe, 21.0, 0.0), n_out, G.PROFILE_PLINTH))
     # cornice + corbel table
-    trim.append(G.sweep(G.PROFILE_CORNICE, [(xe, 5.5, Z_EAVE - 0.15), (xe, 21.0, Z_EAVE - 0.15)], nvec=n_out))
+    trim.append(hcourse((xe, 5.5, Z_EAVE - 0.15), (xe, 21.0, Z_EAVE - 0.15), n_out, G.PROFILE_CORNICE))
     cb = []
     y = 5.8
     while y < 21.0:
@@ -89,31 +89,31 @@ def build_side(s, sock):
     # blind lancets either side of the window, two tiers each, plus dado roundels
     strips = [(13.25, 2.2, 12.1, 22.8), (20.1, 1.2, 11.8, 22.0)]
     for yc, w, apx1, apx2 in strips:
-        cut_blind.append(cut_slab(G.arch(w, 10.0, apx1, 3.4), (xe, yc), n_out, U, 0.15))
-        cut_blind.append(cut_slab(G.arch(w, 20.0, apx2, 13.0), (xe, yc), n_out, U, 0.15))
-        trim.append(G.hood_mould(w, 10.0, apx1, (s["xc"], yc), U, n_out, 0.5, n=14, label_len=0.15))
-        trim.append(G.hood_mould(w, 20.0, apx2, (s["xc"], yc), U, n_out, 0.5, n=14, label_len=0.15))
+        cut_blind.append(cut_slab(G.arch(w, 10.0, apx1, 3.4), (xe, yc), n_out, U_of(n_out), 0.15))
+        cut_blind.append(cut_slab(G.arch(w, 20.0, apx2, 13.0), (xe, yc), n_out, U_of(n_out), 0.15))
+        trim.append(G.hood_mould(w, 10.0, apx1, (s["xc"], yc), U_of(n_out), n_out, 0.5, n=14, label_len=0.15))
+        trim.append(G.hood_mould(w, 20.0, apx2, (s["xc"], yc), U_of(n_out), n_out, 0.5, n=14, label_len=0.15))
         # trefoil in each head
         for apx in (apx1, apx2):
-            cut_blind.append(cut_slab(G.foil(min(0.34, w * 0.3), 3, (0, apx - 0.95)), (xe, yc), n_out, U, 0.1))
+            cut_blind.append(cut_slab(G.foil(min(0.34, w * 0.3), 3, (0, apx - 0.95)), (xe, yc), n_out, U_of(n_out), 0.1))
     for yq in (12.2, 13.8, 15.4, 17.0, 18.6, 20.2):
-        cut_blind.append(cut_slab(G.foil(0.36, 4, (0, 1.75)), (xe, yq), n_out, U, 0.1))
+        cut_blind.append(cut_slab(G.foil(0.36, 4, (0, 1.75)), (xe, yq), n_out, U_of(n_out), 0.1))
     # clerestory blind window over the aisle junction (exterior face above the aisle roof, and interior)
     for face, nn in ((xe, n_out), (xi, n_in)):
-        cut_blind.append(cut_slab(G.arch(3.4, 21.0, 25.5, 14.5), (face, 8.3), nn, U, 0.3))
-    trim.append(G.hood_mould(3.4, 21.0, 25.5, (s["xc"], 8.3), U, n_out, 0.5, n=20))
+        cut_blind.append(cut_slab(G.arch(3.4, 21.0, 25.5, 14.5), (face, 8.3), nn, U_of(nn), 0.3))
+    trim.append(G.hood_mould(3.4, 21.0, 25.5, (s["xc"], 8.3), U_of(n_out), n_out, 0.5, n=20))
 
     # ---------------------------------------------------- interior
     # dado arcade below the sill course
     centres = [11.1, 12.35] + [13.667 + 1.333 * i for i in range(6)]
     for yc in centres:
-        cut_blind.append(cut_slab(G.arch(0.95, 1.9, 2.75, 0.55), (xi, yc), n_in, U, 0.12))
-        cut_blind.append(cut_slab(G.foil(0.14, 4, (0, 2.3)), (xi, yc), n_in, U, 0.2))
+        cut_blind.append(cut_slab(G.arch(0.95, 1.9, 2.75, 0.55), (xi, yc), n_in, U_of(n_in), 0.12))
+        cut_blind.append(cut_slab(G.foil(0.14, 4, (0, 2.3)), (xi, yc), n_in, U_of(n_in), 0.2))
     for z, y0 in ((WIN["sill"], 10.5), (14.5, 5.5), (19.0, 5.5)):
-        courses.append(G.straight_course((xi, y0, z), (xi, 21.0, z), n_in))
+        courses.append(hcourse((xi, y0, z), (xi, 21.0, z), n_in))
     # blind lancets between the bay shaft and the window splay
     for yc in (13.8, 20.2):
-        cut_blind.append(cut_slab(G.arch(0.8, 14.5, 17.8, 4.2), (xi, yc), n_in, U, 0.12))
+        cut_blind.append(cut_slab(G.arch(0.8, 14.5, 17.8, 4.2), (xi, yc), n_in, U_of(n_in), 0.12))
     # wall shafts on the bay line y=13 and in the end corner, up to vault springing 19.0
     xs = xi + n_in[0] * 0.12
     trim.append(shaft_cluster(xs, 13.0, 3.0, 19.0, t=(0.0, 1.0)))
@@ -131,12 +131,12 @@ def build_side(s, sock):
     yq = 6.55
     while yq < 20.9:
         if all(abs(yq - py) > 0.55 for py in pier_y):
-            cuts.append(G.place(G.foil(0.31, 4, (0, 29.2)), 0.8, ((p0 + p1) / 2, yq, 0.0), U, n_out))
+            cuts.append(G.place(G.foil(0.31, 4, (0, 29.2)), 0.8, ((p0 + p1) / 2, yq, 0.0), U_of(n_out), n_out))
         yq += 0.9
     par = par - union(cuts)
     wall_parts.append(par)
-    trim.append(G.straight_course((xe, 5.5, 29.72), (xe, 21.0, 29.72), n_out))
-    trim.append(G.straight_course((xe, 5.5, 29.05), (xe, 21.0, 29.05), n_out, G.PROFILE_DRIP))
+    trim.append(hcourse((xe, 5.5, 29.72), (xe, 21.0, 29.72), n_out))
+    trim.append(hcourse((xe, 5.5, 29.05), (xe, 21.0, 29.05), n_out, G.PROFILE_DRIP))
     # pinnacles at the parapet ends and on the bay line (separate node, may rise above the massing)
     xpn = (p0 + p1) / 2
     for yp, ss in ((5.95, 1.0), (13.0, 1.15), (20.3, 1.0)):

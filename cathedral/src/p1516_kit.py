@@ -93,3 +93,17 @@ class Probe:
     def bottom(self, x, y, z_from=-5.0):
         loc = self.hits([x, y, z_from], [0, 0, 1])
         return None if len(loc) == 0 else float(loc[:, 2].min())
+
+
+def U_of(n):
+    """u axis with u x n = -z (viewer outside the wall sees +u to the right), as gothic.hood_mould expects."""
+    return tuple(float(x) for x in np.cross([0.0, 0.0, 1.0], unit(n)))
+
+
+def hcourse(p0, p1, n, profile=None):
+    """Horizontal moulded course; path direction is chosen so the profile's b axis points up (n x t = +z)."""
+    profile = G.PROFILE_STRING_COURSE if profile is None else profile
+    p0, p1 = np.asarray(p0, float), np.asarray(p1, float)
+    if np.cross(unit(n), p1 - p0)[2] < 0:
+        p0, p1 = p1, p0
+    return G.sweep(profile, [p0, p1], nvec=unit(n))

@@ -1,5 +1,259 @@
 {
- "p15_west_elev": {"title":"P15 west wall exterior elevation (ortho, looking east)","eye":[-40,15,15],"at":[0,15,15],"ortho":36,"clay":true,"shadow":30,"sunTarget":[0,15,14],"sunDir":[-10,-8,10]},
- "p15_persp_nw": {"title":"P15 NW 3/4","eye":[-22,2,24],"at":[0,15,15],"fov":45,"clay":true,"shadow":30,"sunTarget":[0,13,14],"sunDir":[-10,-8,10]},
- "p15_int": {"title":"P15 interior, east wall from transept centre (clip)","eye":[2.5,8,6],"at":[10,16,13],"fov":60,"clay":true,"clip":{"n":[0,0,-1],"c":29},"shadow":25,"sunTarget":[5,13,10],"sunDir":[-6,-9,14]}
+ "north_elev": {
+  "title": "P16 north elevation (ortho, looking south)",
+  "sub": "portal apex 9, eave 28.6, gable 38.4, turrets 34, spires 44",
+  "eye": [
+   5,
+   70,
+   24
+  ],
+  "at": [
+   5,
+   22,
+   24
+  ],
+  "ortho": 52,
+  "clay": true,
+  "shadow": 40,
+  "sunTarget": [
+   5,
+   22,
+   22
+  ],
+  "sunDir": [
+   -6,
+   14,
+   10
+  ],
+  "far": 300
+ },
+ "ext_nw": {
+  "title": "P15+P16 exterior 3/4 from NW",
+  "eye": [
+   -24,
+   44,
+   30
+  ],
+  "at": [
+   3,
+   16,
+   18
+  ],
+  "fov": 42,
+  "clay": true,
+  "shadow": 45,
+  "sunTarget": [
+   3,
+   15,
+   18
+  ],
+  "sunDir": [
+   -12,
+   10,
+   10
+  ],
+  "far": 300
+ },
+ "ext_ne": {
+  "title": "P15+P16 exterior 3/4 from NE",
+  "eye": [
+   26,
+   44,
+   30
+  ],
+  "at": [
+   7,
+   16,
+   18
+  ],
+  "fov": 42,
+  "clay": true,
+  "shadow": 45,
+  "sunTarget": [
+   7,
+   15,
+   18
+  ],
+  "sunDir": [
+   12,
+   10,
+   10
+  ],
+  "far": 300
+ },
+ "interior": {
+  "title": "Transept interior, looking north (clip at x=9.2)",
+  "sub": "end wall, great window splay, portal, west wall shafts and dado",
+  "eye": [
+   8.2,
+   1.0,
+   2.4
+  ],
+  "at": [
+   4.5,
+   21,
+   11
+  ],
+  "fov": 70,
+  "clay": true,
+  "clip": {
+   "n": [
+    -1,
+    0,
+    0
+   ],
+   "c": 9.2
+  },
+  "shadow": 30,
+  "sunTarget": [
+   5,
+   14,
+   10
+  ],
+  "sunDir": [
+   -6,
+   -5,
+   14
+  ]
+ },
+ "interior_side": {
+  "title": "Transept interior: west wall (clip at x=9.5)",
+  "eye": [
+   8.6,
+   1.5,
+   2.6
+  ],
+  "at": [
+   0.5,
+   15,
+   10
+  ],
+  "fov": 72,
+  "clay": true,
+  "clip": {
+   "n": [
+    -1,
+    0,
+    0
+   ],
+   "c": 9.5
+  },
+  "shadow": 30,
+  "sunTarget": [
+   3,
+   14,
+   10
+  ],
+  "sunDir": [
+   6,
+   -4,
+   14
+  ]
+ },
+ "portal": {
+  "title": "P16 portal close-up",
+  "sub": "4 archivolt orders, jamb shafts, canopy wimperg, saint niches",
+  "eye": [
+   5,
+   32,
+   6
+  ],
+  "at": [
+   5,
+   22.5,
+   6.5
+  ],
+  "fov": 44,
+  "clay": true,
+  "shadow": 18,
+  "sunTarget": [
+   5,
+   22,
+   6
+  ],
+  "sunDir": [
+   -4,
+   10,
+   8
+  ]
+ },
+ "joint_corner": {
+  "title": "Joint: P15 west wall meets P16 turret/facade at y=21",
+  "eye": [
+   -9,
+   30,
+   20
+  ],
+  "at": [
+   0,
+   21,
+   20
+  ],
+  "fov": 50,
+  "clay": true,
+  "shadow": 30,
+  "sunTarget": [
+   0,
+   21,
+   18
+  ],
+  "sunDir": [
+   -10,
+   8,
+   10
+  ]
+ },
+ "crown": {
+  "title": "Gable, west turret gallery + spire",
+  "eye": [
+   -6,
+   34,
+   36
+  ],
+  "at": [
+   2,
+   22,
+   34
+  ],
+  "fov": 45,
+  "clay": true,
+  "shadow": 20,
+  "sunTarget": [
+   2,
+   22,
+   34
+  ],
+  "sunDir": [
+   -8,
+   10,
+   10
+  ]
+ },
+ "joint_aisle": {
+  "title": "Joint: nave aisle wall P11 meets transept west wall P15 at x=-0.5",
+  "sub": "also the aisle arch (springing 7.6) and clerestory over the aisle junction",
+  "eye": [
+   -9,
+   18,
+   13
+  ],
+  "at": [
+   -0.5,
+   9.5,
+   10
+  ],
+  "fov": 55,
+  "clay": true,
+  "shadow": 25,
+  "sunTarget": [
+   -2,
+   10,
+   10
+  ],
+  "sunDir": [
+   -8,
+   10,
+   10
+  ]
+ }
 }

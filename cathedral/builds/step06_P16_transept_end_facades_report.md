@@ -1,36 +1,36 @@
 # Step 6: P16 transept_end_facades — build checks
 
-Overall: **FAIL**
+Overall: **ALL PASS**
 
 | Check | Result | Detail |
 |---|---|---|
-| SM_TransepFacades manifold | PASS | status NoError, watertight True, tris 45412 |
-| SM_TransepFacades_Trim manifold | **FAIL** | status NoError, watertight False, tris 33216 |
-| SM_TransepFacades_Crown manifold | PASS | status NoError, watertight True, tris 80116 |
-| bbox within massing +0.35 (walls+trim; foundation -0.5 ok) | **FAIL** | max overshoot 1.145 m; bbox [-3.29, 20.72, -0.5]..[14.27, 24.29, 38.6], massing [-3.124, 20.876, 0.0]..[13.124, 24.124, 44.0] |
-| crown node envelope (documented) | PASS | crown bbox [-3.01, 20.86, 4.86]..[13.01, 24.01, 44.0] |
-| eave / cornice top 28.6 | **FAIL** | probe down at (5,22.2) from z=33 -> 28.52500076384417 (wall 10.0) |
-| gable apex 38.4 (coping top, +0.12 allowed) | **FAIL** | probe down at (5,21.5) -> 38.604 |
+| SM_TransepFacades manifold | PASS | status NoError, watertight True, tris 40616 |
+| SM_TransepFacades_Trim manifold | PASS | status NoError, watertight True, tris 30580 |
+| SM_TransepFacades_Crown manifold | PASS | status NoError, watertight True, tris 108536 |
+| bbox within massing +0.35 (walls+trim; foundation -0.5 ok) | PASS | max overshoot 0.164 m; bbox [-3.29, 20.72, -0.5]..[13.29, 24.29, 38.5], massing [-3.124, 20.876, 0.0]..[13.124, 24.124, 44.0] |
+| crown node envelope (documented) | PASS | crown bbox [-3.08, 20.86, 4.86]..[13.08, 24.08, 44.0] |
+| eave / cornice top 28.6 | PASS | probe down at (5,22.25) from z=33 -> 28.600000381469727 (wall 10.0) |
+| gable apex 38.4 (coping top, +0.12 allowed) | PASS | probe down at (5,21.5) -> 38.502 |
 | turret shaft/gallery top 34.0 | PASS | max z of turret body 34.000 |
 | spire tip 44.0 (west turret) | PASS | max z of crown above west turret 44.000 |
 | east turret finial broken (stub) | PASS | east tip 43.400 |
-| portal apex 9.0 | **FAIL** | upward probe at (5,21.2) -> [0.0] |
+| portal apex 9.0 | PASS | upward probe at (5,21.2) -> [9.0] |
 | portal clear 4.0 m wide at z=1.0 (x 3.0..7.0, ray along +y) | PASS | blocked x: [] |
 | portal clear 4.0 m wide at z=2.0 (x 3.0..7.0, ray along +y) | PASS | blocked x: [] |
 | pierce great window z=16 (x=3.5) | PASS | wall None, trim None |
 | pierce portal z=3 centre | PASS | wall None, trim None |
 | solid wall above window head (ray z=29.5 hits) | PASS | hit at 2.0 |
-| attach P16-P15 touch at y=21 | **FAIL** | P15 mesh max y 0.6200000047683716, P16 mesh min |y| 20.720 |
-| triangle budget 600k | PASS | 158744 tris |
+| attach P16-P15 touch at y=21 | PASS | P15 mesh max y 21.0, P16 wall-mass min |y| 21.000 (interior dressing projects 0.16 from x>=1.0, turret trim clipped at y=21) |
+| triangle budget 600k | PASS | 179732 tris |
 | openings registered (2 portals + 2 great windows) | PASS | 4 registered |
 
 ## Meshes
 
 | Node | Material | Triangles |
 |---|---|---|
-| SM_TransepFacades | M_Stone_Sandstone_Soot | 45412 |
-| SM_TransepFacades_Trim | M_Stone_Trim_Carved | 33216 |
-| SM_TransepFacades_Crown | M_Stone_Trim_Carved | 80116 |
+| SM_TransepFacades | M_Stone_Sandstone_Soot | 40616 |
+| SM_TransepFacades_Trim | M_Stone_Trim_Carved | 30580 |
+| SM_TransepFacades_Crown | M_Stone_Trim_Carved | 108536 |
 
 ## Notes
 

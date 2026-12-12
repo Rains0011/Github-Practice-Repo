@@ -4,10 +4,10 @@ Overall: **ALL PASS**
 
 | Check | Result | Detail |
 |---|---|---|
-| SM_TransepSideWalls manifold | PASS | status NoError, watertight True, tris 58428 |
-| SM_TransepSideWalls_Trim manifold | PASS | status NoError, watertight True, tris 29588 |
+| SM_TransepSideWalls manifold | PASS | status NoError, watertight True, tris 58356 |
+| SM_TransepSideWalls_Trim manifold | PASS | status NoError, watertight True, tris 29612 |
 | SM_TransepSideWalls_Pinnacles manifold | PASS | status NoError, watertight True, tris 28656 |
-| bbox within massing +0.35 (walls+trim; foundation to -0.5 allowed) | PASS | max overshoot 0.350 m; bbox [-0.85, 5.5, -0.62]..[10.85, 21.0, 29.84], massing [-0.5, 5.5, 0.0]..[10.5, 21.0, 29.8] |
+| bbox within massing +0.35 (walls+trim; foundation to -0.5 allowed) | PASS | max overshoot 0.350 m; bbox [-0.85, 5.5, -0.5]..[10.85, 21.0, 29.8], massing [-0.5, 5.5, 0.0]..[10.5, 21.0, 29.8] |
 | pinnacle top (documented overshoot) | PASS | pinnacle tops z 33.27; xy within wall footprint |
 | eave / wall top 28.6 | PASS | probe down at (0.3,15) -> 28.600000381469727 |
 | parapet top 29.8 | PASS | probe down on parapet rail (-0.25,16.3) -> 29.799999237060547 |
@@ -29,15 +29,15 @@ Overall: **ALL PASS**
 | attach P11-P15 touch at x=-0.5 (west face) | PASS | P11 massing max x -0.5; ray from x=-1.0 hits my wall after 0.5 |
 | attach P11-P15 touch at x=10.5 (east face, choir aisle wall) | PASS | P11 choir wall min x 10.5; ray hits my wall after 0.5 |
 | attach P16-P15 touch at y=21 (end face) | PASS | max y of P15 walls+trim 21.000 |
-| triangle budget 120k | PASS | 116672 tris |
+| triangle budget 120k | PASS | 116624 tris |
 | openings registered (blueprint W_transept_side count 4) | PASS | 4 registered |
 
 ## Meshes
 
 | Node | Material | Triangles |
 |---|---|---|
-| SM_TransepSideWalls | M_Stone_Sandstone_Soot | 58428 |
-| SM_TransepSideWalls_Trim | M_Stone_Trim_Carved | 29588 |
+| SM_TransepSideWalls | M_Stone_Sandstone_Soot | 58356 |
+| SM_TransepSideWalls_Trim | M_Stone_Trim_Carved | 29612 |
 | SM_TransepSideWalls_Pinnacles | M_Stone_Trim_Carved | 28656 |
 
 ## Notes
