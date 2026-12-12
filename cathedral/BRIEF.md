@@ -22,7 +22,7 @@ The design borrows the style, not any specific game's assets, characters or leve
 
 | Cologne Cathedral (real building) | Used here |
 |---|---|
-| Twin west towers with openwork octagonal spires and cross-flower finials; towers ≈ building length | 2 towers to 77 m on an 80 m long building |
+| Twin west towers with openwork octagonal spires and cross-flower finials; towers ≈ building length | 2 towers to 84 m on an 80 m long building |
 | Basilica with aisles, steep 60° lead roof, ridge cresting | Single aisles (Cologne has double; scaled for a game space), 60° roof |
 | Chevet: apse, ambulatory, radiating chapels | Half-decagon apse, ambulatory R 11 m, 5 radiating chapels |
 | Flying buttresses with crocketed pinnacles | Single-tier flyers at every bay, pinnacles on every buttress |
@@ -40,7 +40,7 @@ The design borrows the style, not any specific game's assets, characters or leve
 - **1 unit = 1 m.** glTF export is in metres; UE's importer converts to centimetres.
 - **Z-up, +X = east** (altar end), **+Y = north**. The west façade faces −X.
 - **Origin = bottom-center of the footprint bounding box, at floor/ground level (z = 0).** The checker verifies this.
-- **Global bbox:** x −40…40, y −24…24, z −1.3…77.0 (80 × 48 × 78.3 m). Only the pool basin goes below z = 0.
+- **Global bbox:** x −40…40, y −24…24, z −1.3…84.0 (80 × 48 × 85.3 m). Only the pool basin goes below z = 0.
 - Walls carry a 0.5 m foundation course below z = 0 to seal against the slab edge.
 
 ## 3. Key levels (m)
@@ -162,7 +162,7 @@ images) should go in `refs/input/`, and they'll be compared against these views 
 
 ## 10. Open decisions (defaults in brackets)
 
-1. **Scale** [80 m long, 77 m towers, close to Cologne's own tower-to-length ratio]. It could be scaled to about 60%
+1. **Scale** [80 m long, 84 m towers, close to Cologne's own tower-to-length ratio]. It could be scaled to about 60%
    for a smaller "parish" church.
 2. **Pool location** [centre of the crossing, under the oculus]. Alternative: an axial chapel or a separate baptistery.
 3. **Interior completeness** [fully enterable nave, aisles, transept, choir, ambulatory; towers hollow but closed above the ground floor].
