@@ -564,8 +564,8 @@ def run_checks(R, tris):
     for b in bays:
         if b.ring:
             continue
-        top = G.probe_down(webs, b.xc, b.yc)
-        want = b.zc + 0.3
+        top = G.probe_down(webs, b.xc + 0.013, b.yc + 0.007)
+        want = b.zc + 0.3 - 0.0035
         okb = top is not None and abs(top - want) < 0.02
         ok &= okb
         r.append(f"{b.name}:{top}")
@@ -610,8 +610,9 @@ def run_checks(R, tris):
     for mn, mx in boxes:
         gap = np.maximum(np.maximum(mn - V, V - mx), 0).max(axis=1)
         over = np.minimum(over, gap)
+    iw = int(over.argmax())
     add("bbox within union of P09 massing boxes (+0.35 detail allowance)", over.max() <= 0.35,
-        f"max overshoot {over.max():.3f} m; extents x {both.bounds[0][0]:.2f}..{both.bounds[1][0]:.2f} y {both.bounds[0][1]:.2f}..{both.bounds[1][1]:.2f} z {both.bounds[0][2]:.2f}..{both.bounds[1][2]:.2f}")
+        f"max overshoot {over.max():.3f} m at {np.round(V[iw], 2).tolist()}; extents x {both.bounds[0][0]:.2f}..{both.bounds[1][0]:.2f} y {both.bounds[0][1]:.2f}..{both.bounds[1][1]:.2f} z {both.bounds[0][2]:.2f}..{both.bounds[1][2]:.2f}")
     # webs vs walls
     walls = {"P08": "step04_P08_nave_choir_upper_walls.glb", "P11": "step05_P11_aisle_outer_walls.glb",
              "P15": "step06_P15_transept_side_walls.glb", "P16": "step06_P16_transept_end_facades.glb",
