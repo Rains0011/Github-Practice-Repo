@@ -101,10 +101,10 @@ def chimera(var=0, dmg=None):
     P.append(hd)
     for s in (-1, 1):                                                                    # half-spread wings
         root = np.array((0.2, 0.14 * s, 0.62))
-        pts = [root, root + (-0.06, 0.4 * s, 0.34), root + (-0.2, 0.55 * s, 0.1), root + (-0.15, 0.42 * s, -0.12),
+        pts = [root, root + (-0.06, 0.3 * s, 0.34), root + (-0.2, 0.38 * s, 0.1), root + (-0.15, 0.3 * s, -0.12),
                root + (-0.05, 0.12 * s, -0.12)]
-        w = union([plate(pts, 0.018), cone(root, root + (-0.06, 0.4 * s, 0.34), 0.03, 0.015, 5),
-                   cone(root, root + (-0.2, 0.55 * s, 0.1), 0.028, 0.012, 5)])
+        w = union([plate(pts, 0.018), cone(root, root + (-0.06, 0.3 * s, 0.34), 0.03, 0.015, 5),
+                   cone(root, root + (-0.2, 0.38 * s, 0.1), 0.028, 0.012, 5)])
         P.append(pivot_rot(w, tuple(root), (-(spread - 40) * s * 0.3, 0, 0)))
     for i in range(4):
         P.append(cone((0.07, 0, 0.33 + 0.1 * i), (-0.0, 0, 0.4 + 0.1 * i), 0.03, 0.0, 5))
@@ -124,7 +124,7 @@ def _robe_body(angel=False, var=0):
     rx = [0.145, 0.14, 0.125, 0.105, 0.095, 0.1, 0.105, 0.085, 0.05, 0.035]
     ry = [0.16, 0.155, 0.135, 0.115, 0.105, 0.115, 0.14, 0.13, 0.07, 0.04]
     fo = [0.16, 0.15, 0.13, 0.1, 0.08, 0.05, 0.04, 0.03, 0.02, 0.0]
-    return robe(zs, rx, ry, fo, k=7 + var % 3, phase=var * 0.9, n=28, twist=0.04)
+    return robe(zs, rx, ry, fo, k=7 + var % 3, phase=var * 0.9, n=22, twist=0.04)
 
 def saint(var=0, dmg=None):
     r = np.random.default_rng(300 + var)
@@ -140,7 +140,7 @@ def saint(var=0, dmg=None):
     P.append(limb((0, 0, zt + 0.7), (0.0, 0, zt + 0.78), 0.05, 0.04))                    # neck
     hood = var % 2 == 0
     tilt = r.uniform(-8, 8); yawh = r.uniform(-12, 12)
-    head = [ell((0.0, 0, 0), (0.055, 0.048, 0.065), seg=10)]
+    head = [ell((0.0, 0, 0), (0.055, 0.048, 0.065), seg=8)]
     face = [cone((0.03, 0, -0.005), (0.075, 0, -0.012), 0.013, 0.0, 4)]                   # nose
     head += face
     head += [ell((0.02, 0.035 * s, 0.02), (0.03, 0.022, 0.012)) for s in (-1, 1)]       # brow
