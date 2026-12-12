@@ -1,0 +1,4 @@
+{
+ "garg_chevet": {"title":"P24 gargoyles on chevet (P20)","eye":[36,-12,31],"at":[27.9,-5.4,28.5],"fov":38,"shadow":20,"sunDir":[20,-30,50],"sunTarget":[28,-5,28]},
+ "garg_close": {"title":"P24 gargoyle close","eye":[31.5,-11,30.5],"at":[27.9,-5.4,28.5],"fov":30,"shadow":12,"sunDir":[20,-30,50],"sunTarget":[28,-5,28]}
+}

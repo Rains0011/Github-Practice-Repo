@@ -1,2 +1,3 @@
 tools/render/node_modules/
 __pycache__/
+builds/cathedral_full.glb
