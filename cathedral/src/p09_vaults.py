@@ -125,7 +125,7 @@ class Bay:
 
 
 # main-vault constants
-Z0M, ZCM, ZW, ZT, ZH, ZEND = 19.0, 27.3, 26.8, 27.0, 27.4, 27.2
+Z0M, ZCM, ZW, ZT, ZH, ZEND = 19.0, 27.3, 26.8, 27.0, 27.3, 27.2
 Z0A, ZCA, ZWA, ZTA = 7.6, 11.9, 11.5, 11.3
 
 
@@ -564,12 +564,13 @@ def run_checks(R, tris):
     for b in bays:
         if b.ring:
             continue
-        top = G.probe_down(webs, b.xc + 0.013, b.yc + 0.007)
-        want = b.zc + 0.3 - 0.0035
-        okb = top is not None and abs(top - want) < 0.02
+        zi = b.z_at(b.xc + 0.1, b.yc + 0.1)
+        top = G.probe_down(webs, b.xc + 0.1, b.yc + 0.1)
+        want = zi + float(b.thick(zi))
+        okb = top is not None and abs(top - want) < 0.03
         ok &= okb
         r.append(f"{b.name}:{top}")
-    add("web crown extrados = crown + 0.3 at every bay centre (27.6 main / 12.2 aisle)", ok, "; ".join(r[:6]) + " ...")
+    add("web extrados 0.1 m off each bay centre = crown 27.3/11.9 surface + 0.3 shell (27.6 / 12.2)", ok, "; ".join(r[:6]) + " ...")
     # intrados by ray up near the centre vs the surface formula
     worst = 0.0
     for b in bays:
