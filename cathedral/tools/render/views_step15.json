@@ -1,0 +1,290 @@
+{
+ "clerestory_ext": {
+  "title": "P22 - clerestory window, exterior close-up (with walls)",
+  "sub": "tracery 4 lights, transom, sub-arches, foils; glass behind bars",
+  "eye": [
+   -12.5,
+   13.5,
+   22.5
+  ],
+  "at": [
+   -17.5,
+   5,
+   20
+  ],
+  "fov": 42,
+  "shadow": 22,
+  "sunTarget": [
+   -17.5,
+   5,
+   20
+  ],
+  "sunDir": [
+   -6,
+   14,
+   10
+  ]
+ },
+ "great_rose": {
+  "title": "P16 north great window with rose (exterior, ortho)",
+  "sub": "6 lights, 2 transoms, 12-petal rose",
+  "eye": [
+   5,
+   70,
+   21
+  ],
+  "at": [
+   5,
+   21.5,
+   20
+  ],
+  "ortho": 20,
+  "shadow": 25,
+  "sunTarget": [
+   5,
+   22,
+   20
+  ],
+  "sunDir": [
+   2,
+   14,
+   6
+  ],
+  "far": 300
+ },
+ "int_west": {
+  "title": "Interior looking west to the great west window (glass lit by sun behind)",
+  "sub": "dark scene, sun low in the west",
+  "eye": [
+   -8,
+   0,
+   4.5
+  ],
+  "at": [
+   -37,
+   0,
+   20
+  ],
+  "fov": 55,
+  "bg": "#07080c",
+  "env": 0.15,
+  "hemi": 0.25,
+  "sunIntensity": 4.5,
+  "sunColor": "#ffd9a0",
+  "sunTarget": [
+   -36,
+   0,
+   20
+  ],
+  "sunDir": [
+   -14,
+   -1,
+   7
+  ],
+  "shadow": 40,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 30
+  }
+ },
+ "west_ext": {
+  "title": "West window exterior (with towers)",
+  "sub": "6 lights, 2 transoms, grouped sub-arches",
+  "eye": [
+   -62,
+   -6,
+   19
+  ],
+  "at": [
+   -37,
+   0,
+   21
+  ],
+  "fov": 40,
+  "shadow": 30,
+  "sunTarget": [
+   -37,
+   0,
+   21
+  ],
+  "sunDir": [
+   -14,
+   -6,
+   9
+  ]
+ },
+ "chapels": {
+  "title": "Radiating chapel windows (exterior)",
+  "sub": "2 lights, foil head",
+  "eye": [
+   52,
+   -9,
+   6
+  ],
+  "at": [
+   38,
+   -3,
+   6
+  ],
+  "fov": 55,
+  "shadow": 26,
+  "sunTarget": [
+   36,
+   -4,
+   6
+  ],
+  "sunDir": [
+   10,
+   -6,
+   8
+  ]
+ },
+ "transept_side": {
+  "title": "Transept side window, 22 m lancets with 2 transoms",
+  "sub": "exterior, west side of the north arm",
+  "eye": [
+   -12,
+   17,
+   12
+  ],
+  "at": [
+   0,
+   17,
+   13
+  ],
+  "fov": 50,
+  "shadow": 30,
+  "sunTarget": [
+   0,
+   17,
+   13
+  ],
+  "sunDir": [
+   -12,
+   6,
+   9
+  ]
+ },
+ "belfry": {
+  "title": "Belfry louvres (north tower, east face)",
+  "sub": "oak slats in stone frame, no glass",
+  "eye": [
+   -21,
+   9.5,
+   50.5
+  ],
+  "at": [
+   -29.4,
+   9.5,
+   51
+  ],
+  "fov": 38,
+  "shadow": 14,
+  "sunTarget": [
+   -29.4,
+   9.5,
+   51
+  ],
+  "sunDir": [
+   10,
+   -4,
+   8
+  ]
+ },
+ "int_clerestory": {
+  "title": "Nave clerestory from inside, glass backlit",
+  "sub": "dark scene",
+  "eye": [
+   -14,
+   -3.5,
+   8
+  ],
+  "at": [
+   -14,
+   5,
+   21
+  ],
+  "fov": 55,
+  "bg": "#07080c",
+  "env": 0.15,
+  "hemi": 0.3,
+  "sunIntensity": 4.5,
+  "sunColor": "#ffd9a0",
+  "sunTarget": [
+   -14,
+   5,
+   20
+  ],
+  "sunDir": [
+   0,
+   14,
+   9
+  ],
+  "shadow": 30,
+  "clip": {
+   "n": [
+    0,
+    0,
+    -1
+   ],
+   "c": 30
+  }
+ },
+ "fleche": {
+  "title": "Crossing fl\u00e8che windows (W_fleche) and belfry-level tower windows",
+  "sub": "single lancet + foil head, glass",
+  "eye": [
+   22,
+   -14,
+   41
+  ],
+  "at": [
+   5,
+   0,
+   38.5
+  ],
+  "fov": 38,
+  "shadow": 30,
+  "sunTarget": [
+   5,
+   0,
+   38
+  ],
+  "sunDir": [
+   8,
+   -8,
+   9
+  ],
+  "far": 300
+ },
+ "tower_win": {
+  "title": "W_tower window (north tower, west face) exterior",
+  "sub": "2 lights, transom, foil",
+  "eye": [
+   -58,
+   10,
+   28
+  ],
+  "at": [
+   -38,
+   9.5,
+   28
+  ],
+  "fov": 40,
+  "shadow": 24,
+  "sunTarget": [
+   -38,
+   9.5,
+   28
+  ],
+  "sunDir": [
+   -12,
+   -5,
+   9
+  ]
+ }
+}
