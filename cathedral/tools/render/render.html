@@ -23,8 +23,12 @@ const scene = new THREE.Scene(); scene.background = new THREE.Color(V.bg || '#2a
 scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
 scene.environmentIntensity = V.env ?? 0.6;
 scene.add(new THREE.HemisphereLight('#cfd8e6', '#3a3430', 0.8));
-const sun = new THREE.DirectionalLight('#fff4e0', 2.2); sun.position.copy(T([-6, -9, 14])); sun.target.position.copy(T([5, 0, 0]));
-sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, near: 1, far: 50 });
+// Sun: V.sunTarget (church coords), V.sunDir (vector toward the sun), V.shadow (half extent of shadow box, m).
+const sT = V.sunTarget || [5, 0, 0], sD = V.sunDir || [-6, -9, 14], sE = V.shadow || 10;
+const sL = Math.hypot(...sD), sP = sT.map((c, i) => c + sD[i] / sL * sE * 2.5);
+const sun = new THREE.DirectionalLight(V.sunColor || '#fff4e0', V.sunIntensity ?? 2.2); sun.position.copy(T(sP)); sun.target.position.copy(T(sT));
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); Object.assign(sun.shadow.camera, { left: -sE, right: sE, top: sE, bottom: -sE, near: 0.5, far: sE * 6 });
+if (V.hemi !== undefined) scene.children.filter(o => o.isHemisphereLight).forEach(h => h.intensity = V.hemi);
 sun.shadow.bias = -0.0005; scene.add(sun, sun.target);
 const clip = V.clip ? [new THREE.Plane(new THREE.Vector3(...V.clip.n), V.clip.c)] : [];
 const loader = new GLTFLoader();
@@ -35,7 +39,7 @@ for (const f of q.get('glb').split(',')) {
     o.castShadow = o.receiveShadow = true;
     const m = o.material; m.clippingPlanes = clip; m.clipShadows = true;
     if (clip.length) m.side = THREE.DoubleSide;
-    if (V.clay && m.name === 'M_Stone_PoolMarble') { m.color.set('#b9b2a6'); m.roughness = 0.8; }
+    if (V.clay && /^M_Stone|^M_Roof|^CTX_Floor/.test(m.name)) { m.color.set(m.name.startsWith('M_Roof') ? '#7d8288' : '#b9b2a6'); m.roughness = 0.85; m.metalness = 0; }
     if (m.name === 'M_Water') { m.transparent = true; m.opacity = V.waterOpacity ?? 0.55; m.depthWrite = false; o.castShadow = false; o.renderOrder = 2; }
     if (m.name === 'M_Glass_Stained') { m.transparent = true; o.castShadow = false; }
     if (m.name === 'CTX_Figure' && V.figureOpacity !== undefined) { m.transparent = true; m.opacity = V.figureOpacity; }
@@ -44,9 +48,11 @@ for (const f of q.get('glb').split(',')) {
   scene.add(g.scene);
 }
 let cam;
-if (V.ortho) { const h = V.ortho / 2, a = W / H; cam = new THREE.OrthographicCamera(-h * a, h * a, h, -h, 0.1, 200); }
-else cam = new THREE.PerspectiveCamera(V.fov || 35, W / H, 0.05, 200);
+if (V.ortho) { const h = V.ortho / 2, a = W / H; cam = new THREE.OrthographicCamera(-h * a, h * a, h, -h, 0.1, V.far || 400); }
+else cam = new THREE.PerspectiveCamera(V.fov || 35, W / H, V.near || 0.05, V.far || 400);
 cam.position.copy(T(V.eye)); cam.up.copy(V.up ? T(V.up) : new THREE.Vector3(0, 1, 0)); cam.lookAt(T(V.at));
+if (V.lights) for (const L of V.lights) { const l = new THREE.PointLight(L.color || '#ffb347', L.intensity ?? 30, L.range ?? 0, 2); l.position.copy(T(L.p)); scene.add(l); }
+if (V.fog) scene.fog = new THREE.FogExp2(V.bg || '#2a2e35', V.fog);
 if (V.lantern) for (const p of V.lantern) { const l = new THREE.PointLight('#ffb347', 1.5, 4); l.position.copy(T(p)); scene.add(l); }
 renderer.render(scene, cam);
 window.READY = true;

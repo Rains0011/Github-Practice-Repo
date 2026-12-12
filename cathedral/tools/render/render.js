@@ -16,7 +16,7 @@ const srv = http.createServer((req, res) => {
     page.on('console', m => { if (m.type() === 'error') console.error(v, m.text()); });
     page.on('pageerror', e => console.error(v, e.message));
     const url = `${base}/tools/render/render.html?views=/${views}&view=${v}&glb=${glbs.map(g => '/' + g).join(',')}`;
-    await page.goto(url); await page.waitForFunction('window.READY === true', null, { timeout: 120000 });
+    await page.goto(url); await page.waitForFunction('window.READY === true', null, { timeout: 900000 });
     const out = path.join(ROOT, `${prefix}_${v}.png`); await page.screenshot({ path: out }); console.log(out);
     await page.close();
   }
