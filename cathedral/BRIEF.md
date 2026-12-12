@@ -55,7 +55,7 @@ The design borrows the style, not any specific game's assets, characters or leve
 | Clerestory sill / window apex | 14.5 / 25.5 |
 | Main vault springing / crown (crossing crown) | 19.0 / 27.3 (28.2) |
 | Main eaves (behind parapet) / ridge | 28.6 / 37.26 |
-| Tower parapet / belfry top / spire tip / finial | 45.0 / 56.0 / 74.0 / 77.0 |
+| Tower parapet / belfry top / spire tip / finial | 45.0 / 56.0 / 81.0 / 84.0 (spire raised from 74 / 77 during the build for slenderer, Cologne-like proportions) |
 | Flèche finial | 56.0 |
 
 Roof rule: ridge = eave + half-span × tan 60°. All gables pass this check. Gable walls stand
