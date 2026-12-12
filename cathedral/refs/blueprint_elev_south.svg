@@ -647,4 +647,6 @@
 <polygon points="517.9,580.0 510.0,580.0 510.0,886.0 517.9,886.0" fill="#bdb095" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="412.1,580.0 400.9,580.0 400.9,886.0 412.1,886.0" fill="#b2a68c" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="529.1,580.0 517.9,580.0 517.9,886.0 529.1,886.0" fill="#b2a68c" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,886.0 780.0,886.0 780.0,346.0 60.0,346.0" fill="#818181" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,886.0 780.0,886.0 780.0,616.0 60.0,616.0" fill="#818181" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 </svg>

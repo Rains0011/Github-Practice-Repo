@@ -359,6 +359,7 @@
 <polygon points="415.5,535.0 420.0,535.0 420.0,395.5 415.5,395.5" fill="#b0a28a" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="510.0,296.5 514.5,296.5 514.5,157.0 510.0,157.0" fill="#b0a28a" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="510.0,535.0 514.5,535.0 514.5,395.5 510.0,395.5" fill="#b0a28a" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,562.0 780.0,562.0 780.0,130.0 60.0,130.0" fill="#898989" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="168.0,391.0 636.0,391.0 636.0,346.0 168.0,346.0" fill="#59646e" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="636.0,301.0 168.0,301.0 168.0,346.0 636.0,346.0" fill="#32383d" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="510.0,535.0 510.0,157.0 465.0,157.0 465.0,535.0" fill="#32383d" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
@@ -655,6 +656,7 @@
 <polygon points="158.8,416.1 159.2,416.1 160.5,413.0 157.5,413.0" fill="#4e483e" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="159.2,416.1 159.4,416.4 162.6,415.1 160.5,413.0" fill="#4e483e" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="159.4,416.4 159.4,416.8 162.6,418.1 162.6,415.1" fill="#4e483e" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,562.0 780.0,562.0 780.0,130.0 60.0,130.0" fill="#898989" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="159.4,245.4 159.2,245.1 158.8,245.1 158.6,245.4 158.6,245.8 158.8,246.0 159.2,246.0 159.4,245.8" fill="#807665" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="159.4,446.2 159.2,446.0 158.8,446.0 158.6,446.2 158.6,446.6 158.8,446.9 159.2,446.9 159.4,446.6" fill="#807665" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="138.4,224.3 138.1,224.1 137.7,224.1 137.5,224.3 137.5,224.7 137.7,224.9 138.1,224.9 138.4,224.7" fill="#807665" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
@@ -724,4 +726,6 @@
 <text x="132.0" y="346.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a1010" stroke="#f6f3ec" stroke-width="3" paint-order="stroke">P21</text>
 <text x="465.0" y="346.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a1010" stroke="#f6f3ec" stroke-width="3" paint-order="stroke">P18</text>
 <text x="646.6" y="364.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a1010" stroke="#f6f3ec" stroke-width="3" paint-order="stroke">P23</text>
+<text x="420.0" y="346.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a1010" stroke="#f6f3ec" stroke-width="3" paint-order="stroke">P24</text>
+<text x="420.0" y="346.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#7a1010" stroke="#f6f3ec" stroke-width="3" paint-order="stroke">P26</text>
 </svg>

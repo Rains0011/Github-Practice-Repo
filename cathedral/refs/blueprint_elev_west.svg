@@ -628,4 +628,6 @@
 <polygon points="395.5,614.0 373.5,614.0 373.5,1054.0 395.5,1054.0" fill="#766d5c" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="164.5,1054.0 186.5,1054.0 186.5,614.0 164.5,614.0" fill="#766d5c" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 <polygon points="483.5,614.0 461.5,614.0 461.5,1054.0 483.5,1054.0" fill="#766d5c" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,1054.0 588.0,1054.0 588.0,394.0 60.0,394.0" fill="#727272" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="60.0,1054.0 588.0,1054.0 588.0,724.0 60.0,724.0" fill="#727272" stroke="#2a2622" stroke-width="0.6" stroke-linejoin="round"/>
 </svg>

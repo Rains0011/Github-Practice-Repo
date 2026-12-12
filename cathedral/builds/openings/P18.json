@@ -1,0 +1,170 @@
+[
+ {
+  "family": "W_fleche",
+  "center": [
+   6.75,
+   0.0
+  ],
+  "u_axis": [
+   -0.0,
+   1.0
+  ],
+  "normal": [
+   1.0,
+   0.0
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   6.2374,
+   1.2374
+  ],
+  "u_axis": [
+   -0.707107,
+   0.707107
+  ],
+  "normal": [
+   0.707107,
+   0.707107
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   5.0,
+   1.75
+  ],
+  "u_axis": [
+   -1.0,
+   0.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   3.7626,
+   1.2374
+  ],
+  "u_axis": [
+   -0.707107,
+   -0.707107
+  ],
+  "normal": [
+   -0.707107,
+   0.707107
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   3.25,
+   0.0
+  ],
+  "u_axis": [
+   -0.0,
+   -1.0
+  ],
+  "normal": [
+   -1.0,
+   0.0
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   3.7626,
+   -1.2374
+  ],
+  "u_axis": [
+   0.707107,
+   -0.707107
+  ],
+  "normal": [
+   -0.707107,
+   -0.707107
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   5.0,
+   -1.75
+  ],
+  "u_axis": [
+   1.0,
+   -0.0
+  ],
+  "normal": [
+   -0.0,
+   -1.0
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ },
+ {
+  "family": "W_fleche",
+  "center": [
+   6.2374,
+   -1.2374
+  ],
+  "u_axis": [
+   0.707107,
+   0.707107
+  ],
+  "normal": [
+   0.707107,
+   -0.707107
+  ],
+  "width": 1.0,
+  "sill": 36.5,
+  "spring": 39.4,
+  "apex": 40.75,
+  "depth": 0.5,
+  "lights": 1
+ }
+]
