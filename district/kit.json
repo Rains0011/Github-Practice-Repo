@@ -1,0 +1,758 @@
+{
+ "meta": {
+  "units": "m",
+  "axes": "Z-up, +X along facade, +Y into building, street face y=0",
+  "grid": {
+   "horizontal_m": 1.0,
+   "storey_lines_z": [
+    0,
+    4.5,
+    8.0,
+    11.5
+   ],
+   "ground_storey_h": 4.5,
+   "upper_storey_h": 3.5,
+   "ground_floor_z": 1.0,
+   "eaves_z": 11.5,
+   "house_depth": 8.0,
+   "wall_thickness": 0.5,
+   "roof_pitch_deg": 60,
+   "ridge_rise": 6.928,
+   "bay_w": 3.0
+  },
+  "pivot": "bottom-left corner of the street face (x=0,y=0,z=0) of each piece; storey pieces local z=0 at their storey line; roof pieces local z=0 at eaves line on street face",
+  "uv": "box-projected in piece-local metres, 1 UV = 1 m; trim pieces UV u along length, v across profile (trim sheet)",
+  "max_projection_m": 0.25,
+  "style": "../STYLE.md",
+  "textures": [
+   "T_Ashlar_N",
+   "T_Trim_N",
+   "T_Slate_N",
+   "T_Wood_N",
+   "D_Soot_Streak",
+   "D_Water_Stain",
+   "D_Crack",
+   "D_Moss"
+  ]
+ },
+ "pieces": [
+  {
+   "id": "Wall_Plain_1m_G",
+   "group": "A",
+   "size_m": [
+    1,
+    0.5,
+    4.5
+   ],
+   "desc": "Plain ashlar wall section, street face y=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Wall_Plain_1m_U",
+   "group": "A",
+   "size_m": [
+    1,
+    0.5,
+    3.5
+   ],
+   "desc": "Plain ashlar wall section, street face y=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Wall_Plain_2m_G",
+   "group": "A",
+   "size_m": [
+    2,
+    0.5,
+    4.5
+   ],
+   "desc": "Plain ashlar wall section, street face y=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Wall_Plain_2m_U",
+   "group": "A",
+   "size_m": [
+    2,
+    0.5,
+    3.5
+   ],
+   "desc": "Plain ashlar wall section, street face y=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Wall_Plain_3m_G",
+   "group": "A",
+   "size_m": [
+    3,
+    0.5,
+    4.5
+   ],
+   "desc": "Plain ashlar wall section, street face y=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Wall_Plain_3m_U",
+   "group": "A",
+   "size_m": [
+    3,
+    0.5,
+    3.5
+   ],
+   "desc": "Plain ashlar wall section, street face y=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Wall_Window_3m_G",
+   "group": "A",
+   "size_m": [
+    3,
+    0.5,
+    4.5
+   ],
+   "desc": "Wall with pointed window opening (two-centred, rise/span 0.94), projecting stone sill and hood mould",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 1500,
+   "opening": {
+    "width": 1.2,
+    "x_center": 1.5,
+    "sill": 1.8,
+    "spring": 3.1,
+    "apex": 4.228
+   }
+  },
+  {
+   "id": "Wall_Window_3m_U",
+   "group": "A",
+   "size_m": [
+    3,
+    0.5,
+    3.5
+   ],
+   "desc": "Wall with pointed window opening (two-centred, rise/span 0.94), projecting stone sill and hood mould",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 1500,
+   "opening": {
+    "width": 1.2,
+    "x_center": 1.5,
+    "sill": 0.6,
+    "spring": 2.0,
+    "apex": 3.128
+   }
+  },
+  {
+   "id": "Wall_Door_3m_G",
+   "group": "A",
+   "size_m": [
+    3,
+    0.5,
+    4.5
+   ],
+   "desc": "Ground wall with pointed door opening, hood mould; threshold at z=1.0",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 1500,
+   "opening": {
+    "width": 1.2,
+    "x_center": 1.5,
+    "sill": 1.0,
+    "spring": 3.1,
+    "apex": 4.228
+   }
+  },
+  {
+   "id": "Corner_Out_G",
+   "group": "A",
+   "size_m": [
+    0.5,
+    0.5,
+    4.5
+   ],
+   "desc": "Outer corner quoin column; placed at x=-0.5..0 (left end) or x=W..W+0.5 (right end) of a facade run; alternating quoin blocks projecting 0.03 (silhouette only)",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 400
+  },
+  {
+   "id": "Corner_Out_U",
+   "group": "A",
+   "size_m": [
+    0.5,
+    0.5,
+    3.5
+   ],
+   "desc": "Outer corner quoin column; placed at x=-0.5..0 (left end) or x=W..W+0.5 (right end) of a facade run; alternating quoin blocks projecting 0.03 (silhouette only)",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 400
+  },
+  {
+   "id": "Trim_String_1m",
+   "group": "A",
+   "size_m": [
+    1,
+    0.25,
+    null
+   ],
+   "desc": "storey band at z=0 of upper storey (sits on storey line, PROFILE_STRING_COURSE x0.6); straight run along +X on street face",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 120
+  },
+  {
+   "id": "Trim_String_3m",
+   "group": "A",
+   "size_m": [
+    3,
+    0.25,
+    null
+   ],
+   "desc": "storey band at z=0 of upper storey (sits on storey line, PROFILE_STRING_COURSE x0.6); straight run along +X on street face",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Trim_String_CornerOut",
+   "group": "A",
+   "size_m": [
+    0.5,
+    0.25,
+    null
+   ],
+   "desc": "storey band at z=0 of upper storey (sits on storey line, PROFILE_STRING_COURSE x0.6); mitred outer-corner return covering the corner column (x -0.5..0 at left end)",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Trim_Plinth_1m",
+   "group": "A",
+   "size_m": [
+    1,
+    0.25,
+    null
+   ],
+   "desc": "plinth cap: top at z=1.0, projection 0.18 (PROFILE_PLINTH x0.6), base on ground; straight run along +X on street face",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 120
+  },
+  {
+   "id": "Trim_Plinth_3m",
+   "group": "A",
+   "size_m": [
+    3,
+    0.25,
+    null
+   ],
+   "desc": "plinth cap: top at z=1.0, projection 0.18 (PROFILE_PLINTH x0.6), base on ground; straight run along +X on street face",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Trim_Plinth_CornerOut",
+   "group": "A",
+   "size_m": [
+    0.5,
+    0.25,
+    null
+   ],
+   "desc": "plinth cap: top at z=1.0, projection 0.18 (PROFILE_PLINTH x0.6), base on ground; mitred outer-corner return covering the corner column (x -0.5..0 at left end)",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Trim_Cornice_1m",
+   "group": "A",
+   "size_m": [
+    1,
+    0.25,
+    null
+   ],
+   "desc": "eaves cornice: top at eaves (local z=0 = eaves line), PROFILE_CORNICE x0.6; straight run along +X on street face",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 120
+  },
+  {
+   "id": "Trim_Cornice_3m",
+   "group": "A",
+   "size_m": [
+    3,
+    0.25,
+    null
+   ],
+   "desc": "eaves cornice: top at eaves (local z=0 = eaves line), PROFILE_CORNICE x0.6; straight run along +X on street face",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Trim_Cornice_CornerOut",
+   "group": "A",
+   "size_m": [
+    0.5,
+    0.25,
+    null
+   ],
+   "desc": "eaves cornice: top at eaves (local z=0 = eaves line), PROFILE_CORNICE x0.6; mitred outer-corner return covering the corner column (x -0.5..0 at left end)",
+   "slots": [
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Win_2Light_G",
+   "group": "B",
+   "size_m": [
+    1.2,
+    0.3,
+    null
+   ],
+   "desc": "Window insert for Wall_Window_3m_G: frame set back 0.12, two lancet lights with mullion 0.10, pierced circle in head, sashes with 2 glazing bars; same pivot/transform as the wall piece",
+   "slots": [
+    "M_Wood_Door",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 2500,
+   "opening": {
+    "width": 1.2,
+    "x_center": 1.5,
+    "sill": 1.8,
+    "spring": 3.1,
+    "apex": 4.228
+   }
+  },
+  {
+   "id": "Win_2Light_U",
+   "group": "B",
+   "size_m": [
+    1.2,
+    0.3,
+    null
+   ],
+   "desc": "Same for Wall_Window_3m_U",
+   "slots": [
+    "M_Wood_Door",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 2500,
+   "opening": {
+    "width": 1.2,
+    "x_center": 1.5,
+    "sill": 0.6,
+    "spring": 2.0,
+    "apex": 3.128
+   }
+  },
+  {
+   "id": "Win_2Light_Glass_G",
+   "group": "B",
+   "size_m": null,
+   "desc": "Glazing for Win_2Light_G (separate translucent mesh)",
+   "slots": [
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Win_2Light_Glass_U",
+   "group": "B",
+   "size_m": null,
+   "desc": "Glazing for Win_2Light_U",
+   "slots": [
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 300
+  },
+  {
+   "id": "Win_2Light_Glass_Broken_G",
+   "group": "B",
+   "size_m": null,
+   "desc": "Broken-pane variant (decay): ~40% of panes missing / jagged",
+   "slots": [
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 600
+  },
+  {
+   "id": "Win_2Light_Glass_Broken_U",
+   "group": "B",
+   "size_m": null,
+   "desc": "Broken-pane variant (decay)",
+   "slots": [
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 600
+  },
+  {
+   "id": "Door_Front_G",
+   "group": "B",
+   "size_m": [
+    1.2,
+    0.3,
+    null
+   ],
+   "desc": "Door insert for Wall_Door_3m_G: frame, panelled leaf (panels as shallow insets), pointed transom with glazing bar, iron knocker/handle; same pivot as wall",
+   "slots": [
+    "M_Wood_Door",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 2500,
+   "opening": {
+    "width": 1.2,
+    "x_center": 1.5,
+    "sill": 1.0,
+    "spring": 3.1,
+    "apex": 4.228
+   }
+  },
+  {
+   "id": "Door_Front_Glass_G",
+   "group": "B",
+   "size_m": null,
+   "desc": "Transom glazing",
+   "slots": [
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 100
+  },
+  {
+   "id": "Roof_Slope_1m",
+   "group": "C",
+   "size_m": [
+    1,
+    4.3,
+    6.93
+   ],
+   "desc": "Roof slope 60 deg: local origin at eaves line on street face (z=0); rises to ridge at y=4.0, z=6.93; 0.3 overhang to -y with gutter (iron); thickness 0.2",
+   "slots": [
+    "M_Roof_Lead",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 120
+  },
+  {
+   "id": "Roof_Slope_3m",
+   "group": "C",
+   "size_m": [
+    3,
+    4.3,
+    6.93
+   ],
+   "desc": "Same, 3 m",
+   "slots": [
+    "M_Roof_Lead",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 250
+  },
+  {
+   "id": "Roof_Ridge_3m",
+   "group": "C",
+   "size_m": [
+    3,
+    0.4,
+    0.6
+   ],
+   "desc": "Ridge cap at y=4.0,z=6.93 with low iron cresting (silhouette spikes every 0.5 m)",
+   "slots": [
+    "M_Roof_Lead",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 800
+  },
+  {
+   "id": "Roof_FrontGable_3m",
+   "group": "C",
+   "size_m": [
+    3,
+    4.3,
+    null
+   ],
+   "desc": "Street-facing cross gable over one 3 m bay: masonry gable wall (60 deg, apex +2.6 above eaves) with a steep pointed light (rise/span 1.2), coping, carved finial, wooden bargeboard; plus the small cross-roof running back into the main slope. Pivot at eaves line like Roof_Slope_3m",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved",
+    "M_Roof_Lead",
+    "M_Wood_Door"
+   ],
+   "tri_budget": 3500
+  },
+  {
+   "id": "Roof_Dormer_3m",
+   "group": "C",
+   "size_m": [
+    3,
+    4.3,
+    null
+   ],
+   "desc": "Gabled dormer centred in a 3 m roof bay, window w 0.9 rise/span 1.2, slate cheeks, finial; pivot = Roof_Slope_3m pivot; sits on the slope",
+   "slots": [
+    "M_Roof_Lead",
+    "M_Wood_Door",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 4000
+  },
+  {
+   "id": "Roof_Dormer_Glass",
+   "group": "C",
+   "size_m": null,
+   "desc": "Dormer glazing",
+   "slots": [
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 100
+  },
+  {
+   "id": "Gable_End_8m",
+   "group": "C",
+   "size_m": [
+    8,
+    0.5,
+    6.93
+   ],
+   "desc": "End-of-terrace gable wall triangle over an 8 m deep side wall: rotated so +X runs along the house depth; base at eaves line; coping, kneelers, finial, small pointed attic light",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 1500
+  },
+  {
+   "id": "Chimney_Stack",
+   "group": "C",
+   "size_m": [
+    1.2,
+    0.7,
+    4.0
+   ],
+   "desc": "Chimney on a party wall line: base 1.5 m below ridge (embedded in roof), rises 2.5 above ridge, cap with drip course, 3 pots; pivot at ridge line centre",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 1500
+  },
+  {
+   "id": "Stoop_3m",
+   "group": "D",
+   "size_m": [
+    3,
+    2.2,
+    1.0
+   ],
+   "desc": "Front steps for a door bay: 5 steps of 0.2 rise from street (z=0) to threshold z=1.0 projecting toward -y 2.2; side cheek walls",
+   "slots": [
+    "M_Stone_Floor",
+    "M_Stone_Sandstone_Soot"
+   ],
+   "tri_budget": 1200
+  },
+  {
+   "id": "Railing_3m",
+   "group": "D",
+   "size_m": [
+    3,
+    0.1,
+    1.1
+   ],
+   "desc": "Area railing: spear-headed bars every 0.15, top and bottom rails, on a 0.3 stone kerb",
+   "slots": [
+    "M_Iron_Wrought",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 3000
+  },
+  {
+   "id": "Railing_Stoop",
+   "group": "D",
+   "size_m": [
+    2.2,
+    0.1,
+    1.0
+   ],
+   "desc": "Raked handrail+bars for both sides of Stoop_3m (one piece, both sides)",
+   "slots": [
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 3000
+  },
+  {
+   "id": "Downpipe_11m",
+   "group": "D",
+   "size_m": [
+    0.2,
+    0.2,
+    11.5
+   ],
+   "desc": "Cast-iron downpipe with hopper head and brackets for a 3-storey facade",
+   "slots": [
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 600
+  },
+  {
+   "id": "Pavement_3m",
+   "group": "D",
+   "size_m": [
+    3,
+    3,
+    0.15
+   ],
+   "desc": "Flagstone pavement tile 3x3 m with kerb at the street side (-y)",
+   "slots": [
+    "M_Stone_Floor"
+   ],
+   "tri_budget": 200
+  },
+  {
+   "id": "Street_Lamp",
+   "group": "D",
+   "size_m": [
+    0.6,
+    0.6,
+    4.5
+   ],
+   "desc": "Gothic iron lamp post with lantern (glass slot for panes)",
+   "slots": [
+    "M_Iron_Wrought",
+    "M_Glass_Stained"
+   ],
+   "tri_budget": 3000
+  },
+  {
+   "id": "Decay_Boarded_G",
+   "group": "D",
+   "size_m": null,
+   "desc": "Planks nailed across the window opening of Wall_Window_3m_G (same pivot)",
+   "slots": [
+    "M_Wood_Door",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 800
+  },
+  {
+   "id": "Decay_Boarded_U",
+   "group": "D",
+   "size_m": null,
+   "desc": "Same for _U",
+   "slots": [
+    "M_Wood_Door",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 800
+  },
+  {
+   "id": "Decay_Shutter_Hanging_U",
+   "group": "D",
+   "size_m": null,
+   "desc": "One broken shutter hanging askew from one hinge beside a U window",
+   "slots": [
+    "M_Wood_Door",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 600
+  },
+  {
+   "id": "Decay_Rubble_Small",
+   "group": "D",
+   "size_m": [
+    1.2,
+    1.0,
+    0.4
+   ],
+   "desc": "Fallen masonry blocks and dust, base on z=0",
+   "slots": [
+    "M_Stone_Sandstone_Soot",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 1500
+  },
+  {
+   "id": "Decay_FallenSlates",
+   "group": "D",
+   "size_m": [
+    1.0,
+    1.0,
+    0.15
+   ],
+   "desc": "Pile of broken slates",
+   "slots": [
+    "M_Roof_Lead"
+   ],
+   "tri_budget": 1200
+  },
+  {
+   "id": "Decay_Railing_Broken_3m",
+   "group": "D",
+   "size_m": [
+    3,
+    0.6,
+    1.1
+   ],
+   "desc": "Railing_3m variant with bent/missing bars and one fallen section",
+   "slots": [
+    "M_Iron_Wrought",
+    "M_Stone_Trim_Carved"
+   ],
+   "tri_budget": 3000
+  },
+  {
+   "id": "Decay_Gutter_Sagging_3m",
+   "group": "D",
+   "size_m": [
+    3,
+    0.5,
+    1.0
+   ],
+   "desc": "Iron gutter run hanging loose from the eaves at one end",
+   "slots": [
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 600
+  }
+ ]
+}
