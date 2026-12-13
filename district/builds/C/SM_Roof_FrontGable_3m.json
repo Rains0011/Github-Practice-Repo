@@ -2,13 +2,13 @@
  "id": "Roof_FrontGable_3m",
  "group": "C",
  "glb": "district/builds/C/SM_Roof_FrontGable_3m.glb",
- "tris": 260,
+ "tris": 392,
  "budget": 3500,
  "bbox": [
   [
    0.0,
    -0.3,
-   -0.08
+   -0.03
   ],
   [
    3.0,
@@ -26,7 +26,7 @@
   {
    "name": "bbox x=0..3, y min -0.3 (y max = embed depth, z free)",
    "ok": true,
-   "detail": "bbox [0.0, -0.3, -0.08]..[3.0, 2.1, 3.868] expected [0, -0.3, None]..[3, None, None]"
+   "detail": "bbox [0.0, -0.3, -0.03]..[3.0, 2.1, 3.868] expected [0, -0.3, None]..[3, None, None]"
   },
   {
    "name": "pivot/base: gable wall base z=0, apex +2.598",
@@ -61,12 +61,12 @@
   {
    "name": "tri budget",
    "ok": true,
-   "detail": "260 / 3500"
+   "detail": "392 / 3500"
   },
   {
    "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
    "ok": true,
-   "detail": "min z -0.080"
+   "detail": "min z -0.030"
   }
  ],
  "all_pass": true,

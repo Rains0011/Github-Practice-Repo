@@ -113,7 +113,7 @@ def below_plane_cutter(x0, x1, off):
 
 
 # ----------------------------------------------------------------------------- roof slope
-def slope_parts(w):
+def slope_parts(w, gable_bay=False):
     A = (-0.25, -0.25 * SQ3)
     B = (4.0, RIDGE_Z)
     n = (SQ3 / 2, -0.5)                       # downward perpendicular
@@ -124,6 +124,13 @@ def slope_parts(w):
     outer = prof_x([(-0.30, -0.68), (-0.06, -0.68), (-0.06, -0.42), (-0.30, -0.42)], 0.0, w)
     cav = prof_x([(-0.275, -0.655), (-0.085, -0.655), (-0.085, -0.38), (-0.275, -0.38)], -0.01, w + 0.01)
     gutter = outer - cav
+    if gable_bay:
+        a, b = 0.4, w - 0.4
+        slab = slab - box((a, -1, -2), (b, 0.0, 0.5))
+        gutter = gutter - box((a, -1, -2), (b, 0.0, 0.5))
+        # close the stub ends
+        gutter = gutter + (prof_x([(-0.30, -0.68), (-0.06, -0.68), (-0.06, -0.42), (-0.30, -0.42)], a - 0.025, a) +
+                           prof_x([(-0.30, -0.68), (-0.06, -0.68), (-0.06, -0.42), (-0.30, -0.42)], b, b + 0.025))
     return slab, gutter
 
 
@@ -137,9 +144,9 @@ def slope_angle(slab_mesh):
     return math.degrees(math.acos(nz))
 
 
-def build_slope(w):
-    pid = f"Roof_Slope_{w}m"
-    slab, gutter = slope_parts(w)
+def build_slope(w, gable_bay=False):
+    pid = f"Roof_Slope_{w}m" + ("_GableBay" if gable_bay else "")
+    slab, gutter = slope_parts(w, gable_bay)
     sm = mesh_of(slab)
     ang = slope_angle(sm)
     ok_bbox, d = check_bbox(union([slab, gutter]), [0, -0.30, None], [w, 4.0, RIDGE_Z])
@@ -208,7 +215,12 @@ def build_front_gable():
     coping = tent(3.0, -0.04, 0.54, 0.0, 0.24)
     cut = below_plane_cutter(-1, 4, 0.4)
     slab = tent(3.0, -0.3, 4.0, 0.24, 0.40) - cut
-    bb = bargeboard(3.0, -0.30, -0.26, hang_top=-0.14) ^ box((0, -1, -1), (3, 1, 5))
+    bb = bargeboard(3.0, -0.30, -0.25, hang_top=-0.14, band=0.06, cusp=0.05, nc=10) ^ box((0, -1, -1), (3, 1, 5))
+    pend = union([cylinder_between((1.5, -0.25, 2.72), (1.5, -0.25, 2.52), 0.03, 0.03, 6),
+                  cylinder_between((1.5, -0.25, 2.52), (1.5, -0.25, 2.44), 0.03, 0.05, 6),
+                  cylinder_between((1.5, -0.25, 2.44), (1.5, -0.25, 2.36), 0.05, 0.03, 6),
+                  cylinder_between((1.5, -0.25, 2.36), (1.5, -0.25, 2.22), 0.03, 0.0001, 6)])
+    bb = bb + pend
     fin = finial(1.5, 0.25, 0.64 + h - 0.1)
     trim = union([coping, fin])
     stone = wall
@@ -355,6 +367,6 @@ def build_chimney():
 
 
 if __name__ == "__main__":
-    reps = [build_slope(1), build_slope(3), build_ridge(), build_front_gable(), build_dormer(), build_gable_end(), build_chimney()]
+    reps = [build_slope(1), build_slope(3), build_slope(3, True), build_ridge(), build_front_gable(), build_dormer(), build_gable_end(), build_chimney()]
     for r in reps:
         print(r["id"], r["tris"], "/", r["budget"], "all_pass" if r["all_pass"] else "FAIL")

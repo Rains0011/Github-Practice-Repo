@@ -17,7 +17,7 @@ for i, p in enumerate(G_):
 # roofs
 slopes = [("Roof_Slope_3m", 0, 3), ("Roof_Slope_3m", 3, 3), ("Roof_Slope_3m", 6, 3)] + [("Roof_Slope_1m", 9 + k, 1) for k in range(3)]
 for pid, x, w in slopes:
-    pl.append((pid, place_matrix(x, 0, Z)))
+    pl.append(("Roof_Slope_3m_GableBay" if x == 3 else pid, place_matrix(x, 0, Z)))
     pl.append((pid, place_matrix(x + w, 8, Z, 180)))
 for x in (0, 3, 6, 9):
     pl.append(("Roof_Ridge_3m", place_matrix(x, 0, Z)))

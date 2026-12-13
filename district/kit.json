@@ -489,6 +489,21 @@
    "tri_budget": 250
   },
   {
+   "id": "Roof_Slope_3m_GableBay",
+   "group": "C",
+   "size_m": [
+    3,
+    4.3,
+    6.93
+   ],
+   "desc": "Roof_Slope_3m variant for the bay under a front gable: no eave overhang or gutter across the central 2.2 m (x 0.4..2.6); gutter stubs kept at both ends",
+   "slots": [
+    "M_Roof_Lead",
+    "M_Iron_Wrought"
+   ],
+   "tri_budget": 300
+  },
+  {
    "id": "Roof_Ridge_3m",
    "group": "C",
    "size_m": [
