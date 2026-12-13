@@ -1,0 +1,5322 @@
+[
+ {
+  "name": "P26_candle_000",
+  "kind": "candle_light",
+  "pos": [
+   22.956,
+   -3.617,
+   2.04
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_001",
+  "kind": "candle_light",
+  "pos": [
+   23.142,
+   -3.332,
+   2.07
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_002",
+  "kind": "candle_light",
+  "pos": [
+   22.672,
+   -3.431,
+   2.07
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_003",
+  "kind": "candle_light",
+  "pos": [
+   22.77,
+   -3.902,
+   2.03
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_004",
+  "kind": "candle_light",
+  "pos": [
+   23.241,
+   -3.803,
+   1.99
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_005",
+  "kind": "candle_light",
+  "pos": [
+   22.184,
+   3.625,
+   2.348
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_006",
+  "kind": "candle_light",
+  "pos": [
+   21.912,
+   3.828,
+   2.088
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_007",
+  "kind": "candle_light",
+  "pos": [
+   21.981,
+   3.352,
+   2.048
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_008",
+  "kind": "candle_light",
+  "pos": [
+   22.457,
+   3.422,
+   2.088
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_009",
+  "kind": "candle_light",
+  "pos": [
+   22.387,
+   3.897,
+   2.008
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_010",
+  "kind": "candle_light",
+  "pos": [
+   -1.601,
+   3.298,
+   1.705
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_011",
+  "kind": "candle_light",
+  "pos": [
+   -1.473,
+   3.091,
+   1.875
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_012",
+  "kind": "candle_light",
+  "pos": [
+   -1.571,
+   3.06,
+   1.465
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_013",
+  "kind": "candle_light",
+  "pos": [
+   -1.817,
+   3.132,
+   1.585
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_014",
+  "kind": "candle_light",
+  "pos": [
+   -1.498,
+   3.134,
+   1.625
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_015",
+  "kind": "candle_light",
+  "pos": [
+   -1.558,
+   3.183,
+   1.445
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_016",
+  "kind": "candle_light",
+  "pos": [
+   -2.762,
+   -3.108,
+   1.293
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_017",
+  "kind": "candle_light",
+  "pos": [
+   -2.669,
+   -3.151,
+   1.363
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_018",
+  "kind": "candle_light",
+  "pos": [
+   -2.755,
+   -3.264,
+   1.523
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_019",
+  "kind": "candle_light",
+  "pos": [
+   -2.522,
+   -3.122,
+   1.563
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_020",
+  "kind": "candle_light",
+  "pos": [
+   -2.685,
+   -3.032,
+   1.313
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_021",
+  "kind": "candle_light",
+  "pos": [
+   -2.49,
+   -3.204,
+   1.773
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_022",
+  "kind": "candle_light",
+  "pos": [
+   -2.542,
+   -3.117,
+   1.773
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_023",
+  "kind": "candle_light",
+  "pos": [
+   11.814,
+   3.655,
+   1.373
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_024",
+  "kind": "candle_light",
+  "pos": [
+   11.963,
+   3.465,
+   1.553
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_025",
+  "kind": "candle_light",
+  "pos": [
+   11.882,
+   3.617,
+   1.513
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_026",
+  "kind": "candle_light",
+  "pos": [
+   12.0,
+   3.687,
+   1.323
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_027",
+  "kind": "candle_light",
+  "pos": [
+   11.953,
+   3.521,
+   1.553
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_028",
+  "kind": "candle_light",
+  "pos": [
+   11.911,
+   3.498,
+   1.713
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_029",
+  "kind": "candle_light",
+  "pos": [
+   11.942,
+   3.465,
+   1.633
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_030",
+  "kind": "candle_light",
+  "pos": [
+   12.063,
+   3.608,
+   1.553
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_031",
+  "kind": "candle_light",
+  "pos": [
+   11.828,
+   3.481,
+   1.513
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_032",
+  "kind": "candle_light",
+  "pos": [
+   11.439,
+   -3.642,
+   1.452
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_033",
+  "kind": "candle_light",
+  "pos": [
+   11.587,
+   -3.412,
+   1.142
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_034",
+  "kind": "candle_light",
+  "pos": [
+   11.464,
+   -3.61,
+   1.192
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_035",
+  "kind": "candle_light",
+  "pos": [
+   11.363,
+   -3.561,
+   1.162
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_036",
+  "kind": "candle_light",
+  "pos": [
+   11.395,
+   -3.522,
+   1.172
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_037",
+  "kind": "candle_light",
+  "pos": [
+   -30.778,
+   3.697,
+   1.567
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_038",
+  "kind": "candle_light",
+  "pos": [
+   -30.95,
+   3.581,
+   1.567
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_039",
+  "kind": "candle_light",
+  "pos": [
+   -30.864,
+   3.593,
+   1.727
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_040",
+  "kind": "candle_light",
+  "pos": [
+   -30.651,
+   3.596,
+   1.407
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_041",
+  "kind": "candle_light",
+  "pos": [
+   -30.804,
+   3.578,
+   1.817
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_042",
+  "kind": "candle_light",
+  "pos": [
+   -30.827,
+   -3.232,
+   1.419
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_043",
+  "kind": "candle_light",
+  "pos": [
+   -30.905,
+   -3.269,
+   1.659
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_044",
+  "kind": "candle_light",
+  "pos": [
+   -30.891,
+   -2.969,
+   1.739
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_045",
+  "kind": "candle_light",
+  "pos": [
+   -30.964,
+   -2.968,
+   1.379
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_046",
+  "kind": "candle_light",
+  "pos": [
+   -30.953,
+   -3.025,
+   1.369
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_047",
+  "kind": "candle_light",
+  "pos": [
+   13.748,
+   3.482,
+   1.439
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_048",
+  "kind": "candle_light",
+  "pos": [
+   13.834,
+   3.341,
+   1.689
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_049",
+  "kind": "candle_light",
+  "pos": [
+   13.521,
+   3.315,
+   1.599
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_050",
+  "kind": "candle_light",
+  "pos": [
+   13.797,
+   3.349,
+   1.599
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_051",
+  "kind": "candle_light",
+  "pos": [
+   13.76,
+   3.245,
+   1.479
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_052",
+  "kind": "candle_light",
+  "pos": [
+   13.669,
+   3.489,
+   1.439
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_053",
+  "kind": "candle_light",
+  "pos": [
+   13.515,
+   3.335,
+   1.399
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_054",
+  "kind": "candle_light",
+  "pos": [
+   13.583,
+   3.275,
+   1.209
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_055",
+  "kind": "candle_light",
+  "pos": [
+   8.327,
+   15.701,
+   1.415
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_056",
+  "kind": "candle_light",
+  "pos": [
+   8.309,
+   15.991,
+   1.635
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_057",
+  "kind": "candle_light",
+  "pos": [
+   8.241,
+   15.837,
+   1.415
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_058",
+  "kind": "candle_light",
+  "pos": [
+   8.204,
+   15.99,
+   1.555
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_059",
+  "kind": "candle_light",
+  "pos": [
+   8.081,
+   15.778,
+   1.635
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_060",
+  "kind": "candle_light",
+  "pos": [
+   8.064,
+   15.903,
+   1.845
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_061",
+  "kind": "candle_light",
+  "pos": [
+   8.194,
+   15.829,
+   1.595
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_062",
+  "kind": "candle_light",
+  "pos": [
+   8.223,
+   15.832,
+   1.435
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_063",
+  "kind": "candle_light",
+  "pos": [
+   8.32,
+   15.819,
+   1.435
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_064",
+  "kind": "candle_light",
+  "pos": [
+   8.546,
+   -15.238,
+   1.451
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_065",
+  "kind": "candle_light",
+  "pos": [
+   8.403,
+   -15.102,
+   1.451
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_066",
+  "kind": "candle_light",
+  "pos": [
+   8.314,
+   -15.212,
+   1.451
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_067",
+  "kind": "candle_light",
+  "pos": [
+   8.249,
+   -15.155,
+   1.181
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_068",
+  "kind": "candle_light",
+  "pos": [
+   8.256,
+   -15.363,
+   1.231
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_069",
+  "kind": "candle_light",
+  "pos": [
+   8.382,
+   -15.083,
+   1.571
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_070",
+  "kind": "candle_light",
+  "pos": [
+   8.462,
+   -15.09,
+   1.371
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_071",
+  "kind": "candle_light",
+  "pos": [
+   8.315,
+   -15.363,
+   1.661
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_072",
+  "kind": "candle_light",
+  "pos": [
+   -12.399,
+   -7.708,
+   2.003
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_073",
+  "kind": "candle_light",
+  "pos": [
+   -12.412,
+   -7.368,
+   2.163
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_074",
+  "kind": "candle_light",
+  "pos": [
+   -12.739,
+   -7.721,
+   2.073
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_075",
+  "kind": "candle_light",
+  "pos": [
+   -12.386,
+   -8.048,
+   2.163
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_076",
+  "kind": "candle_light",
+  "pos": [
+   -12.059,
+   -7.695,
+   1.953
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_077",
+  "kind": "candle_light",
+  "pos": [
+   13.538,
+   8.096,
+   2.2
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_078",
+  "kind": "candle_light",
+  "pos": [
+   13.2,
+   8.135,
+   2.11
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_079",
+  "kind": "candle_light",
+  "pos": [
+   13.499,
+   7.758,
+   1.99
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_080",
+  "kind": "candle_light",
+  "pos": [
+   13.875,
+   8.057,
+   2.11
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_081",
+  "kind": "candle_light",
+  "pos": [
+   13.577,
+   8.434,
+   2.07
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_082",
+  "kind": "candle_light",
+  "pos": [
+   27.397,
+   -2.717,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_083",
+  "kind": "candle_light",
+  "pos": [
+   27.352,
+   -2.916,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_084",
+  "kind": "candle_light",
+  "pos": [
+   27.636,
+   -2.787,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_085",
+  "kind": "candle_light",
+  "pos": [
+   27.715,
+   -2.634,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_086",
+  "kind": "candle_light",
+  "pos": [
+   27.653,
+   -2.932,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_087",
+  "kind": "candle_light",
+  "pos": [
+   28.39,
+   -0.24,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_088",
+  "kind": "candle_light",
+  "pos": [
+   28.491,
+   -0.032,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_089",
+  "kind": "candle_light",
+  "pos": [
+   28.59,
+   -0.148,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_090",
+  "kind": "candle_light",
+  "pos": [
+   28.367,
+   0.104,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_091",
+  "kind": "candle_light",
+  "pos": [
+   28.444,
+   0.32,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_092",
+  "kind": "candle_light",
+  "pos": [
+   27.545,
+   2.908,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_093",
+  "kind": "candle_light",
+  "pos": [
+   27.179,
+   2.966,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_094",
+  "kind": "candle_light",
+  "pos": [
+   27.401,
+   2.754,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_095",
+  "kind": "candle_light",
+  "pos": [
+   27.524,
+   2.698,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_096",
+  "kind": "candle_light",
+  "pos": [
+   27.713,
+   2.962,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_097",
+  "kind": "candle_light",
+  "pos": [
+   26.011,
+   4.013,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_098",
+  "kind": "candle_light",
+  "pos": [
+   25.911,
+   3.916,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_099",
+  "kind": "candle_light",
+  "pos": [
+   25.861,
+   4.065,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_100",
+  "kind": "candle_light",
+  "pos": [
+   25.976,
+   4.395,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_101",
+  "kind": "candle_light",
+  "pos": [
+   22.226,
+   4.49,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_102",
+  "kind": "candle_light",
+  "pos": [
+   22.822,
+   4.217,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_103",
+  "kind": "candle_light",
+  "pos": [
+   23.016,
+   3.85,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_104",
+  "kind": "candle_light",
+  "pos": [
+   23.017,
+   3.988,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_105",
+  "kind": "candle_light",
+  "pos": [
+   22.294,
+   4.366,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_106",
+  "kind": "candle_light",
+  "pos": [
+   22.672,
+   4.108,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_107",
+  "kind": "candle_light",
+  "pos": [
+   22.965,
+   3.717,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_108",
+  "kind": "candle_light",
+  "pos": [
+   22.784,
+   3.959,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_109",
+  "kind": "candle_light",
+  "pos": [
+   22.476,
+   -4.055,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_110",
+  "kind": "candle_light",
+  "pos": [
+   22.112,
+   -4.442,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_111",
+  "kind": "candle_light",
+  "pos": [
+   22.524,
+   -4.193,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_112",
+  "kind": "candle_light",
+  "pos": [
+   22.66,
+   -4.295,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_113",
+  "kind": "candle_light",
+  "pos": [
+   22.165,
+   -4.195,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_114",
+  "kind": "candle_light",
+  "pos": [
+   22.809,
+   -4.225,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_115",
+  "kind": "candle_light",
+  "pos": [
+   22.307,
+   -4.126,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_116",
+  "kind": "candle_light",
+  "pos": [
+   22.383,
+   -3.866,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_117",
+  "kind": "candle_light",
+  "pos": [
+   23.603,
+   3.046,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_118",
+  "kind": "candle_light",
+  "pos": [
+   23.222,
+   3.408,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_119",
+  "kind": "candle_light",
+  "pos": [
+   23.178,
+   2.681,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_120",
+  "kind": "candle_light",
+  "pos": [
+   23.346,
+   3.019,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_121",
+  "kind": "candle_light",
+  "pos": [
+   22.934,
+   3.298,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_122",
+  "kind": "candle_light",
+  "pos": [
+   23.48,
+   3.141,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_123",
+  "kind": "candle_light",
+  "pos": [
+   23.364,
+   2.647,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_124",
+  "kind": "candle_light",
+  "pos": [
+   23.098,
+   3.609,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_125",
+  "kind": "candle_light",
+  "pos": [
+   23.53,
+   -2.893,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_126",
+  "kind": "candle_light",
+  "pos": [
+   23.218,
+   -2.99,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_127",
+  "kind": "candle_light",
+  "pos": [
+   22.846,
+   -2.656,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_128",
+  "kind": "candle_light",
+  "pos": [
+   23.635,
+   -2.775,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_129",
+  "kind": "candle_light",
+  "pos": [
+   22.987,
+   -2.244,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_130",
+  "kind": "candle_light",
+  "pos": [
+   23.548,
+   -3.056,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_131",
+  "kind": "candle_light",
+  "pos": [
+   23.221,
+   -2.21,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_132",
+  "kind": "candle_light",
+  "pos": [
+   23.717,
+   -3.019,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_133",
+  "kind": "candle_light",
+  "pos": [
+   20.907,
+   3.102,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_134",
+  "kind": "candle_light",
+  "pos": [
+   21.384,
+   3.202,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_135",
+  "kind": "candle_light",
+  "pos": [
+   21.131,
+   3.391,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_136",
+  "kind": "candle_light",
+  "pos": [
+   21.359,
+   2.663,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_137",
+  "kind": "candle_light",
+  "pos": [
+   21.268,
+   3.56,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_138",
+  "kind": "candle_light",
+  "pos": [
+   21.56,
+   3.434,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_139",
+  "kind": "candle_light",
+  "pos": [
+   21.206,
+   2.899,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_140",
+  "kind": "candle_light",
+  "pos": [
+   21.653,
+   3.194,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_141",
+  "kind": "candle_light",
+  "pos": [
+   21.133,
+   -3.058,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_142",
+  "kind": "candle_light",
+  "pos": [
+   20.96,
+   -3.228,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_143",
+  "kind": "candle_light",
+  "pos": [
+   21.44,
+   -3.349,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_144",
+  "kind": "candle_light",
+  "pos": [
+   21.835,
+   -2.795,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_145",
+  "kind": "candle_light",
+  "pos": [
+   21.213,
+   -3.447,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_146",
+  "kind": "candle_light",
+  "pos": [
+   20.747,
+   -2.251,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_147",
+  "kind": "candle_light",
+  "pos": [
+   21.097,
+   -3.528,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_148",
+  "kind": "candle_light",
+  "pos": [
+   21.647,
+   -3.078,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_149",
+  "kind": "candle_light",
+  "pos": [
+   7.263,
+   -0.194,
+   0.63
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_150",
+  "kind": "candle_light",
+  "pos": [
+   7.26,
+   -0.511,
+   0.63
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_151",
+  "kind": "candle_light",
+  "pos": [
+   7.333,
+   -0.658,
+   0.63
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_152",
+  "kind": "candle_light",
+  "pos": [
+   7.235,
+   0.108,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_153",
+  "kind": "candle_light",
+  "pos": [
+   7.185,
+   -0.757,
+   0.79
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_154",
+  "kind": "candle_light",
+  "pos": [
+   7.345,
+   -0.36,
+   0.87
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_155",
+  "kind": "candle_light",
+  "pos": [
+   7.195,
+   0.313,
+   0.61
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_156",
+  "kind": "candle_light",
+  "pos": [
+   6.164,
+   2.174,
+   0.58
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_157",
+  "kind": "candle_light",
+  "pos": [
+   6.154,
+   1.969,
+   0.63
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_158",
+  "kind": "candle_light",
+  "pos": [
+   7.052,
+   1.044,
+   0.61
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_159",
+  "kind": "candle_light",
+  "pos": [
+   7.067,
+   1.197,
+   0.83
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_160",
+  "kind": "candle_light",
+  "pos": [
+   6.877,
+   1.246,
+   0.83
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_161",
+  "kind": "candle_light",
+  "pos": [
+   6.296,
+   1.909,
+   0.87
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_162",
+  "kind": "candle_light",
+  "pos": [
+   7.201,
+   1.129,
+   0.58
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_163",
+  "kind": "candle_light",
+  "pos": [
+   4.489,
+   2.317,
+   0.95
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_164",
+  "kind": "candle_light",
+  "pos": [
+   5.66,
+   2.362,
+   0.83
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_165",
+  "kind": "candle_light",
+  "pos": [
+   5.037,
+   2.176,
+   0.58
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_166",
+  "kind": "candle_light",
+  "pos": [
+   5.212,
+   2.305,
+   0.59
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_167",
+  "kind": "candle_light",
+  "pos": [
+   5.395,
+   2.216,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_168",
+  "kind": "candle_light",
+  "pos": [
+   4.25,
+   2.359,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_169",
+  "kind": "candle_light",
+  "pos": [
+   4.815,
+   2.264,
+   0.59
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_170",
+  "kind": "candle_light",
+  "pos": [
+   3.0,
+   1.095,
+   0.61
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_171",
+  "kind": "candle_light",
+  "pos": [
+   3.129,
+   1.197,
+   0.75
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_172",
+  "kind": "candle_light",
+  "pos": [
+   3.78,
+   1.861,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_173",
+  "kind": "candle_light",
+  "pos": [
+   3.761,
+   2.038,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_174",
+  "kind": "candle_light",
+  "pos": [
+   2.776,
+   1.123,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_175",
+  "kind": "candle_light",
+  "pos": [
+   3.046,
+   1.366,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_176",
+  "kind": "candle_light",
+  "pos": [
+   3.945,
+   2.027,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_177",
+  "kind": "candle_light",
+  "pos": [
+   2.718,
+   0.596,
+   0.83
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_178",
+  "kind": "candle_light",
+  "pos": [
+   2.823,
+   -0.517,
+   0.75
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_179",
+  "kind": "candle_light",
+  "pos": [
+   2.763,
+   -0.174,
+   0.59
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_180",
+  "kind": "candle_light",
+  "pos": [
+   2.65,
+   0.183,
+   0.63
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_181",
+  "kind": "candle_light",
+  "pos": [
+   2.778,
+   0.048,
+   0.63
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_182",
+  "kind": "candle_light",
+  "pos": [
+   2.809,
+   0.198,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_183",
+  "kind": "candle_light",
+  "pos": [
+   2.768,
+   -0.367,
+   0.58
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_184",
+  "kind": "candle_light",
+  "pos": [
+   3.853,
+   -1.936,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_185",
+  "kind": "candle_light",
+  "pos": [
+   3.03,
+   -1.203,
+   0.79
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_186",
+  "kind": "candle_light",
+  "pos": [
+   2.958,
+   -1.041,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_187",
+  "kind": "candle_light",
+  "pos": [
+   3.02,
+   -1.366,
+   0.83
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_188",
+  "kind": "candle_light",
+  "pos": [
+   3.811,
+   -2.086,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_189",
+  "kind": "candle_light",
+  "pos": [
+   3.963,
+   -2.138,
+   0.59
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_190",
+  "kind": "candle_light",
+  "pos": [
+   2.793,
+   -1.106,
+   0.56
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_191",
+  "kind": "candle_light",
+  "pos": [
+   5.776,
+   -2.33,
+   0.95
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_192",
+  "kind": "candle_light",
+  "pos": [
+   5.366,
+   -2.273,
+   0.61
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_193",
+  "kind": "candle_light",
+  "pos": [
+   4.959,
+   -2.163,
+   0.75
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_194",
+  "kind": "candle_light",
+  "pos": [
+   4.367,
+   -2.309,
+   0.75
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_195",
+  "kind": "candle_light",
+  "pos": [
+   5.664,
+   -2.217,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_196",
+  "kind": "candle_light",
+  "pos": [
+   5.028,
+   -2.297,
+   0.58
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_197",
+  "kind": "candle_light",
+  "pos": [
+   4.726,
+   -2.203,
+   0.79
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_198",
+  "kind": "candle_light",
+  "pos": [
+   6.202,
+   -2.023,
+   1.04
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_199",
+  "kind": "candle_light",
+  "pos": [
+   7.16,
+   -1.121,
+   0.87
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_200",
+  "kind": "candle_light",
+  "pos": [
+   6.97,
+   -1.236,
+   0.79
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_201",
+  "kind": "candle_light",
+  "pos": [
+   6.116,
+   -2.216,
+   0.87
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_202",
+  "kind": "candle_light",
+  "pos": [
+   5.991,
+   -2.088,
+   0.61
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_203",
+  "kind": "candle_light",
+  "pos": [
+   6.22,
+   -1.872,
+   0.59
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_204",
+  "kind": "candle_light",
+  "pos": [
+   7.018,
+   -1.066,
+   0.83
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_205",
+  "kind": "candle_light",
+  "pos": [
+   8.107,
+   2.968,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_206",
+  "kind": "candle_light",
+  "pos": [
+   8.375,
+   3.209,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_207",
+  "kind": "candle_light",
+  "pos": [
+   6.874,
+   2.425,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_208",
+  "kind": "candle_light",
+  "pos": [
+   7.407,
+   2.511,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_209",
+  "kind": "candle_light",
+  "pos": [
+   7.801,
+   2.399,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_210",
+  "kind": "candle_light",
+  "pos": [
+   7.455,
+   2.906,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_211",
+  "kind": "candle_light",
+  "pos": [
+   6.732,
+   2.628,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_212",
+  "kind": "candle_light",
+  "pos": [
+   7.543,
+   2.783,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_213",
+  "kind": "candle_light",
+  "pos": [
+   7.292,
+   3.05,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_214",
+  "kind": "candle_light",
+  "pos": [
+   6.257,
+   3.151,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_215",
+  "kind": "candle_light",
+  "pos": [
+   6.665,
+   2.997,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_216",
+  "kind": "candle_light",
+  "pos": [
+   5.738,
+   3.604,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_217",
+  "kind": "candle_light",
+  "pos": [
+   5.867,
+   3.345,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_218",
+  "kind": "candle_light",
+  "pos": [
+   5.978,
+   3.168,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_219",
+  "kind": "candle_light",
+  "pos": [
+   4.282,
+   3.757,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_220",
+  "kind": "candle_light",
+  "pos": [
+   4.211,
+   3.209,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_221",
+  "kind": "candle_light",
+  "pos": [
+   5.034,
+   4.065,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_222",
+  "kind": "candle_light",
+  "pos": [
+   4.442,
+   4.376,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_223",
+  "kind": "candle_light",
+  "pos": [
+   4.675,
+   3.548,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_224",
+  "kind": "candle_light",
+  "pos": [
+   4.575,
+   4.027,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_225",
+  "kind": "candle_light",
+  "pos": [
+   4.795,
+   4.03,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_226",
+  "kind": "candle_light",
+  "pos": [
+   4.529,
+   3.49,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_227",
+  "kind": "candle_light",
+  "pos": [
+   4.955,
+   3.774,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_228",
+  "kind": "candle_light",
+  "pos": [
+   3.338,
+   2.844,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_229",
+  "kind": "candle_light",
+  "pos": [
+   3.162,
+   2.963,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_230",
+  "kind": "candle_light",
+  "pos": [
+   3.409,
+   3.082,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_231",
+  "kind": "candle_light",
+  "pos": [
+   3.226,
+   3.439,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_232",
+  "kind": "candle_light",
+  "pos": [
+   3.313,
+   2.667,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_233",
+  "kind": "candle_light",
+  "pos": [
+   3.506,
+   2.612,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_234",
+  "kind": "candle_light",
+  "pos": [
+   2.204,
+   -2.031,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_235",
+  "kind": "candle_light",
+  "pos": [
+   1.993,
+   -2.137,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_236",
+  "kind": "candle_light",
+  "pos": [
+   1.778,
+   -2.012,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_237",
+  "kind": "candle_light",
+  "pos": [
+   2.02,
+   -1.787,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_238",
+  "kind": "candle_light",
+  "pos": [
+   2.033,
+   -2.507,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_239",
+  "kind": "candle_light",
+  "pos": [
+   1.6,
+   -2.031,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_240",
+  "kind": "candle_light",
+  "pos": [
+   1.859,
+   -2.198,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_241",
+  "kind": "candle_light",
+  "pos": [
+   2.951,
+   -2.684,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_242",
+  "kind": "candle_light",
+  "pos": [
+   3.447,
+   -2.824,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_243",
+  "kind": "candle_light",
+  "pos": [
+   3.324,
+   -2.775,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_244",
+  "kind": "candle_light",
+  "pos": [
+   3.024,
+   -3.057,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_245",
+  "kind": "candle_light",
+  "pos": [
+   3.212,
+   -3.787,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_246",
+  "kind": "candle_light",
+  "pos": [
+   3.061,
+   -2.889,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_247",
+  "kind": "candle_light",
+  "pos": [
+   3.358,
+   -2.496,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_248",
+  "kind": "candle_light",
+  "pos": [
+   3.263,
+   -3.228,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_249",
+  "kind": "candle_light",
+  "pos": [
+   4.556,
+   -3.703,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_250",
+  "kind": "candle_light",
+  "pos": [
+   4.375,
+   -3.408,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_251",
+  "kind": "candle_light",
+  "pos": [
+   4.608,
+   -4.22,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_252",
+  "kind": "candle_light",
+  "pos": [
+   4.619,
+   -3.527,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_253",
+  "kind": "candle_light",
+  "pos": [
+   4.187,
+   -3.484,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_254",
+  "kind": "candle_light",
+  "pos": [
+   4.748,
+   -3.338,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_255",
+  "kind": "candle_light",
+  "pos": [
+   6.238,
+   -3.008,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_256",
+  "kind": "candle_light",
+  "pos": [
+   6.867,
+   -3.061,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_257",
+  "kind": "candle_light",
+  "pos": [
+   6.448,
+   -3.622,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_258",
+  "kind": "candle_light",
+  "pos": [
+   6.407,
+   -3.267,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_259",
+  "kind": "candle_light",
+  "pos": [
+   6.097,
+   -3.719,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_260",
+  "kind": "candle_light",
+  "pos": [
+   5.979,
+   -2.931,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_261",
+  "kind": "candle_light",
+  "pos": [
+   6.091,
+   -3.546,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_262",
+  "kind": "candle_light",
+  "pos": [
+   6.323,
+   -3.814,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_263",
+  "kind": "candle_light",
+  "pos": [
+   7.285,
+   -2.263,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_264",
+  "kind": "candle_light",
+  "pos": [
+   7.216,
+   -2.406,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_265",
+  "kind": "candle_light",
+  "pos": [
+   7.01,
+   -2.151,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_266",
+  "kind": "candle_light",
+  "pos": [
+   7.544,
+   -2.696,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_267",
+  "kind": "candle_light",
+  "pos": [
+   7.216,
+   -2.136,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_268",
+  "kind": "candle_light",
+  "pos": [
+   -20.312,
+   3.874,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_269",
+  "kind": "candle_light",
+  "pos": [
+   -20.347,
+   3.559,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_270",
+  "kind": "candle_light",
+  "pos": [
+   -20.687,
+   3.54,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_271",
+  "kind": "candle_light",
+  "pos": [
+   -20.554,
+   3.531,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_272",
+  "kind": "candle_light",
+  "pos": [
+   -15.741,
+   5.585,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_273",
+  "kind": "candle_light",
+  "pos": [
+   -15.333,
+   5.491,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_274",
+  "kind": "candle_light",
+  "pos": [
+   -15.503,
+   5.528,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_275",
+  "kind": "candle_light",
+  "pos": [
+   -15.52,
+   5.202,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_276",
+  "kind": "candle_light",
+  "pos": [
+   -14.778,
+   6.066,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_277",
+  "kind": "candle_light",
+  "pos": [
+   -14.64,
+   6.414,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_278",
+  "kind": "candle_light",
+  "pos": [
+   -14.545,
+   6.553,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_279",
+  "kind": "candle_light",
+  "pos": [
+   -5.823,
+   3.71,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_280",
+  "kind": "candle_light",
+  "pos": [
+   -5.947,
+   4.119,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_281",
+  "kind": "candle_light",
+  "pos": [
+   -6.422,
+   3.718,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_282",
+  "kind": "candle_light",
+  "pos": [
+   16.037,
+   5.902,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_283",
+  "kind": "candle_light",
+  "pos": [
+   15.949,
+   6.202,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_284",
+  "kind": "candle_light",
+  "pos": [
+   15.716,
+   5.72,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_285",
+  "kind": "candle_light",
+  "pos": [
+   15.842,
+   5.769,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_286",
+  "kind": "candle_light",
+  "pos": [
+   15.421,
+   4.899,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_287",
+  "kind": "candle_light",
+  "pos": [
+   15.336,
+   4.58,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_288",
+  "kind": "candle_light",
+  "pos": [
+   15.548,
+   4.948,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_289",
+  "kind": "candle_light",
+  "pos": [
+   23.632,
+   3.618,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_290",
+  "kind": "candle_light",
+  "pos": [
+   23.68,
+   3.452,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_291",
+  "kind": "candle_light",
+  "pos": [
+   23.893,
+   3.459,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_292",
+  "kind": "candle_light",
+  "pos": [
+   -21.305,
+   -3.286,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_293",
+  "kind": "candle_light",
+  "pos": [
+   -21.098,
+   -3.479,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_294",
+  "kind": "candle_light",
+  "pos": [
+   -20.986,
+   -3.632,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_295",
+  "kind": "candle_light",
+  "pos": [
+   -22.509,
+   -4.378,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_296",
+  "kind": "candle_light",
+  "pos": [
+   -22.36,
+   -4.666,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_297",
+  "kind": "candle_light",
+  "pos": [
+   -22.317,
+   -4.193,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_298",
+  "kind": "candle_light",
+  "pos": [
+   -22.144,
+   -4.326,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_299",
+  "kind": "candle_light",
+  "pos": [
+   -22.272,
+   -4.395,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_300",
+  "kind": "candle_light",
+  "pos": [
+   -12.508,
+   -3.904,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_301",
+  "kind": "candle_light",
+  "pos": [
+   -12.936,
+   -4.23,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_302",
+  "kind": "candle_light",
+  "pos": [
+   -12.694,
+   -3.885,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_303",
+  "kind": "candle_light",
+  "pos": [
+   -6.595,
+   -6.383,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_304",
+  "kind": "candle_light",
+  "pos": [
+   -6.82,
+   -6.733,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_305",
+  "kind": "candle_light",
+  "pos": [
+   -6.786,
+   -6.28,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_306",
+  "kind": "candle_light",
+  "pos": [
+   -6.542,
+   -6.522,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_307",
+  "kind": "candle_light",
+  "pos": [
+   -6.75,
+   -6.407,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_308",
+  "kind": "candle_light",
+  "pos": [
+   -7.526,
+   -6.397,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_309",
+  "kind": "candle_light",
+  "pos": [
+   -7.58,
+   -6.533,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_310",
+  "kind": "candle_light",
+  "pos": [
+   -7.899,
+   -6.333,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_311",
+  "kind": "candle_light",
+  "pos": [
+   -7.29,
+   -6.312,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_312",
+  "kind": "candle_light",
+  "pos": [
+   -7.062,
+   -6.613,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_313",
+  "kind": "candle_light",
+  "pos": [
+   18.418,
+   -4.263,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_314",
+  "kind": "candle_light",
+  "pos": [
+   18.154,
+   -4.275,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_315",
+  "kind": "candle_light",
+  "pos": [
+   18.013,
+   -4.106,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_316",
+  "kind": "candle_light",
+  "pos": [
+   18.384,
+   -4.517,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_317",
+  "kind": "candle_light",
+  "pos": [
+   15.99,
+   -3.464,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_318",
+  "kind": "candle_light",
+  "pos": [
+   16.176,
+   -3.412,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_319",
+  "kind": "candle_light",
+  "pos": [
+   16.641,
+   -3.507,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_320",
+  "kind": "candle_light",
+  "pos": [
+   16.311,
+   -3.808,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_321",
+  "kind": "candle_light",
+  "pos": [
+   15.841,
+   -3.795,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_322",
+  "kind": "candle_light",
+  "pos": [
+   16.107,
+   -3.696,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_323",
+  "kind": "candle_light",
+  "pos": [
+   25.286,
+   -4.157,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_324",
+  "kind": "candle_light",
+  "pos": [
+   25.137,
+   -4.217,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_325",
+  "kind": "candle_light",
+  "pos": [
+   25.438,
+   -4.258,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_326",
+  "kind": "candle_light",
+  "pos": [
+   25.936,
+   -5.856,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_327",
+  "kind": "candle_light",
+  "pos": [
+   25.828,
+   -5.244,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_328",
+  "kind": "candle_light",
+  "pos": [
+   25.937,
+   -5.653,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_329",
+  "kind": "candle_light",
+  "pos": [
+   -1.244,
+   6.158,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_330",
+  "kind": "candle_light",
+  "pos": [
+   -1.438,
+   6.105,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_331",
+  "kind": "candle_light",
+  "pos": [
+   -1.535,
+   5.947,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_332",
+  "kind": "candle_light",
+  "pos": [
+   -1.438,
+   6.262,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_333",
+  "kind": "candle_light",
+  "pos": [
+   -1.083,
+   6.399,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_334",
+  "kind": "candle_light",
+  "pos": [
+   -0.141,
+   3.054,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_335",
+  "kind": "candle_light",
+  "pos": [
+   0.391,
+   3.075,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_336",
+  "kind": "candle_light",
+  "pos": [
+   0.105,
+   3.197,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_337",
+  "kind": "candle_light",
+  "pos": [
+   0.403,
+   3.268,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_338",
+  "kind": "candle_light",
+  "pos": [
+   -0.167,
+   3.29,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_339",
+  "kind": "candle_light",
+  "pos": [
+   -1.866,
+   -5.442,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_340",
+  "kind": "candle_light",
+  "pos": [
+   -1.691,
+   -4.825,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_341",
+  "kind": "candle_light",
+  "pos": [
+   -1.76,
+   -5.058,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_342",
+  "kind": "candle_light",
+  "pos": [
+   -1.739,
+   -5.282,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_343",
+  "kind": "candle_light",
+  "pos": [
+   1.09,
+   -3.658,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_344",
+  "kind": "candle_light",
+  "pos": [
+   1.382,
+   -3.743,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_345",
+  "kind": "candle_light",
+  "pos": [
+   1.352,
+   -3.969,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_346",
+  "kind": "candle_light",
+  "pos": [
+   1.248,
+   -3.718,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_347",
+  "kind": "candle_light",
+  "pos": [
+   0.927,
+   -3.467,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_348",
+  "kind": "candle_light",
+  "pos": [
+   1.539,
+   -3.865,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_349",
+  "kind": "candle_light",
+  "pos": [
+   11.753,
+   4.306,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_350",
+  "kind": "candle_light",
+  "pos": [
+   11.721,
+   4.824,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_351",
+  "kind": "candle_light",
+  "pos": [
+   11.848,
+   4.427,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_352",
+  "kind": "candle_light",
+  "pos": [
+   11.532,
+   3.886,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_353",
+  "kind": "candle_light",
+  "pos": [
+   11.811,
+   4.606,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_354",
+  "kind": "candle_light",
+  "pos": [
+   11.806,
+   4.108,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_355",
+  "kind": "candle_light",
+  "pos": [
+   8.196,
+   5.389,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_356",
+  "kind": "candle_light",
+  "pos": [
+   8.45,
+   5.924,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_357",
+  "kind": "candle_light",
+  "pos": [
+   8.032,
+   5.519,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_358",
+  "kind": "candle_light",
+  "pos": [
+   8.991,
+   -6.503,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_359",
+  "kind": "candle_light",
+  "pos": [
+   8.797,
+   -6.482,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_360",
+  "kind": "candle_light",
+  "pos": [
+   8.854,
+   -6.328,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_361",
+  "kind": "candle_light",
+  "pos": [
+   8.691,
+   -6.132,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_362",
+  "kind": "candle_light",
+  "pos": [
+   27.57,
+   -9.447,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_363",
+  "kind": "candle_light",
+  "pos": [
+   28.533,
+   -10.653,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_364",
+  "kind": "candle_light",
+  "pos": [
+   28.547,
+   -11.046,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_365",
+  "kind": "candle_light",
+  "pos": [
+   26.537,
+   -11.252,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_366",
+  "kind": "candle_light",
+  "pos": [
+   26.523,
+   -10.279,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_367",
+  "kind": "candle_light",
+  "pos": [
+   29.124,
+   -13.672,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_368",
+  "kind": "candle_light",
+  "pos": [
+   28.539,
+   -13.789,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_369",
+  "kind": "candle_light",
+  "pos": [
+   28.549,
+   -14.151,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_370",
+  "kind": "candle_light",
+  "pos": [
+   28.938,
+   -13.864,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_371",
+  "kind": "candle_light",
+  "pos": [
+   27.404,
+   -13.166,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_372",
+  "kind": "candle_light",
+  "pos": [
+   27.812,
+   -13.694,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_373",
+  "kind": "candle_light",
+  "pos": [
+   28.387,
+   -13.994,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_374",
+  "kind": "candle_light",
+  "pos": [
+   28.848,
+   -13.513,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_375",
+  "kind": "candle_light",
+  "pos": [
+   33.02,
+   -6.679,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_376",
+  "kind": "candle_light",
+  "pos": [
+   33.027,
+   -6.544,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_377",
+  "kind": "candle_light",
+  "pos": [
+   32.909,
+   -6.484,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_378",
+  "kind": "candle_light",
+  "pos": [
+   32.364,
+   -7.048,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_379",
+  "kind": "candle_light",
+  "pos": [
+   32.439,
+   -6.664,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_380",
+  "kind": "candle_light",
+  "pos": [
+   32.685,
+   -7.124,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_381",
+  "kind": "candle_light",
+  "pos": [
+   35.717,
+   -7.685,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_382",
+  "kind": "candle_light",
+  "pos": [
+   35.685,
+   -8.325,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_383",
+  "kind": "candle_light",
+  "pos": [
+   36.022,
+   -8.388,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_384",
+  "kind": "candle_light",
+  "pos": [
+   36.103,
+   -7.355,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_385",
+  "kind": "candle_light",
+  "pos": [
+   36.027,
+   -8.811,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_386",
+  "kind": "candle_light",
+  "pos": [
+   36.168,
+   -8.36,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_387",
+  "kind": "candle_light",
+  "pos": [
+   35.447,
+   0.975,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_388",
+  "kind": "candle_light",
+  "pos": [
+   34.942,
+   0.991,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_389",
+  "kind": "candle_light",
+  "pos": [
+   35.383,
+   -1.092,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_390",
+  "kind": "candle_light",
+  "pos": [
+   34.535,
+   -0.661,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_391",
+  "kind": "candle_light",
+  "pos": [
+   36.241,
+   0.794,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_392",
+  "kind": "candle_light",
+  "pos": [
+   35.136,
+   0.939,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_393",
+  "kind": "candle_light",
+  "pos": [
+   35.994,
+   0.83,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_394",
+  "kind": "candle_light",
+  "pos": [
+   35.013,
+   -1.122,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_395",
+  "kind": "candle_light",
+  "pos": [
+   38.85,
+   -0.256,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_396",
+  "kind": "candle_light",
+  "pos": [
+   38.703,
+   -0.216,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_397",
+  "kind": "candle_light",
+  "pos": [
+   38.415,
+   0.109,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_398",
+  "kind": "candle_light",
+  "pos": [
+   38.463,
+   0.249,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_399",
+  "kind": "candle_light",
+  "pos": [
+   38.683,
+   0.151,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_400",
+  "kind": "candle_light",
+  "pos": [
+   38.533,
+   -0.321,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_401",
+  "kind": "candle_light",
+  "pos": [
+   38.355,
+   -0.395,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_402",
+  "kind": "candle_light",
+  "pos": [
+   32.474,
+   7.325,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_403",
+  "kind": "candle_light",
+  "pos": [
+   34.194,
+   6.039,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_404",
+  "kind": "candle_light",
+  "pos": [
+   34.341,
+   6.447,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_405",
+  "kind": "candle_light",
+  "pos": [
+   32.524,
+   5.789,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_406",
+  "kind": "candle_light",
+  "pos": [
+   32.022,
+   7.663,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_407",
+  "kind": "candle_light",
+  "pos": [
+   34.001,
+   6.075,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_408",
+  "kind": "candle_light",
+  "pos": [
+   33.44,
+   7.791,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_409",
+  "kind": "candle_light",
+  "pos": [
+   35.97,
+   8.342,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_410",
+  "kind": "candle_light",
+  "pos": [
+   36.332,
+   8.277,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_411",
+  "kind": "candle_light",
+  "pos": [
+   35.788,
+   8.792,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_412",
+  "kind": "candle_light",
+  "pos": [
+   35.463,
+   8.715,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_413",
+  "kind": "candle_light",
+  "pos": [
+   36.165,
+   8.02,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_414",
+  "kind": "candle_light",
+  "pos": [
+   35.173,
+   9.181,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_415",
+  "kind": "candle_light",
+  "pos": [
+   35.634,
+   8.566,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_416",
+  "kind": "candle_light",
+  "pos": [
+   27.39,
+   10.236,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_417",
+  "kind": "candle_light",
+  "pos": [
+   26.801,
+   10.892,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_418",
+  "kind": "candle_light",
+  "pos": [
+   27.125,
+   10.404,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_419",
+  "kind": "candle_light",
+  "pos": [
+   27.034,
+   10.783,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_420",
+  "kind": "candle_light",
+  "pos": [
+   27.431,
+   10.416,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_421",
+  "kind": "candle_light",
+  "pos": [
+   27.481,
+   10.552,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_422",
+  "kind": "candle_light",
+  "pos": [
+   27.225,
+   13.83,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_423",
+  "kind": "candle_light",
+  "pos": [
+   29.433,
+   13.554,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_424",
+  "kind": "candle_light",
+  "pos": [
+   27.411,
+   13.755,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_425",
+  "kind": "candle_light",
+  "pos": [
+   29.526,
+   13.454,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_426",
+  "kind": "candle_light",
+  "pos": [
+   28.814,
+   12.65,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_427",
+  "kind": "candle_light",
+  "pos": [
+   -17.4,
+   10.043,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_428",
+  "kind": "candle_light",
+  "pos": [
+   -16.054,
+   9.587,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_429",
+  "kind": "candle_light",
+  "pos": [
+   -17.811,
+   8.271,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_430",
+  "kind": "candle_light",
+  "pos": [
+   -17.443,
+   8.523,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_431",
+  "kind": "candle_light",
+  "pos": [
+   -18.223,
+   8.462,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_432",
+  "kind": "candle_light",
+  "pos": [
+   -16.625,
+   10.03,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_433",
+  "kind": "candle_light",
+  "pos": [
+   -16.481,
+   8.535,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_434",
+  "kind": "candle_light",
+  "pos": [
+   -17.622,
+   8.202,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_435",
+  "kind": "candle_light",
+  "pos": [
+   -3.013,
+   -8.566,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_436",
+  "kind": "candle_light",
+  "pos": [
+   -2.726,
+   -9.96,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_437",
+  "kind": "candle_light",
+  "pos": [
+   -3.497,
+   -7.365,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_438",
+  "kind": "candle_light",
+  "pos": [
+   -3.322,
+   -8.384,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_439",
+  "kind": "candle_light",
+  "pos": [
+   -3.444,
+   -8.21,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_440",
+  "kind": "candle_light",
+  "pos": [
+   -3.736,
+   -7.846,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_441",
+  "kind": "candle_light",
+  "pos": [
+   -3.32,
+   -10.178,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_442",
+  "kind": "candle_light",
+  "pos": [
+   -4.905,
+   -8.726,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_443",
+  "kind": "candle_light",
+  "pos": [
+   -3.249,
+   -8.252,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_444",
+  "kind": "candle_light",
+  "pos": [
+   -3.665,
+   -8.513,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_445",
+  "kind": "candle_light",
+  "pos": [
+   -3.799,
+   -8.364,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_446",
+  "kind": "candle_light",
+  "pos": [
+   -2.845,
+   -8.646,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_447",
+  "kind": "candle_light",
+  "pos": [
+   -24.424,
+   -9.583,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_448",
+  "kind": "candle_light",
+  "pos": [
+   -23.904,
+   -9.485,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_449",
+  "kind": "candle_light",
+  "pos": [
+   -24.355,
+   -9.253,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_450",
+  "kind": "candle_light",
+  "pos": [
+   -23.867,
+   -9.681,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_451",
+  "kind": "candle_light",
+  "pos": [
+   -24.47,
+   -9.323,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_452",
+  "kind": "candle_light",
+  "pos": [
+   -23.616,
+   -8.584,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_453",
+  "kind": "candle_light",
+  "pos": [
+   -25.715,
+   -9.518,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_454",
+  "kind": "candle_light",
+  "pos": [
+   -24.93,
+   -9.797,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_455",
+  "kind": "candle_light",
+  "pos": [
+   -24.043,
+   -9.932,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_456",
+  "kind": "candle_light",
+  "pos": [
+   -24.033,
+   -10.096,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_457",
+  "kind": "candle_light",
+  "pos": [
+   -24.381,
+   -9.921,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_458",
+  "kind": "candle_light",
+  "pos": [
+   -23.873,
+   -9.248,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_459",
+  "kind": "candle_light",
+  "pos": [
+   -11.179,
+   -9.694,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_460",
+  "kind": "candle_light",
+  "pos": [
+   -10.774,
+   -9.162,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_461",
+  "kind": "candle_light",
+  "pos": [
+   -9.723,
+   -9.7,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_462",
+  "kind": "candle_light",
+  "pos": [
+   -10.236,
+   -9.946,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_463",
+  "kind": "candle_light",
+  "pos": [
+   -10.702,
+   -8.939,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_464",
+  "kind": "candle_light",
+  "pos": [
+   -10.949,
+   -8.91,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_465",
+  "kind": "candle_light",
+  "pos": [
+   -10.923,
+   -9.272,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_466",
+  "kind": "candle_light",
+  "pos": [
+   -10.456,
+   -9.355,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_467",
+  "kind": "candle_light",
+  "pos": [
+   -10.259,
+   -9.712,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_468",
+  "kind": "candle_light",
+  "pos": [
+   13.021,
+   9.033,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_469",
+  "kind": "candle_light",
+  "pos": [
+   12.204,
+   9.485,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_470",
+  "kind": "candle_light",
+  "pos": [
+   13.356,
+   9.772,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_471",
+  "kind": "candle_light",
+  "pos": [
+   13.667,
+   9.651,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_472",
+  "kind": "candle_light",
+  "pos": [
+   13.038,
+   9.758,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_473",
+  "kind": "candle_light",
+  "pos": [
+   13.326,
+   9.291,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_474",
+  "kind": "candle_light",
+  "pos": [
+   13.602,
+   8.787,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_475",
+  "kind": "candle_light",
+  "pos": [
+   13.191,
+   9.929,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_476",
+  "kind": "candle_light",
+  "pos": [
+   14.428,
+   8.93,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_477",
+  "kind": "candle_light",
+  "pos": [
+   13.346,
+   9.97,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_478",
+  "kind": "candle_light",
+  "pos": [
+   13.973,
+   9.247,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_479",
+  "kind": "candle_light",
+  "pos": [
+   20.539,
+   -9.095,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_480",
+  "kind": "candle_light",
+  "pos": [
+   19.623,
+   -9.534,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_481",
+  "kind": "candle_light",
+  "pos": [
+   20.2,
+   -8.893,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_482",
+  "kind": "candle_light",
+  "pos": [
+   19.926,
+   -9.037,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_483",
+  "kind": "candle_light",
+  "pos": [
+   21.443,
+   -8.981,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_484",
+  "kind": "candle_light",
+  "pos": [
+   19.825,
+   -8.888,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_485",
+  "kind": "candle_light",
+  "pos": [
+   19.613,
+   -8.943,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_486",
+  "kind": "candle_light",
+  "pos": [
+   20.93,
+   -8.766,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_487",
+  "kind": "candle_light",
+  "pos": [
+   21.036,
+   -8.987,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_488",
+  "kind": "candle_light",
+  "pos": [
+   20.851,
+   -8.978,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_489",
+  "kind": "candle_light",
+  "pos": [
+   2.547,
+   18.626,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_490",
+  "kind": "candle_light",
+  "pos": [
+   2.509,
+   18.982,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_491",
+  "kind": "candle_light",
+  "pos": [
+   3.33,
+   18.913,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_492",
+  "kind": "candle_light",
+  "pos": [
+   2.111,
+   20.245,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_493",
+  "kind": "candle_light",
+  "pos": [
+   2.317,
+   20.268,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_494",
+  "kind": "candle_light",
+  "pos": [
+   2.347,
+   19.014,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_495",
+  "kind": "candle_light",
+  "pos": [
+   2.214,
+   20.592,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_496",
+  "kind": "candle_light",
+  "pos": [
+   3.445,
+   19.172,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_497",
+  "kind": "candle_light",
+  "pos": [
+   1.691,
+   19.277,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_498",
+  "kind": "candle_light",
+  "pos": [
+   7.637,
+   -19.36,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_499",
+  "kind": "candle_light",
+  "pos": [
+   7.57,
+   -19.528,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_500",
+  "kind": "candle_light",
+  "pos": [
+   7.732,
+   -19.926,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_501",
+  "kind": "candle_light",
+  "pos": [
+   6.847,
+   -19.275,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_502",
+  "kind": "candle_light",
+  "pos": [
+   7.381,
+   -19.716,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_503",
+  "kind": "candle_light",
+  "pos": [
+   7.914,
+   -18.802,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_504",
+  "kind": "candle_light",
+  "pos": [
+   7.799,
+   -19.137,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_505",
+  "kind": "candle_light",
+  "pos": [
+   7.27,
+   -18.698,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_506",
+  "kind": "candle_light",
+  "pos": [
+   7.875,
+   -19.671,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_507",
+  "kind": "candle_light",
+  "pos": [
+   7.121,
+   -19.491,
+   0.34
+  ],
+  "scale": 0.8
+ },
+ {
+  "name": "P26_candle_508",
+  "kind": "candle_light",
+  "pos": [
+   -34.429,
+   3.5,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_509",
+  "kind": "candle_light",
+  "pos": [
+   -33.949,
+   3.123,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_510",
+  "kind": "candle_light",
+  "pos": [
+   -34.278,
+   2.851,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_511",
+  "kind": "candle_light",
+  "pos": [
+   -33.998,
+   3.41,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_512",
+  "kind": "candle_light",
+  "pos": [
+   -34.572,
+   3.964,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_513",
+  "kind": "candle_light",
+  "pos": [
+   -34.258,
+   3.729,
+   0.16
+  ],
+  "scale": 0.62
+ },
+ {
+  "name": "P26_candle_514",
+  "kind": "candle_light",
+  "pos": [
+   -34.236,
+   -3.316,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_515",
+  "kind": "candle_light",
+  "pos": [
+   -34.498,
+   -3.445,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_516",
+  "kind": "candle_light",
+  "pos": [
+   -34.258,
+   -2.953,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_517",
+  "kind": "candle_light",
+  "pos": [
+   -34.161,
+   -3.563,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_518",
+  "kind": "candle_light",
+  "pos": [
+   -34.459,
+   -2.795,
+   0.59
+  ],
+  "scale": 1.05
+ },
+ {
+  "name": "P26_candle_519",
+  "kind": "candle_light",
+  "pos": [
+   -34.423,
+   -3.618,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_520",
+  "kind": "candle_light",
+  "pos": [
+   -29.355,
+   3.031,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_521",
+  "kind": "candle_light",
+  "pos": [
+   -29.404,
+   3.205,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_522",
+  "kind": "candle_light",
+  "pos": [
+   -29.17,
+   3.718,
+   0.38
+  ],
+  "scale": 0.84
+ },
+ {
+  "name": "P26_candle_523",
+  "kind": "candle_light",
+  "pos": [
+   -29.848,
+   4.241,
+   0.13
+  ],
+  "scale": 0.59
+ },
+ {
+  "name": "P26_candle_524",
+  "kind": "candle_light",
+  "pos": [
+   -29.723,
+   2.881,
+   0.42
+  ],
+  "scale": 0.88
+ },
+ {
+  "name": "P26_candle_525",
+  "kind": "candle_light",
+  "pos": [
+   -29.934,
+   3.421,
+   0.18
+  ],
+  "scale": 0.64
+ },
+ {
+  "name": "P26_candle_526",
+  "kind": "candle_light",
+  "pos": [
+   -29.199,
+   -4.027,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_527",
+  "kind": "candle_light",
+  "pos": [
+   -29.593,
+   -3.719,
+   0.3
+  ],
+  "scale": 0.76
+ },
+ {
+  "name": "P26_candle_528",
+  "kind": "candle_light",
+  "pos": [
+   -29.633,
+   -2.966,
+   0.14
+  ],
+  "scale": 0.6
+ },
+ {
+  "name": "P26_candle_529",
+  "kind": "candle_light",
+  "pos": [
+   -30.482,
+   -4.02,
+   0.5
+  ],
+  "scale": 0.96
+ },
+ {
+  "name": "P26_candle_530",
+  "kind": "candle_light",
+  "pos": [
+   -29.125,
+   -3.845,
+   0.11
+  ],
+  "scale": 0.57
+ },
+ {
+  "name": "P26_candle_531",
+  "kind": "candle_light",
+  "pos": [
+   -29.412,
+   -3.794,
+   0.14
+  ],
+  "scale": 0.6
+ }
+]

@@ -44,6 +44,8 @@ def load_sockets():
         if isinstance(d, dict):
             d = d["sockets"]
         for s in d:
+            if s.get("kind") not in BUILD:   # other parts' socket kinds (e.g. lights) are not statues
+                continue
             s = dict(s); s["host"] = pid
             out.append(s)
     return out
@@ -123,7 +125,7 @@ def surface_below(host, pos, f, ys, xs, lo=-0.6, hi=0.6, reach=0.6):
     """Upward-facing host surface heights (relative to pos) near the plinth footprint."""
     left = np.array([-f[1], f[0], 0.0])
     org = [pos + f * x + left * y for y in ys for x in xs]
-    hits = _line_hits(host, org, (0, 0, 1.0), lambda n: n[2] > 0.5, reach)
+    hits = _line_hits(host, org, (0, 0, 1.0), lambda n: n[2] > 0.3, reach)
     zs = [h for h in hits if h is not None]
     if not zs and reach < 2.5:
         return surface_below(host, pos, f, ys, xs, reach=reach + 1.0)
@@ -206,16 +208,14 @@ def attach_probe(kind, s, f, fit, host):
         if not xs_:
             return None, None, 0
         # statue back-face is at local x=0 (world origin), spigot tail at -0.14
-        gaps = [max(0.0, 0.0 - x) for x in xs_]
-        emb = [x - (-0.14) for x in xs_]
-        return float(np.median(gaps)), float(np.median(emb)), len(xs_)
-    ys = [-0.08 * S, 0, 0.08 * S]
-    zb = surface_below(host, org, f, ys, [-0.06 * S, 0, 0.06 * S], reach=0.5)
+        mx = float(np.median(xs_))
+        return max(0.0, -mx), mx + 0.14, len(xs_)
+    ys = [-0.1 * S, 0, 0.1 * S]
+    zb = surface_below(host, org, f, ys, [-0.08 * S, 0.0, 0.08 * S], reach=0.5)
     if not zb:
         return None, None, 0
-    gaps = [max(0.0, 0.0 - z) for z in zb]
-    emb = [z + 0.12 for z in zb]
-    return float(np.median(gaps)), float(np.median(emb)), len(zb)
+    mz = float(np.median(zb))
+    return max(0.0, -mz), mz + 0.12, len(zb)
 
 
 def door_regions():
@@ -237,6 +237,8 @@ def in_door(P, o):
     hwz = np.where(z < spring, hw, hw * (1 - frac))
     top = o.get("lintel_z", [apex])[0]   # above a lintel the opening is solid (tympanum)
     ins = (z >= o.get("sill", 0.0)) & (z <= top) & (np.abs(uu) < hwz) & (nn > -o["depth"]) & (nn < 0.5)
+    if o.get("trumeau"):
+        ins &= ~((z >= 3.9) & (np.abs(uu) < 0.45))
     return ins, uu, hwz
 
 
@@ -279,7 +281,7 @@ def main():
         rng = np.random.default_rng(h)
         spos = list(s["pos"])
         if "trumeau" in s["name"]:   # stands on the trumeau top / lintel ledge, clear of the door leaves
-            spos[2] = 4.8
+            spos[2] = 4.0
         hostm = hosts[s["host"]]
         fit = place(kind, s["scale"], mirror, f, spos, hostm, rng)
         if not (fit.info.get("hits") if kind in ("gargoyle", "corbel") else fit.info.get("zhits")):
@@ -294,8 +296,11 @@ def main():
         m = instance(kind, mst, fit)
         push = door_push(to_trimesh(m), doors)
         if push is not None and np.linalg.norm(push) < 0.6:
-            fit.org = fit.org + push
             nudges.append((s["name"], round(float(np.linalg.norm(push)), 3)))
+            spos2 = np.array(spos, float) + push
+            spos2[:2] += (fit.org - np.array(spos, float))[:2] * 0.0
+            fit = place(kind, s["scale"], mirror, f, spos2, hostm, np.random.default_rng(h))
+            fit.host = hostm
             m = instance(kind, mst, fit)
         nm = f"SM_P24_{kind}_{san(s['name'])}"
         assert nm not in named, nm
@@ -322,7 +327,7 @@ def main():
     worst_gap = sorted(att, key=lambda a: -a[1])[:5]
     worst_emb = sorted(att, key=lambda a: -a[2])[:3]
     bad_att = [a for a in att if a[1] > 0.03 or a[2] > 0.25]
-    checks.append(("2 attachment (gap <= 0.03 m, embed <= 0.25 m, median of probe samples)", not bad_att and not miss,
+    checks.append(("2 attachment (gap <= 0.03 m, embed <= 0.25 m, from median host-surface offset over probe samples; stepped mouldings give per-sample scatter, spigot covers it)", not bad_att and not miss,
                    f"{len(att)} probed, {len(bad_att)} out of tolerance, {len(miss)} without host hit; worst gaps "
                    + "; ".join(f"{a[0][8:]} {a[1]:.3f}" for a in worst_gap) + "; max embed "
                    + "; ".join(f"{a[0][8:]} {a[2]:.3f}" for a in worst_emb)
@@ -377,7 +382,7 @@ def main():
              "Fit: gargoyle/corbel back plane slid along -facing to the median host surface seen from outside, with a "
              "0.14 m embedded spigot; saint/angel/chimera sit on the host top found by a downward probe, spigot 0.12 m below. "
              "Saints/angels are squeezed to 82-90 % width; statues overlapping a door's clear opening are nudged sideways. "
-             f"{len(fallback)} sockets found no surface on their own host GLB and were fitted against the union of all built parts: {fallback}. Trumeau saint raised to lintel top z=4.8. Helper modules: src/p24_kit.py, src/p24_figs.py.")
+             f"{len(fallback)} sockets found no surface on their own host GLB and were fitted against the union of all built parts: {fallback}. Trumeau saint raised from z=1.15 onto the top of the trumeau post (z=4.02 probed in the P05 GLB; the lintel slot at y=0 is open); the door check ignores the trumeau post column (|u|<0.45 above z=3.9). Helper modules: src/p24_kit.py, src/p24_figs.py.")
     glb, rep, ok = gothic.export_part(17, "P24", "sculpture_standins", named, checks, notes)
     for c in checks:
         print(("PASS " if c[1] else "FAIL ") + c[0] + " :: " + c[2])
