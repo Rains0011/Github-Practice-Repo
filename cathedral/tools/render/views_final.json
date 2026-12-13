@@ -1,0 +1,349 @@
+{
+ "hero_sw_dusk": {
+  "title": "Cathedral - south-west, dusk",
+  "sub": "all parts; preview materials (swap for Fab/Megascans in UE)",
+  "eye": [
+   -118,
+   -98,
+   8
+  ],
+  "at": [
+   -6,
+   0,
+   38
+  ],
+  "fov": 37,
+  "bg": "#3a3640",
+  "fog": 0.004,
+  "far": 600,
+  "sunTarget": [
+   0,
+   0,
+   20
+  ],
+  "sunDir": [
+   -12,
+   -14,
+   4
+  ],
+  "sunColor": "#ffb08a",
+  "sunIntensity": 2.6,
+  "hemi": 0.45,
+  "shadow": 95,
+  "env": 0.25
+ },
+ "hero_west_low": {
+  "title": "West front from the forecourt",
+  "sub": "twin openwork spires to 84 m",
+  "eye": [
+   -84,
+   -10,
+   1.7
+  ],
+  "at": [
+   -38,
+   0,
+   36
+  ],
+  "fov": 66,
+  "bg": "#2d2b33",
+  "fog": 0.003,
+  "far": 600,
+  "sunTarget": [
+   -38,
+   0,
+   20
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   5
+  ],
+  "sunColor": "#ffc39a",
+  "sunIntensity": 2.4,
+  "hemi": 0.4,
+  "shadow": 70,
+  "env": 0.25
+ },
+ "aerial_se": {
+  "title": "Aerial from the south-east",
+  "sub": "chevet, flyers, roofs, crossing fleche",
+  "eye": [
+   80,
+   -75,
+   70
+  ],
+  "at": [
+   0,
+   0,
+   18
+  ],
+  "fov": 42,
+  "bg": "#34363d",
+  "far": 600,
+  "sunTarget": [
+   0,
+   0,
+   20
+  ],
+  "sunDir": [
+   8,
+   -12,
+   10
+  ],
+  "sunIntensity": 2.4,
+  "hemi": 0.5,
+  "shadow": 95,
+  "env": 0.25
+ },
+ "north_elev": {
+  "title": "North elevation (ortho)",
+  "sub": "80 m long, towers 84 m",
+  "eye": [
+   0,
+   140,
+   40
+  ],
+  "at": [
+   0,
+   0,
+   40
+  ],
+  "ortho": 46,
+  "bg": "#2a2e35",
+  "far": 400,
+  "sunTarget": [
+   0,
+   0,
+   20
+  ],
+  "sunDir": [
+   -6,
+   12,
+   10
+  ],
+  "sunIntensity": 2.2,
+  "hemi": 0.55,
+  "shadow": 95,
+  "env": 0.25
+ },
+ "nave_east": {
+  "title": "Nave looking east from the west door",
+  "sub": "dark interior, low sun through the glass, candle light",
+  "eye": [
+   -33,
+   0.6,
+   1.7
+  ],
+  "at": [
+   10,
+   0,
+   9
+  ],
+  "fov": 64,
+  "bg": "#0e0d10",
+  "fog": 0.018,
+  "far": 300,
+  "sunTarget": [
+   0,
+   0,
+   8
+  ],
+  "sunDir": [
+   -10,
+   -6,
+   4
+  ],
+  "sunColor": "#ffb070",
+  "sunIntensity": 2.0,
+  "hemi": 0.03,
+  "shadow": 60,
+  "lights": [
+   {
+    "p": [
+     -20,
+     -3,
+     1.4
+    ],
+    "intensity": 25
+   },
+   {
+    "p": [
+     -6,
+     3,
+     1.4
+    ],
+    "intensity": 25
+   },
+   {
+    "p": [
+     5,
+     0,
+     1.2
+    ],
+    "intensity": 50
+   },
+   {
+    "p": [
+     24,
+     0,
+     2.2
+    ],
+    "intensity": 70
+   }
+  ],
+  "env": 0.015
+ },
+ "crossing_pool": {
+  "title": "Crossing: baptismal pool under the light shaft",
+  "sub": "lantern light falling into the water",
+  "eye": [
+   -6,
+   -6.5,
+   2.4
+  ],
+  "at": [
+   5,
+   0,
+   3.5
+  ],
+  "fov": 66,
+  "bg": "#0c0b0e",
+  "fog": 0.02,
+  "far": 300,
+  "waterOpacity": 0.75,
+  "sunTarget": [
+   5,
+   0,
+   0
+  ],
+  "sunDir": [
+   0.6,
+   -0.4,
+   10
+  ],
+  "sunColor": "#dfe8ff",
+  "sunIntensity": 2.4,
+  "hemi": 0.03,
+  "shadow": 25,
+  "lights": [
+   {
+    "p": [
+     1.2,
+     -3.3,
+     1.0
+    ],
+    "intensity": 18
+   },
+   {
+    "p": [
+     8.8,
+     3.3,
+     1.0
+    ],
+    "intensity": 18
+   },
+   {
+    "p": [
+     5,
+     4.2,
+     1.0
+    ],
+    "intensity": 14
+   }
+  ],
+  "env": 0.015
+ },
+ "vault_up": {
+  "title": "Looking up into the crossing and choir vaults",
+  "sub": "ribs, bosses, clerestory",
+  "eye": [
+   -4,
+   0,
+   1.6
+  ],
+  "at": [
+   8,
+   0,
+   30
+  ],
+  "fov": 74,
+  "bg": "#0e0d10",
+  "fog": 0.01,
+  "far": 300,
+  "sunTarget": [
+   5,
+   0,
+   20
+  ],
+  "sunDir": [
+   -8,
+   -6,
+   6
+  ],
+  "sunColor": "#ffb070",
+  "sunIntensity": 2.2,
+  "hemi": 0.03,
+  "shadow": 50,
+  "env": 0.015
+ },
+ "apse_altar": {
+  "title": "Choir and apse with the high altar",
+  "sub": "ambulatory beyond the column ring",
+  "eye": [
+   12,
+   -2.5,
+   1.7
+  ],
+  "at": [
+   27,
+   0,
+   4
+  ],
+  "fov": 64,
+  "bg": "#0e0d10",
+  "fog": 0.02,
+  "far": 300,
+  "sunTarget": [
+   24,
+   0,
+   10
+  ],
+  "sunDir": [
+   10,
+   -6,
+   5
+  ],
+  "sunColor": "#ffb070",
+  "sunIntensity": 1.8,
+  "hemi": 0.03,
+  "shadow": 40,
+  "lights": [
+   {
+    "p": [
+     25.5,
+     -1.2,
+     1.9
+    ],
+    "intensity": 30
+   },
+   {
+    "p": [
+     25.5,
+     1.2,
+     1.9
+    ],
+    "intensity": 30
+   },
+   {
+    "p": [
+     20,
+     0,
+     1.2
+    ],
+    "intensity": 25
+   }
+  ],
+  "env": 0.015
+ }
+}
