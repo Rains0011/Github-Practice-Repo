@@ -170,14 +170,51 @@ images) should go in `refs/input/`, and they'll be compared against these views 
 
 ## Build log
 
+All parts are built; every report reads ALL PASS. Whole-building checks: `builds/cathedral_report.md`.
+
 | Step | Part | Backup | Checks | Renders |
 |---|---|---|---|---|
-| 1 | P25 baptismal pool | `builds/step01_P25_pool.glb` (+ `step01_context.glb`, render-only) | `builds/step01_P25_report.md`, all pass | `builds/renders/step01_*.png` |
+| 1 | P25 pool | `builds/step01_P25_pool.glb` | `builds/step01_P25_pool_report.md` | `builds/renders/step01_*.png` |
+| 2 | P01 floor slab | `builds/step02_P01_floor_slab.glb` | `builds/step02_P01_floor_slab_report.md` | `builds/renders/step02_*.png` |
+| 3 | P06 piers nave choir apse | `builds/step03_P06_piers_nave_choir_apse.glb` | `builds/step03_P06_piers_nave_choir_apse_report.md` | `builds/renders/step03_*.png` |
+| 3 | P07 piers crossing | `builds/step03_P07_piers_crossing.glb` | `builds/step03_P07_piers_crossing_report.md` | `builds/renders/step03_*.png` |
+| 4 | P08 nave choir upper walls | `builds/step04_P08_nave_choir_upper_walls.glb` | `builds/step04_P08_nave_choir_upper_walls_report.md` | `builds/renders/step04_*.png` |
+| 5 | P11 aisle outer walls | `builds/step05_P11_aisle_outer_walls.glb` | `builds/step05_P11_aisle_outer_walls_report.md` | `builds/renders/step05_*.png` |
+| 6 | P15 transept side walls | `builds/step06_P15_transept_side_walls.glb` | `builds/step06_P15_transept_side_walls_report.md` | `builds/renders/step06_*.png` |
+| 6 | P16 transept end facades | `builds/step06_P16_transept_end_facades.glb` | `builds/step06_P16_transept_end_facades_report.md` | `builds/renders/step06_*.png` |
+| 7 | P20 apse ambulatory chapels | `builds/step07_P20_apse_ambulatory_chapels.glb` | `builds/step07_P20_apse_ambulatory_chapels_report.md` | `builds/renders/step07_*.png` |
+| 8 | P09 vaults all | `builds/step08_P09_vaults_all.glb` | `builds/step08_P09_vaults_all_report.md` | `builds/renders/step08_*.png` |
+| 9 | P02 west tower bases | `builds/step09_P02_west_tower_bases.glb` | `builds/step09_P02_west_tower_bases_report.md` | `builds/renders/step09_*.png` |
+| 10 | P05 west facade center | `builds/step10_P05_west_facade_center.glb` | `builds/step10_P05_west_facade_center_report.md` | `builds/renders/step10_*.png` |
+| 11 | P03 tower belfries | `builds/step11_P03_tower_belfries.glb` | `builds/step11_P03_tower_belfries_report.md` | `builds/renders/step11_*.png` |
+| 12 | P04 tower spires | `builds/step12_P04_tower_spires.glb` | `builds/step12_P04_tower_spires_report.md` | `builds/renders/step12_*.png` |
+| 13 | P13 aisle buttresses | `builds/step13_P13_aisle_buttresses.glb` | `builds/step13_P13_aisle_buttresses_report.md` | `builds/renders/step13_*.png` |
+| 13 | P14 flying buttresses | `builds/step13_P14_flying_buttresses.glb` | `builds/step13_P14_flying_buttresses_report.md` | `builds/renders/step13_*.png` |
+| 14 | P18 crossing fleche | `builds/step14_P18_crossing_fleche.glb` | `builds/step14_P18_crossing_fleche_report.md` | `builds/renders/step14_*.png` |
+| 14 | P21 roofs | `builds/step14_P21_roofs.glb` | `builds/step14_P21_roofs_report.md` | `builds/renders/step14_*.png` |
+| 15 | P22 windows tracery and glass | `builds/step15_P22_windows_tracery_and_glass.glb` | `builds/step15_P22_windows_tracery_and_glass_report.md` | `builds/renders/step15_*.png` |
+| 16 | P23 doors altar ironwork | `builds/step16_P23_doors_altar_ironwork.glb` | `builds/step16_P23_doors_altar_ironwork_report.md` | `builds/renders/step16_*.png` |
+| 17 | P24 sculpture standins | `builds/step17_P24_sculpture_standins.glb` | `builds/step17_P24_sculpture_standins_report.md` | `builds/renders/step17_*.png` |
+| 17 | P26 decay dressing | `builds/step17_P26_decay_dressing.glb` | `builds/step17_P26_decay_dressing_report.md` | `builds/renders/step17_*.png` |
 
-Rebuild and re-render a step:
+Final hero renders: `builds/renders/final_*.png` (views in `tools/render/views_final.json`).
+
+Rebuild everything (part scripts in step order, then prune and assemble):
 
 ```bash
 pip install -r requirements.txt && (cd tools/render && npm install)
-python3 src/p25_pool.py
-node tools/render/render.js tools/render/views_step01.json builds/renders/step01 builds/step01_P25_pool.glb builds/step01_context.glb
 ```
+
+```bash
+for s in src/p25_pool.py src/p01_floor.py src/p06_p07_piers.py src/p08_nave_walls.py src/p11_aisle_walls.py src/p15_transept_walls.py src/p16_transept_facades.py src/p20_chevet.py src/p09_vaults.py src/p02_towers.py src/p05_west_facade.py src/p03_belfries.py src/p04_spires.py src/p13_p14_buttresses.py src/p18_fleche.py src/p21_roofs.py src/p22_tracery.py src/p23_doors_altar.py src/p24_sculpture.py src/p26_dressing.py; do python3 $s; done
+```
+
+```bash
+python3 tools/assemble.py && python3 tools/prune_floating.py && python3 tools/assemble.py
+```
+
+Re-render a step: `node tools/render/render.js tools/render/views_stepNN.json builds/renders/stepNN <glbs...>`
+
+Note: after a P24 rebuild, re-apply the coordinator fix for the two west gable angels (moved onto the gable cornice
+ledge; see the end of `builds/step17_P24_sculpture_standins_report.md`), or update their sockets in
+`builds/sockets/P05.json` to x −38.25, y ±3.4, z 29.47.
