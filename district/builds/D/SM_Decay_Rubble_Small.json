@@ -1,0 +1,52 @@
+{
+ "id": "Decay_Rubble_Small",
+ "group": "D",
+ "glb": "district/builds/D/SM_Decay_Rubble_Small.glb",
+ "tris": 240,
+ "budget": 1500,
+ "bbox": [
+  [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  [
+   1.2,
+   0.0,
+   0.4
+  ]
+ ],
+ "nodes": [
+  "SM_Decay_Rubble_Small__M_Stone_Sandstone_Soot",
+  "SM_Decay_Rubble_Small__M_Stone_Trim_Carved"
+ ],
+ "checks": [
+  {
+   "name": "bbox 1.2 x 1.0 x 0.4 (x 0..1.2, y -1..0, z 0..0.4)",
+   "ok": true,
+   "detail": "bbox [0.0, -1.0, 0.0]..[1.2, 0.0, 0.4] expected (0, -1, 0)..(1.2, 0, 0.4)"
+  },
+  {
+   "name": "grounded",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "connected components (rests on ground)",
+   "ok": true,
+   "detail": "14 piles/blocks, all resting on z=0 or on blocks"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "240 / 1500"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

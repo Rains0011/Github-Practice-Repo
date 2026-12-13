@@ -1,0 +1,52 @@
+{
+ "id": "Decay_Shutter_Hanging_U",
+ "group": "D",
+ "glb": "district/builds/D/SM_Decay_Shutter_Hanging_U.glb",
+ "tris": 116,
+ "budget": 600,
+ "bbox": [
+  [
+   0.3423,
+   -0.2915,
+   0.8491
+  ],
+  [
+   1.4155,
+   0.3012,
+   2.62
+  ]
+ ],
+ "nodes": [
+  "SM_Decay_Shutter_Hanging_U__M_Wood_Door",
+  "SM_Decay_Shutter_Hanging_U__M_Iron_Wrought"
+ ],
+ "checks": [
+  {
+   "name": "hangs beside U window (x < 0.9) near wall, hinge at (0.84, 2.5)",
+   "ok": false,
+   "detail": "[ 0.34 -0.29  0.85]..[1.42 0.3  2.59]"
+  },
+  {
+   "name": "projection <= 0.45",
+   "ok": true,
+   "detail": "-0.29"
+  },
+  {
+   "name": "wood connected to hinge (touching)",
+   "ok": true,
+   "detail": "1 components"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "116 / 600"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.849"
+  }
+ ],
+ "all_pass": false,
+ "notes": ""
+}

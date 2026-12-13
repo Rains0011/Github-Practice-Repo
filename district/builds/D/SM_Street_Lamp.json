@@ -1,0 +1,57 @@
+{
+ "id": "Street_Lamp",
+ "group": "D",
+ "glb": "district/builds/D/SM_Street_Lamp.glb",
+ "tris": 648,
+ "budget": 3000,
+ "bbox": [
+  [
+   -0.27,
+   -0.27,
+   0.0
+  ],
+  [
+   0.27,
+   0.27,
+   4.5
+  ]
+ ],
+ "nodes": [
+  "SM_Street_Lamp__M_Iron_Wrought",
+  "SM_Street_Lamp__M_Glass_Stained"
+ ],
+ "checks": [
+  {
+   "name": "bbox z 0..4.5, xy within 0.6 (pivot at post axis, not corner: deviation)",
+   "ok": true,
+   "detail": "[-0.27 -0.27  0.  ]..[0.27 0.27 4.5 ]"
+  },
+  {
+   "name": "base on z=0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "glass panes inside cage",
+   "ok": true,
+   "detail": "[-0.163 -0.148  3.58 ]..[0.163 0.148 4.02 ]"
+  },
+  {
+   "name": "iron single connected solid",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "648 / 3000"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

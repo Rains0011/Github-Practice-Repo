@@ -1,0 +1,51 @@
+{
+ "id": "Railing_Stoop",
+ "group": "D",
+ "glb": "district/builds/D/SM_Railing_Stoop.glb",
+ "tris": 2352,
+ "budget": 3000,
+ "bbox": [
+  [
+   0.7235,
+   -2.2092,
+   0.43
+  ],
+  [
+   2.2765,
+   -0.0235,
+   2.14
+  ]
+ ],
+ "nodes": [
+  "SM_Railing_Stoop"
+ ],
+ "checks": [
+  {
+   "name": "bbox: stoop frame x 0.7..2.3, y -2.2..0 (both sides, raked); z to 2.0",
+   "ok": true,
+   "detail": "[ 0.723 -2.209  0.43 ]..[ 2.277 -0.023  2.14 ]"
+  },
+  {
+   "name": "bars sit on cheek tops (z>=0.45) and clear of treads",
+   "ok": true,
+   "detail": "min z 0.430"
+  },
+  {
+   "name": "connected: 2 sides (one per cheek)",
+   "ok": true,
+   "detail": "2 components"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "2352 / 3000"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.430"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

@@ -1,0 +1,46 @@
+{
+ "id": "Decay_FallenSlates",
+ "group": "D",
+ "glb": "district/builds/D/SM_Decay_FallenSlates.glb",
+ "tris": 536,
+ "budget": 1200,
+ "bbox": [
+  [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  [
+   1.0,
+   0.0,
+   0.15
+  ]
+ ],
+ "nodes": [
+  "SM_Decay_FallenSlates"
+ ],
+ "checks": [
+  {
+   "name": "bbox 1 x 1 x 0.15",
+   "ok": true,
+   "detail": "bbox [0.0, -1.0, 0.0]..[1.0, 0.0, 0.15] expected (0, -1, 0)..(1, 0, 0.15)"
+  },
+  {
+   "name": "grounded",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "536 / 1200"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

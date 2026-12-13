@@ -1,0 +1,41 @@
+{
+ "id": "Roof_Dormer_Glass",
+ "group": "C",
+ "glb": "district/builds/C/SM_Roof_Dormer_Glass.glb",
+ "tris": 56,
+ "budget": 100,
+ "bbox": [
+  [
+   1.12,
+   1.59,
+   3.02
+  ],
+  [
+   1.88,
+   1.61,
+   4.862
+  ]
+ ],
+ "nodes": [
+  "SM_Roof_Dormer_Glass"
+ ],
+ "checks": [
+  {
+   "name": "glass inside opening",
+   "ok": true,
+   "detail": "0.00e+00"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "56 / 100"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 3.020"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

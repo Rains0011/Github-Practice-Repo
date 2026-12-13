@@ -1,0 +1,56 @@
+{
+ "id": "Downpipe_11m",
+ "group": "D",
+ "glb": "district/builds/D/SM_Downpipe_11m.glb",
+ "tris": 312,
+ "budget": 600,
+ "bbox": [
+  [
+   0.0,
+   -0.17,
+   0.0
+  ],
+  [
+   0.2,
+   0.0,
+   11.5
+  ]
+ ],
+ "nodes": [
+  "SM_Downpipe_11m"
+ ],
+ "checks": [
+  {
+   "name": "bbox x 0..0.2, y -0.17..0, z 0..11.5 (hopper depth 0.14, shoe kicks out to -0.17)",
+   "ok": true,
+   "detail": "[ 0.   -0.17  0.  ]..[ 0.2  0.  11.5]"
+  },
+  {
+   "name": "brackets every 1.8 m (6)",
+   "ok": true,
+   "detail": "z = 0.6 + 1.8k"
+  },
+  {
+   "name": "grounded",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "single connected solid",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "312 / 600"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

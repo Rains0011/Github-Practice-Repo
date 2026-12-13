@@ -1,0 +1,62 @@
+{
+ "id": "Decay_Boarded_U",
+ "group": "D",
+ "glb": "district/builds/D/SM_Decay_Boarded_U.glb",
+ "tris": 180,
+ "budget": 800,
+ "bbox": [
+  [
+   0.7201,
+   -0.0538,
+   0.6053
+  ],
+  [
+   2.2718,
+   0.0,
+   3.0142
+  ]
+ ],
+ "nodes": [
+  "SM_Decay_Boarded_U__M_Wood_Door",
+  "SM_Decay_Boarded_U__M_Iron_Wrought"
+ ],
+ "checks": [
+  {
+   "name": "planks (5) cover opening width incl. 5 cm jamb overlap at each plank's lower edge",
+   "ok": true,
+   "detail": "5 planks"
+  },
+  {
+   "name": "lower planks span x<=0.85 .. >=2.15 (jamb to jamb)",
+   "ok": true,
+   "detail": "min x 0.720, max x 2.272"
+  },
+  {
+   "name": "touch the wall face: max y == 0 (planks y -0.04..0)",
+   "ok": true,
+   "detail": "max y 0.00000"
+  },
+  {
+   "name": "planks within opening z-range sill..apex",
+   "ok": true,
+   "detail": "z 0.605..3.014"
+  },
+  {
+   "name": "projection <= 0.06 (nails)",
+   "ok": true,
+   "detail": "-0.054"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "180 / 800"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.605"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

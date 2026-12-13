@@ -1,0 +1,77 @@
+{
+ "id": "Stoop_3m",
+ "group": "D",
+ "glb": "district/builds/D/SM_Stoop_3m.glb",
+ "tris": 76,
+ "budget": 1200,
+ "bbox": [
+  [
+   0.7,
+   -2.2,
+   0.0
+  ],
+  [
+   2.3,
+   0.0,
+   1.25
+  ]
+ ],
+ "nodes": [
+  "SM_Stoop_3m__M_Stone_Floor",
+  "SM_Stoop_3m__M_Stone_Sandstone_Soot"
+ ],
+ "checks": [
+  {
+   "name": "steps bbox (z top = 1.0 exactly)",
+   "ok": true,
+   "detail": "bbox [0.8, -2.2, 0.0]..[2.2, 0.0, 1.0] expected (0.7999999999999999, -2.2, 0.0)..(2.1999999999999997, 0.0, 1.0)"
+  },
+  {
+   "name": "riser count == 5 (tread levels [np.float64(0.2), np.float64(0.4), np.float64(0.6), np.float64(0.8), np.float64(1.0)])",
+   "ok": true,
+   "detail": "5 tread levels, top 1.0"
+  },
+  {
+   "name": "landing depth/tread depth",
+   "ok": true,
+   "detail": "landing 0.92, treads 0.32"
+  },
+  {
+   "name": "door bay overlap: stoop spans x 0.7..2.3 around opening 0.9..2.1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bbox x 0.7..2.3, y -2.2..0, z 0..1.25 (size_m 3x2.2x1.0: width is the stoop 1.6 + cheeks; z incl. cheek tops)",
+   "ok": true,
+   "detail": "[ 0.7 -2.2  0. ]..[2.3  0.   1.25]"
+  },
+  {
+   "name": "grounded min z = 0",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "single connected solid",
+   "ok": true,
+   "detail": "1 components"
+  },
+  {
+   "name": "snap/no-overlap test n/a (street prop, one per door bay)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "76 / 1200"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

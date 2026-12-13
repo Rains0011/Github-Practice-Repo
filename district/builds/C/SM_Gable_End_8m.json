@@ -1,0 +1,67 @@
+{
+ "id": "Gable_End_8m",
+ "group": "C",
+ "glb": "district/builds/C/SM_Gable_End_8m.glb",
+ "tris": 184,
+ "budget": 1500,
+ "bbox": [
+  [
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   8.0,
+   0.5,
+   7.9582
+  ]
+ ],
+ "nodes": [
+  "SM_Gable_End_8m__M_Stone_Sandstone_Soot",
+  "SM_Gable_End_8m__M_Stone_Trim_Carved"
+ ],
+ "checks": [
+  {
+   "name": "bbox x=8, y=0.5 (z includes coping + finial)",
+   "ok": true,
+   "detail": "[0.0, 0.0, 0.0, 8.0, 0.5, 7.958]"
+  },
+  {
+   "name": "wall triangle base z=0, apex (4, 6.928)",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "name": "covers roof profile triangle (volume missing)",
+   "ok": true,
+   "detail": "0.00e+00"
+  },
+  {
+   "name": "rays down along roof line: top hit >= roof surface and <= +0.3 (coping)",
+   "ok": true,
+   "detail": "min 0.2800 max 0.2800"
+  },
+  {
+   "name": "rake angle 60 deg",
+   "ok": true,
+   "detail": "60.00"
+  },
+  {
+   "name": "one connected unit",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "184 / 1500"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": "z extends to finial top (~8.0): coping rides above the roof line by 0.28 so the roof surface is flush with the wall edge"
+}

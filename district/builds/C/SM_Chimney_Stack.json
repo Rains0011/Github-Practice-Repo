@@ -1,0 +1,52 @@
+{
+ "id": "Chimney_Stack",
+ "group": "C",
+ "glb": "district/builds/C/SM_Chimney_Stack.glb",
+ "tris": 208,
+ "budget": 1500,
+ "bbox": [
+  [
+   -0.6,
+   -0.35,
+   -1.5
+  ],
+  [
+   0.6,
+   0.35,
+   2.5
+  ]
+ ],
+ "nodes": [
+  "SM_Chimney_Stack__M_Stone_Sandstone_Soot",
+  "SM_Chimney_Stack__M_Stone_Trim_Carved"
+ ],
+ "checks": [
+  {
+   "name": "bbox 1.2 x 0.7 x 4.0, base -1.5, top +2.5",
+   "ok": true,
+   "detail": "bbox [-0.6, -0.35, -1.5]..[0.6, 0.35, 2.5] expected [-0.6, -0.35, -1.5]..[0.6, 0.35, 2.5]"
+  },
+  {
+   "name": "3 pots, 7 sides",
+   "ok": true,
+   "detail": "7-gon x3"
+  },
+  {
+   "name": "one connected unit",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "208 / 1500"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z -1.500"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

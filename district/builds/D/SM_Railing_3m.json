@@ -1,0 +1,67 @@
+{
+ "id": "Railing_3m",
+ "group": "D",
+ "glb": "district/builds/D/SM_Railing_3m.glb",
+ "tris": 1780,
+ "budget": 3000,
+ "bbox": [
+  [
+   0.0,
+   -0.1,
+   0.0
+  ],
+  [
+   3.0,
+   0.0,
+   1.1
+  ]
+ ],
+ "nodes": [
+  "SM_Railing_3m__M_Iron_Wrought",
+  "SM_Railing_3m__M_Stone_Trim_Carved"
+ ],
+ "checks": [
+  {
+   "name": "bbox 3 x 0.1 x 1.1",
+   "ok": true,
+   "detail": "bbox [0.0, -0.1, 0.0]..[3.0, 0.0, 1.1] expected (0, -0.12, 0)..(3.0, 0.0, 1.1)"
+  },
+  {
+   "name": "height 1.1 exactly (top of spear heads)",
+   "ok": true,
+   "detail": "1.1000"
+  },
+  {
+   "name": "bar spacing 0.15 (20 bars)",
+   "ok": true,
+   "detail": "bars at x=0.075+0.15k"
+  },
+  {
+   "name": "grounded",
+   "ok": true,
+   "detail": "0.0000"
+  },
+  {
+   "name": "single connected solid",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "snap test: two copies at x=0 and x=3, union volume == sum",
+   "ok": true,
+   "detail": "delta 2.78e-17"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "1780 / 3000"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

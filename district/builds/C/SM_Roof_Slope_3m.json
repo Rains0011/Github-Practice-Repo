@@ -1,0 +1,72 @@
+{
+ "id": "Roof_Slope_3m",
+ "group": "C",
+ "glb": "district/builds/C/SM_Roof_Slope_3m.glb",
+ "tris": 40,
+ "budget": 250,
+ "bbox": [
+  [
+   0.0,
+   -0.3,
+   -0.68
+  ],
+  [
+   3.0,
+   4.0,
+   6.9282
+  ]
+ ],
+ "nodes": [
+  "SM_Roof_Slope_3m__M_Roof_Lead",
+  "SM_Roof_Slope_3m__M_Iron_Wrought"
+ ],
+ "checks": [
+  {
+   "name": "bbox x/y vs kit.json (y -0.3..4.0, x 0..w), z top = ridge 6.928",
+   "ok": true,
+   "detail": "bbox [0.0, -0.3, -0.68]..[3.0, 4.0, 6.928] expected [0, -0.3, None]..[3, 4.0, 6.928203230275509]"
+  },
+  {
+   "name": "slope angle 60 +-0.1",
+   "ok": true,
+   "detail": "60.0000 deg"
+  },
+  {
+   "name": "top surface at eave wall face (y=0) is z=0",
+   "ok": true,
+   "detail": "ridge top z 6.9282"
+  },
+  {
+   "name": "slab thickness 0.2 perpendicular",
+   "ok": true,
+   "detail": "polygon construction 0.2"
+  },
+  {
+   "name": "manifold",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "name": "front/rear meet at ridge: union volume = sum, one body, tops at y=4+-1e-4 both z=6.928",
+   "ok": true,
+   "detail": "vol 9.99215 vs 9.99215, bodies 1, tops [np.float64(6.928029900848868), np.float64(6.928029900848868)]"
+  },
+  {
+   "name": "snap: two copies at x=0,w: union volume = sum",
+   "ok": true,
+   "detail": "9.99215 vs 9.99215"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "40 / 250"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z -0.680"
+  }
+ ],
+ "all_pass": true,
+ "notes": "z extent runs from the gutter underside (-0.68) to the ridge (6.928): the 0.3 overhang necessarily drops below the eaves line, so size_m z=6.93 is the eaves-to-ridge rise"
+}

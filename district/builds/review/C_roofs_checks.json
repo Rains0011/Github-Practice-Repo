@@ -1,0 +1,42 @@
+[
+ {
+  "name": "gable end left: rays through roof profile all blocked",
+  "ok": true,
+  "detail": "1800/1800 rays"
+ },
+ {
+  "name": "gable end left: top >= roof surface",
+  "ok": true,
+  "detail": "min 0.2800"
+ },
+ {
+  "name": "gable end right: rays through roof profile all blocked",
+  "ok": true,
+  "detail": "1800/1800 rays"
+ },
+ {
+  "name": "gable end right: top >= roof surface",
+  "ok": true,
+  "detail": "min 0.2800"
+ },
+ {
+  "name": "whole roof (3m+1m slopes, front+rear, ridge) covers profile, no holes",
+  "ok": true,
+  "detail": "0 bad rays"
+ },
+ {
+  "name": "1 m + 3 m slopes snap: union volume = sum",
+  "ok": true,
+  "detail": "6.66144"
+ },
+ {
+  "name": "Roof_FrontGable_3m embeds in slope (intersection vol>0 => min_gap=0)",
+  "ok": true,
+  "detail": "0.3165"
+ },
+ {
+  "name": "Roof_Dormer_3m embeds in slope (intersection vol>0 => min_gap=0)",
+  "ok": true,
+  "detail": "0.1718"
+ }
+]

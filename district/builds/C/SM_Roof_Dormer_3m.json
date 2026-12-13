@@ -1,0 +1,68 @@
+{
+ "id": "Roof_Dormer_3m",
+ "group": "C",
+ "glb": "district/builds/C/SM_Roof_Dormer_3m.glb",
+ "tris": 296,
+ "budget": 4000,
+ "bbox": [
+  [
+   0.65,
+   1.295,
+   2.3981
+  ],
+  [
+   2.35,
+   3.579,
+   6.579
+  ]
+ ],
+ "nodes": [
+  "SM_Roof_Dormer_3m__M_Stone_Trim_Carved",
+  "SM_Roof_Dormer_3m__M_Roof_Lead",
+  "SM_Roof_Dormer_3m__M_Wood_Door"
+ ],
+ "checks": [
+  {
+   "name": "embed into slope <= 0.2 (max vertical depth below surface)",
+   "ok": true,
+   "detail": "0.2000"
+  },
+  {
+   "name": "min_gap to slope = 0 (intersection vol > 0)",
+   "ok": true,
+   "detail": "0.1654 m3"
+  },
+  {
+   "name": "window w 0.9 rise/span 1.2",
+   "ok": true,
+   "detail": "rise 1.08 / 0.9 = 1.2"
+  },
+  {
+   "name": "glass inside opening",
+   "ok": true,
+   "detail": "0.00e+00"
+  },
+  {
+   "name": "one connected unit (frame, wall, roof)",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "centred in 3 m bay",
+   "ok": true,
+   "detail": "x 0.65..2.35"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "296 / 4000"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 2.398"
+  }
+ ],
+ "all_pass": true,
+ "notes": "piece x extent is the dormer (0.65..2.35) centred in the 3 m bay, y 1.35..3.7; kit.json 3 x 4.3 is the bay envelope"
+}
