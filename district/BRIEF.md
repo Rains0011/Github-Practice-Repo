@@ -57,4 +57,13 @@ This is a lightweight modular kit for a middle-class quarter of the same Victori
 
 ## Build log
 
-Filled in by the coordinator.
+| Step | Result |
+|---|---|
+| Blueprint | `kit.json` (now 50 pieces), `../STYLE.md` and `builds/blueprint_elevations.png`. The elevation review narrowed windows from 1.4 to 1.2 m. |
+| A walls and trim | 20 pieces, 12–268 tris, snap and opening checks pass. String course and cornice pivots sit on the storey line or eaves, so dkit's z≥0 check exempts them. |
+| B inserts | 10 pieces, 48–432 tris. They fit A's openings with 1 mm clearance and zero intersection. |
+| C roofs | 9 pieces, 40–392 tris. Slopes are 60°, front and rear meet at the ridge, and the gable end closes the profile. After review, the bargeboard was redone as a scalloped rake and `Roof_Slope_3m_GableBay` was added. |
+| D street, decay, textures | 13 pieces, 28–2352 tris. There are 4 tileable normal maps and 4 decals. The stoop is 1.6 m wide and the railing pieces run off the street face. |
+| Terrace | `src/terrace.py` assembles 3 houses with 194 placements and 36.8k tris. Checks are in `builds/review/terrace_checks.json`, ALL PASS: the wall shell is one body with union volume equal to the sum, inserts are clear of walls, gables and chimneys touch the roof, props are grounded, and stoop rails sit on their stoops. Renders are `builds/renders/terrace_*.png`. |
+
+Some `size_m` values in kit.json are placeholders. The pieces' JSON reports hold the measured bboxes, and those are authoritative.

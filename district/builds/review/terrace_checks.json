@@ -1,0 +1,135 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "name": "pieces placed / unique",
+   "pass": true,
+   "value": "194 / 45"
+  },
+  {
+   "name": "total triangles",
+   "pass": true,
+   "value": "36800"
+  },
+  {
+   "name": "wall shell: union volume = sum (no overlaps)",
+   "pass": true,
+   "value": "union 274.572 vs sum 274.572"
+  },
+  {
+   "name": "wall shell is one connected body (no gaps)",
+   "pass": true,
+   "value": "1 bodies"
+  },
+  {
+   "name": "wall shell bbox = -0.5..18.5 x 0..8 x 0..11.5 (sills project <= 0.25)",
+   "pass": true,
+   "value": "[-0.5, -0.1, 0.0] [18.5, 8.0, 11.5]"
+  },
+  {
+   "name": "all inserts clear of walls (<1e-4 m3)",
+   "pass": true,
+   "value": ""
+  },
+  {
+   "name": "Roof_FrontGable_3m @x=9.0 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Roof_Dormer_3m @x=3.0 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Gable_End_8m @x=-0.5 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Gable_End_8m @x=18.0 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Chimney_Stack @x=0.6 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Chimney_Stack @x=6.0 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Chimney_Stack @x=12.0 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Chimney_Stack @x=17.4 touches walls/roof (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Stoop_3m grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Railing_3m grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Stoop_3m grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Railing_3m grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Stoop_3m grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Decay_Railing_Broken_3m grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Street_Lamp grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Decay_Rubble_Small grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Decay_FallenSlates grounded",
+   "pass": true,
+   "value": "min z 0.0000"
+  },
+  {
+   "name": "Railing_Stoop @x=0 stands on its stoop (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Railing_Stoop @x=6 stands on its stoop (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  },
+  {
+   "name": "Railing_Stoop @x=12 stands on its stoop (min_gap 0)",
+   "pass": true,
+   "value": "0.0000"
+  }
+ ]
+}

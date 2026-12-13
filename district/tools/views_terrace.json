@@ -1,0 +1,167 @@
+{
+ "front": {
+  "bg": "#2f2d35",
+  "fog": 0.006,
+  "far": 300,
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 40,
+  "env": 0.35,
+  "sub": "district kit sample terrace",
+  "title": "Terrace front (ortho)",
+  "eye": [
+   9,
+   -60,
+   10
+  ],
+  "at": [
+   9,
+   0,
+   10
+  ],
+  "ortho": 24,
+  "sunTarget": [
+   9,
+   0,
+   8
+  ],
+  "sunDir": [
+   -5,
+   -10,
+   8
+  ]
+ },
+ "persp34": {
+  "bg": "#2f2d35",
+  "fog": 0.006,
+  "far": 300,
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 40,
+  "env": 0.35,
+  "sub": "district kit sample terrace",
+  "title": "Terrace 3/4",
+  "eye": [
+   -14,
+   -22,
+   9
+  ],
+  "at": [
+   8,
+   0,
+   8
+  ],
+  "fov": 50,
+  "sunTarget": [
+   9,
+   0,
+   8
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ]
+ },
+ "street": {
+  "bg": "#2f2d35",
+  "fog": 0.006,
+  "far": 300,
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 40,
+  "env": 0.35,
+  "sub": "district kit sample terrace",
+  "title": "Street level, derelict house",
+  "eye": [
+   19,
+   -8,
+   1.7
+  ],
+  "at": [
+   9,
+   -0.5,
+   5
+  ],
+  "fov": 62,
+  "sunTarget": [
+   12,
+   0,
+   4
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ]
+ },
+ "close": {
+  "bg": "#2f2d35",
+  "fog": 0.006,
+  "far": 300,
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 40,
+  "env": 0.35,
+  "sub": "district kit sample terrace",
+  "title": "Close-up: door bay, string course, corner",
+  "eye": [
+   -3.2,
+   -5.2,
+   4.6
+  ],
+  "at": [
+   1.2,
+   0,
+   4.4
+  ],
+  "fov": 50,
+  "sunTarget": [
+   1,
+   0,
+   4
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ]
+ },
+ "roof": {
+  "bg": "#2f2d35",
+  "fog": 0.006,
+  "far": 300,
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 40,
+  "env": 0.35,
+  "sub": "district kit sample terrace",
+  "title": "Roofscape",
+  "eye": [
+   -6,
+   -14,
+   24
+  ],
+  "at": [
+   9,
+   4,
+   14
+  ],
+  "fov": 50,
+  "sunTarget": [
+   9,
+   4,
+   14
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ]
+ }
+}
