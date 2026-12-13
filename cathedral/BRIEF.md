@@ -210,7 +210,7 @@ for s in src/p25_pool.py src/p01_floor.py src/p06_p07_piers.py src/p08_nave_wall
 ```
 
 ```bash
-python3 tools/assemble.py && python3 tools/prune_floating.py && python3 tools/assemble.py
+python3 tools/assemble.py && python3 tools/prune_floating.py && python3 tools/assemble.py && python3 tools/settle_floating.py && python3 tools/assemble.py && python3 tools/drop_floating.py && python3 tools/assemble.py
 ```
 
 Re-render a step: `node tools/render/render.js tools/render/views_stepNN.json builds/renders/stepNN <glbs...>`
@@ -218,3 +218,7 @@ Re-render a step: `node tools/render/render.js tools/render/views_stepNN.json bu
 Note: after a P24 rebuild, re-apply the coordinator fix for the two west gable angels (moved onto the gable cornice
 ledge; see the end of `builds/step17_P24_sculpture_standins_report.md`), or update their sockets in
 `builds/sockets/P05.json` to x −38.25, y ±3.4, z 29.47.
+The fragment passes (prune / settle / drop) only touch fragments the assembly report lists as floating; logs are in
+`builds/*_floating_log.json` and `builds/settle_manual_log.json` (three coffin lids lowered onto their rims and two
+broken pew seats laid on the floor by hand). `builds/cathedral_full.glb` (~150 MB) is rebuilt locally by
+`tools/assemble.py` and is not committed (GitHub's 100 MB limit); import the per-part GLBs instead.

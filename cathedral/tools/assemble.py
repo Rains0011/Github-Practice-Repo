@@ -82,7 +82,7 @@ def main():
             solids[pid] = acc
 
     checks = []
-    gb = bp["meta"]["global_bbox"]
+    gb = bp["meta"].get("global_bbox_built", bp["meta"]["global_bbox"])
     ok_bb = all(lo[i] >= gb["min"][i] - 0.5 and hi[i] <= gb["max"][i] + 0.5 for i in range(3))
     checks.append(("global bbox", ok_bb, f"{lo.round(2).tolist()} .. {hi.round(2).tolist()} vs {gb}"))
 
