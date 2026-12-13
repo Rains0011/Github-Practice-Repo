@@ -285,3 +285,9 @@ Export dropped 256 loose fragment(s) under 20 cm^3 (chip slivers).
 Masters: 60 (kind x variant x mirror x damage), chip-weathered, instanced per socket. 35 statues damaged (head/wing/arm/face cut). Tris by kind: saint: n=52 avg=1820 max=1912 sum=94626; gargoyle: n=96 avg=1697 max=1734 sum=162890; corbel: n=82 avg=929 max=980 sum=76184; chimera: n=26 avg=1673 max=1802 sum=43504; angel: n=6 avg=2589 max=2676 sum=15532.
 
 Fit: gargoyle/corbel back plane slid along -facing to the median host surface seen from outside, with a 0.14 m embedded spigot; saint/angel/chimera sit on the host top found by a downward probe, spigot 0.12 m below. Saints/angels are squeezed to 82-90 % width; statues overlapping a door's clear opening are nudged sideways. 11 sockets found no surface on their own host GLB and were fitted against the union of all built parts: ['boss_nave_1_c', 'boss_nave_3_c', 'boss_choir_0_c', 'boss_transN_1_c', 'boss_transS_1_c', 'boss_aisleN_nave2_c', 'P20_chimera_buttress_-90', 'P20_chimera_buttress_-54', 'P20_chimera_buttress_18', 'P20_chimera_buttress_54', 'P20_chimera_buttress_90']. Trumeau saint raised from z=1.15 onto the top of the trumeau post (z=4.02 probed in the P05 GLB; the lintel slot at y=0 is open); the door check ignores the trumeau post column (|u|<0.45 above z=3.9). Helper modules: src/p24_kit.py, src/p24_figs.py.
+
+## Coordinator fix (post-build)
+The two P05 gable angels (`SM_P24_angel_P05_angel_gable_N/S`) sat hidden behind the gable face. They were moved
+onto the gable cornice ledge (top z 29.47, probed) at y = ±3.4, backs against the gable face at x = −38.0
+(translation of −1.27 / ∓0.55 / −1.59 m and −1.28 / ±0.55 / −1.54 m). Render-checked. Their socket entries in
+`builds/sockets/P05.json` still hold the original positions; use the mesh position when swapping these two in UE.
