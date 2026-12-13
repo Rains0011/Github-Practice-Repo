@@ -1,4 +1,152 @@
 {
- "garg_chevet": {"title":"P24 gargoyles on chevet (P20)","eye":[36,-12,31],"at":[27.9,-5.4,28.5],"fov":38,"shadow":20,"sunDir":[20,-30,50],"sunTarget":[28,-5,28]},
- "garg_close": {"title":"P24 gargoyle close","eye":[31.5,-11,30.5],"at":[27.9,-5.4,28.5],"fov":30,"shadow":12,"sunDir":[20,-30,50],"sunTarget":[28,-5,28]}
+ "garg_chevet": {
+  "title": "P24 gargoyle row on chevet (P20)",
+  "eye": [
+   38,
+   -10,
+   32
+  ],
+  "at": [
+   27.9,
+   -5.4,
+   28.5
+  ],
+  "fov": 40,
+  "shadow": 22,
+  "sunDir": [
+   20,
+   -30,
+   50
+  ],
+  "sunTarget": [
+   28,
+   -5,
+   28
+  ]
+ },
+ "saints_transept": {
+  "title": "P24 saints on transept front (P16)",
+  "eye": [
+   3,
+   32,
+   6
+  ],
+  "at": [
+   2,
+   22.5,
+   3.5
+  ],
+  "fov": 40,
+  "shadow": 16,
+  "sunDir": [
+   10,
+   25,
+   30
+  ],
+  "sunTarget": [
+   2,
+   22,
+   3
+  ]
+ },
+ "west_portal": {
+  "title": "P24 west portal saints (P05)",
+  "eye": [
+   -50,
+   0,
+   5
+  ],
+  "at": [
+   -38,
+   0,
+   4.5
+  ],
+  "fov": 42,
+  "shadow": 16,
+  "sunDir": [
+   -30,
+   -10,
+   30
+  ],
+  "sunTarget": [
+   -38,
+   0,
+   3
+  ]
+ },
+ "west_angels": {
+  "title": "P24 west gable angels (P05)",
+  "eye": [
+   -46,
+   -9,
+   30
+  ],
+  "at": [
+   -37,
+   -3,
+   31.5
+  ],
+  "fov": 38,
+  "shadow": 16,
+  "sunDir": [
+   -30,
+   -10,
+   40
+  ],
+  "sunTarget": [
+   -37,
+   0,
+   31
+  ]
+ },
+ "corbels_nave": {
+  "title": "P24 nave corbels looking up (P08)",
+  "eye": [
+   -20,
+   -4,
+   5
+  ],
+  "at": [
+   -26,
+   4.2,
+   11.5
+  ],
+  "fov": 55,
+  "shadow": 14,
+  "sunDir": [
+   0,
+   -10,
+   40
+  ],
+  "sunTarget": [
+   -26,
+   4,
+   11
+  ]
+ },
+ "chimera_belfry": {
+  "title": "P24 belfry chimeras (P03)",
+  "eye": [
+   -20,
+   2,
+   62
+  ],
+  "at": [
+   -28.5,
+   11.3,
+   56.5
+  ],
+  "fov": 38,
+  "shadow": 16,
+  "sunDir": [
+   10,
+   -20,
+   40
+  ],
+  "sunTarget": [
+   -28,
+   11,
+   56
+  ]
+ }
 }

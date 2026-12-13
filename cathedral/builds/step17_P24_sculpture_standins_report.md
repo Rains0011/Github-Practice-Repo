@@ -1,12 +1,12 @@
 # Step 17: P24 sculpture_standins — build checks
 
-Overall: **FAIL**
+Overall: **ALL PASS**
 
 | Check | Result | Detail |
 |---|---|---|
 | 1 one node per socket, every socket used once | PASS | 262 nodes / 262 sockets; kinds gargoyle 96, chimera 26, saint 52, angel 6, corbel 82 |
 | 0 every node a valid manifold | PASS | 262/262 NoError |
-| 2 attachment (gap <= 0.03 m, embed <= 0.25 m, from median host-surface offset over probe samples; stepped mouldings give per-sample scatter, spigot covers it) | **FAIL** | 261 probed, 0 out of tolerance, 1 without host hit; worst gaps aint_P02_saint_N_WI 0.000; aint_P02_saint_N_WO 0.000; aint_P02_saint_N_SW 0.000; aint_P02_saint_N_SE 0.000; argoyle_P02_gargoyle_N_WS 0.000; max embed argoyle_P02_gargoyle_N_Wa 0.160; orbel_P02_corbel_N_W1 0.160; argoyle_P02_gargoyle_S_Wb 0.160; MISS ['SM_P24_angel_P05_angel_gable_S'] |
+| 2 attachment (gap <= 0.03 m, embed <= 0.25 m, from median host-surface offset over probe samples; stepped mouldings give per-sample scatter, spigot covers it) | PASS | 262 probed, 0 out of tolerance, 0 without host hit; worst gaps aint_P02_saint_N_WI 0.000; aint_P02_saint_N_WO 0.000; aint_P02_saint_N_SW 0.000; aint_P02_saint_N_SE 0.000; argoyle_P02_gargoyle_N_WS 0.000; max embed argoyle_P02_gargoyle_N_Wa 0.160; orbel_P02_corbel_N_W1 0.160; argoyle_P02_gargoyle_S_Wb 0.160 |
 | 3 no statue meets window glass or a door opening | PASS | glass contacts 0 []; door-opening intrusions 0 []; 6 statues nudged sideways out of door openings (max 0.21 m) |
 | 4 size (longest dim 0.7-1.4 x socket scale; gargoyle = length along facing) | PASS | ratio range 0.90-1.38; out of range [] |
 | 5 triangle budget <= 400000 | PASS | 392736 tris total, avg 1499 |
@@ -284,4 +284,4 @@ Export dropped 256 loose fragment(s) under 20 cm^3 (chip slivers).
 
 Masters: 60 (kind x variant x mirror x damage), chip-weathered, instanced per socket. 35 statues damaged (head/wing/arm/face cut). Tris by kind: saint: n=52 avg=1820 max=1912 sum=94626; gargoyle: n=96 avg=1697 max=1734 sum=162890; corbel: n=82 avg=929 max=980 sum=76184; chimera: n=26 avg=1673 max=1802 sum=43504; angel: n=6 avg=2589 max=2676 sum=15532.
 
-Fit: gargoyle/corbel back plane slid along -facing to the median host surface seen from outside, with a 0.14 m embedded spigot; saint/angel/chimera sit on the host top found by a downward probe, spigot 0.12 m below. Saints/angels are squeezed to 82-90 % width; statues overlapping a door's clear opening are nudged sideways. 12 sockets found no surface on their own host GLB and were fitted against the union of all built parts: ['P05_angel_gable_S', 'boss_nave_1_c', 'boss_nave_3_c', 'boss_choir_0_c', 'boss_transN_1_c', 'boss_transS_1_c', 'boss_aisleN_nave2_c', 'P20_chimera_buttress_-90', 'P20_chimera_buttress_-54', 'P20_chimera_buttress_18', 'P20_chimera_buttress_54', 'P20_chimera_buttress_90']. Trumeau saint raised from z=1.15 onto the top of the trumeau post (z=4.02 probed in the P05 GLB; the lintel slot at y=0 is open); the door check ignores the trumeau post column (|u|<0.45 above z=3.9). Helper modules: src/p24_kit.py, src/p24_figs.py.
+Fit: gargoyle/corbel back plane slid along -facing to the median host surface seen from outside, with a 0.14 m embedded spigot; saint/angel/chimera sit on the host top found by a downward probe, spigot 0.12 m below. Saints/angels are squeezed to 82-90 % width; statues overlapping a door's clear opening are nudged sideways. 11 sockets found no surface on their own host GLB and were fitted against the union of all built parts: ['boss_nave_1_c', 'boss_nave_3_c', 'boss_choir_0_c', 'boss_transN_1_c', 'boss_transS_1_c', 'boss_aisleN_nave2_c', 'P20_chimera_buttress_-90', 'P20_chimera_buttress_-54', 'P20_chimera_buttress_18', 'P20_chimera_buttress_54', 'P20_chimera_buttress_90']. Trumeau saint raised from z=1.15 onto the top of the trumeau post (z=4.02 probed in the P05 GLB; the lintel slot at y=0 is open); the door check ignores the trumeau post column (|u|<0.45 above z=3.9). Helper modules: src/p24_kit.py, src/p24_figs.py.

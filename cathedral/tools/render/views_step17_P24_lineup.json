@@ -1,0 +1,52 @@
+{
+ "lineup_garg_chim": {
+  "title": "P24 lineup: gargoyles + chimeras",
+  "eye": [
+   5.5,
+   -7.5,
+   2.6
+  ],
+  "at": [
+   5.8,
+   0,
+   0.6
+  ],
+  "fov": 38,
+  "shadow": 14,
+  "sunDir": [
+   -8,
+   -12,
+   16
+  ],
+  "sunTarget": [
+   6,
+   0,
+   0
+  ]
+ },
+ "lineup_saint_angel_corbel": {
+  "title": "P24 lineup: saints, angels, corbels (mid-height)",
+  "eye": [
+   18,
+   -9,
+   2.8
+  ],
+  "at": [
+   17.5,
+   0,
+   1.0
+  ],
+  "fov": 42,
+  "shadow": 16,
+  "sunDir": [
+   -8,
+   -12,
+   16
+  ],
+  "sunTarget": [
+   17,
+   0,
+   0
+  ]
+ }
+}
