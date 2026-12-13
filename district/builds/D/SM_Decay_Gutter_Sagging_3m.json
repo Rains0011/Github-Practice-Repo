@@ -2,16 +2,16 @@
  "id": "Decay_Gutter_Sagging_3m",
  "group": "D",
  "glb": "district/builds/D/SM_Decay_Gutter_Sagging_3m.glb",
- "tris": 748,
+ "tris": 452,
  "budget": 600,
  "bbox": [
   [
-   -0.0034,
+   -0.0041,
    -0.4947,
-   -0.9471
+   -0.9473
   ],
   [
-   3.0062,
+   3.0061,
    0.0,
    0.1048
   ]
@@ -23,7 +23,7 @@
   {
    "name": "bbox x 0..3, y >= -0.5, drop ~0.8..1.0 below eaves, pivot z=0 eaves",
    "ok": true,
-   "detail": "[-0.003 -0.495 -0.947]..[3.006 0.    0.105]"
+   "detail": "[-0.004 -0.495 -0.947]..[3.006 0.    0.105]"
   },
   {
    "name": "gutter end drop at x=3 is ~0.8",
@@ -32,8 +32,8 @@
   },
   {
    "name": "tri budget",
-   "ok": false,
-   "detail": "748 / 600"
+   "ok": true,
+   "detail": "452 / 600"
   },
   {
    "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
@@ -41,6 +41,6 @@
    "detail": "min z -0.947"
   }
  ],
- "all_pass": false,
+ "all_pass": true,
  "notes": ""
 }

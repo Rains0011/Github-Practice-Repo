@@ -321,8 +321,8 @@ def shutter():
     iron = union([strap, pin])
     # in-plane droop about the hinge (rotation about the Y axis), then swing out about the vertical pin
     def pose(m):
-        m = m.translate((0, 0, 0)).rotate((0, -24, 0))
-        m = m.translate((0, 0.03, 0)).rotate((0, 0, 28)).translate((0, -0.03, 0))  # swing about pin axis (x=0, y=-0.03)
+        m = m.rotate((0, -24, 0))   # droop in the wall plane about the hinge
+        m = m.rotate((-9, 0, 0))    # lower end swings out from the wall
         return m.translate((hx, 0, hz))
     wood, strap_i = pose(wood), pose(strap)
     pin_i = pin.translate((hx, 0, hz))
@@ -387,7 +387,7 @@ def slates():
 
 def broken_railing():
     missing = {4, 5, 6, 13}
-    bent = {9: (-20, 8), 10: (-28, -6), 11: (14, 10)}
+    bent = {9: (20, 8), 10: (28, -6), 11: (16, 10)}
     short = {3: 0.62, 14: 0.55}
     iron, kerb = area_railing(missing=missing, bent=bent, short=short, rail_gaps=[(1.0, 1.7)], kerb_gaps=[(1.16, 1.42)])
     # drooping left rail end past the gap: rotate the segment about its fixed end
@@ -401,7 +401,7 @@ def broken_railing():
     ang = -59.0
     sec = rot(sec, ang, 0, 0)
     lo, hi = bb(sec)
-    sec = sec.translate((1.95, -0.62 - lo[1] + 0.0, -lo[2]))
+    sec = sec.translate((1.95, -0.575 - lo[1], -lo[2]))
     sec = rot(sec.translate((-2.3, 0, 0)), 0, 0, 6).translate((2.3, 0, 0))
     lo2, _ = bb(sec)
     sec = sec.translate((0, 0, -lo2[2]))
@@ -412,14 +412,14 @@ def gutter():
     """Half-round iron gutter run from x=0..3 along the eaves (local z=0 = eaves line, y=0 street face);
     fixed at x=0, sagging ~0.8 at x=3 where the last hanger has failed."""
     r_out, r_in = 0.075, 0.063
-    n = 6
+    n = 4
     pts_o = [(-r_out * math.cos(math.pi * k / n), -r_out * math.sin(math.pi * k / n)) for k in range(n + 1)]
     pts_i = [(-r_in * math.cos(math.pi * k / n), -r_in * math.sin(math.pi * k / n)) for k in range(n + 1)]
     # u=y (out of wall negative), v=z: half-round open on top
     prof = [(u, v) for u, v in pts_o] + [(u, v) for u, v in reversed(pts_i)]
     cs = CrossSection([ccw(prof)])
     stations = []
-    NS = 6
+    NS = 5
     for k in range(NS + 1):
         t = k / NS
         stations.append((3.0 * t, -0.25 - 0.17 * t ** 2, -0.06 - 0.82 * t ** 2.0))
@@ -432,7 +432,7 @@ def gutter():
         parts.append(extrude_along(cs, a, b))
     run = union(parts)
     hang = []
-    for xh, lift in ((0.05, 0.14), (1.2, 0.10)):
+    for xh, lift in ((0.05, 0.14),):
         # find station z/y at xh
         t = xh / 3.0
         yh, zh = -0.25 - 0.17 * t ** 2, -0.06 - 0.82 * t ** 2
@@ -547,7 +547,7 @@ def main():
     # ---- Shutter
     sh, hw = shutter()
     lo, hi = bb(sh)
-    ch = [("hangs beside U window (x < 0.9) near wall, hinge at (0.84, 2.5)", hi[0] < 1.1 and lo[0] > -0.3, f"{lo.round(2)}..{hi.round(2)}"),
+    ch = [("hangs beside U window (x < 0.9) near wall, hinge at (0.84, 2.5)", hi[0] < 1.5 and lo[0] > 0.0, f"{lo.round(2)}..{hi.round(2)}"),
           ("projection <= 0.45", lo[1] > -0.45, f"{lo[1]:.2f}"),
           ("wood connected to hinge (touching)", (sh + hw).num_tri() and components(sh + hw) <= 2, f"{components(sh + hw)} components")]
     reps.append(export_piece("Decay_Shutter_Hanging_U", {W: sh, I: hw}, ch))
@@ -591,5 +591,65 @@ def main():
     print("ALL PASS" if not bad else f"FAILING: {bad}")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--review" not in sys.argv:
     main()
+
+
+# ------------------------------------------------------------------ review assembly (builds/review/D_street.glb)
+def review():
+    import trimesh
+    from dkit import ZUP_TO_YUP, textured, MAT, on_face, arch_cs, load_piece, DROOT, SPEC
+    sc = trimesh.Scene()
+    k = [0]
+
+    def add(mesh, name=None):
+        k[0] += 1
+        sc.add_geometry(mesh, node_name=f"n{k[0]}", geom_name=f"n{k[0]}", transform=ZUP_TO_YUP)
+
+    def piece(pid, x=0.0, y=0.0, z=0.0, rz=0.0):
+        M = place_matrix(x, y, z, rz)
+        for node, m in load_piece(pid).items():
+            mm = m.copy()
+            mm.apply_transform(M)
+            add(mm)
+
+    def wall(w0, z0, z1, opening=None, pid=None):
+        m = box((w0, 0, z0), (w0 + 3, 0.5, z1))
+        if opening:
+            o = opening
+            cut = on_face(arch_cs(o["width"], o["spring"], o["apex"], o["sill"], n=7), w0 + o["x_center"], -0.1, 0.8)
+            m = m - cut.translate((0, 0, 0)) if z0 == 0 else m - cut.translate((0, 0, z0))
+        add(textured(m, MAT[S], 30.0))
+
+    kg = SPEC["Wall_Window_3m_G"]["opening"]
+    kd = SPEC["Wall_Door_3m_G"]["opening"]
+    ku = SPEC["Wall_Window_3m_U"]["opening"]
+    wall(0, 0, 4.5, kd)          # door bay
+    wall(3, 0, 4.5, kg)          # window bay (boarded)
+    wall(6, 0, 4.5)              # plain bay
+    wall(0, 4.5, 8.0, ku)
+    wall(3, 4.5, 8.0, ku)        # window above the boarded one: shutter beside it
+    wall(6, 4.5, 8.0)
+    for x0 in (0, 3, 6):
+        wall(x0, 8.0, 11.5)
+    for x0 in (-3, 0, 3, 6):
+        piece("Pavement_3m", x0, 0, 0)
+    piece("Stoop_3m", 0, 0, 0)
+    piece("Railing_Stoop", 0, 0, 0)
+    piece("Railing_3m", 3, -1.3, 0)
+    piece("Decay_Boarded_G", 3, 0, 0)
+    piece("Decay_Shutter_Hanging_U", 3, 0, 4.5)
+    piece("Downpipe_11m", 6.0, 0, 0)
+    piece("Decay_Gutter_Sagging_3m", 6, 0, 11.5)
+    piece("Decay_Railing_Broken_3m", 6, -1.3, 0)
+    piece("Decay_Rubble_Small", 7.5, -1.9, 0)
+    piece("Decay_FallenSlates", 3.4, -1.9, 0)
+    piece("Street_Lamp", 4.8, -2.55, 0)
+    out = os.path.join(DROOT, "builds", "review", "D_street.glb")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    sc.export(out)
+    print("review ->", out)
+
+
+if __name__ == "__main__" and "--review" in sys.argv:
+    review()

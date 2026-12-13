@@ -6,13 +6,13 @@
  "budget": 600,
  "bbox": [
   [
-   0.3423,
-   -0.2915,
-   0.8491
+   0.2923,
+   -0.2928,
+   0.8695
   ],
   [
-   1.4155,
-   0.3012,
+   1.4891,
+   0.0143,
    2.62
   ]
  ],
@@ -23,8 +23,8 @@
  "checks": [
   {
    "name": "hangs beside U window (x < 0.9) near wall, hinge at (0.84, 2.5)",
-   "ok": false,
-   "detail": "[ 0.34 -0.29  0.85]..[1.42 0.3  2.59]"
+   "ok": true,
+   "detail": "[ 0.29 -0.29  0.87]..[1.49 0.01 2.6 ]"
   },
   {
    "name": "projection <= 0.45",
@@ -44,9 +44,9 @@
   {
    "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
    "ok": true,
-   "detail": "min z 0.849"
+   "detail": "min z 0.869"
   }
  ],
- "all_pass": false,
+ "all_pass": true,
  "notes": ""
 }

@@ -1,0 +1,134 @@
+{
+ "street_34": {
+  "bg": "#2f2d35",
+  "fog": 0.01,
+  "far": 200,
+  "sunTarget": [
+   3,
+   -1,
+   2
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ],
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 25,
+  "env": 0.35,
+  "title": "Street 3/4 eye height",
+  "sub": "group D review",
+  "eye": [
+   -5.5,
+   -9.5,
+   2.2
+  ],
+  "at": [
+   4.5,
+   -1.0,
+   2.2
+  ],
+  "fov": 64
+ },
+ "stoop_close": {
+  "bg": "#2f2d35",
+  "fog": 0.01,
+  "far": 200,
+  "sunTarget": [
+   1.5,
+   -1,
+   1
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ],
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 25,
+  "env": 0.35,
+  "title": "Stoop + railing close-up",
+  "sub": "group D review",
+  "eye": [
+   -1.6,
+   -4.4,
+   1.7
+  ],
+  "at": [
+   1.5,
+   -1.0,
+   1.2
+  ],
+  "fov": 52
+ },
+ "upper": {
+  "bg": "#2f2d35",
+  "fog": 0.01,
+  "far": 200,
+  "sunTarget": [
+   5,
+   0,
+   7
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ],
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 25,
+  "env": 0.35,
+  "title": "Shutter, gutter, downpipe",
+  "sub": "group D review",
+  "eye": [
+   4.0,
+   -9.5,
+   6.5
+  ],
+  "at": [
+   6.0,
+   0,
+   8.0
+  ],
+  "fov": 55
+ },
+ "decay_close": {
+  "bg": "#2f2d35",
+  "fog": 0.01,
+  "far": 200,
+  "sunTarget": [
+   6,
+   -1.5,
+   0.5
+  ],
+  "sunDir": [
+   -6,
+   -10,
+   9
+  ],
+  "sunColor": "#ffd2b0",
+  "sunIntensity": 2.4,
+  "hemi": 0.6,
+  "shadow": 25,
+  "env": 0.35,
+  "title": "Decay close-up: broken railing, rubble, slates",
+  "sub": "group D review",
+  "eye": [
+   5.0,
+   -6.2,
+   2.0
+  ],
+  "at": [
+   6.2,
+   -1.5,
+   0.4
+  ],
+  "fov": 62
+ }
+}
