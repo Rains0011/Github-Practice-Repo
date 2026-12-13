@@ -1,0 +1,66 @@
+{
+ "id": "Trim_String_1m",
+ "group": "A",
+ "glb": "district/builds/A/SM_Trim_String_1m.glb",
+ "tris": 20,
+ "budget": 120,
+ "bbox": [
+  [
+   0.0,
+   -0.096,
+   -0.072
+  ],
+  [
+   1.0,
+   0.03,
+   0.036
+  ]
+ ],
+ "nodes": [
+  "SM_Trim_String_1m"
+ ],
+ "checks": [
+  {
+   "name": "length == size_m",
+   "ok": true,
+   "detail": "bbox [0.0, -0.096, -0.072]..[1.0, 0.03, 0.036] expected (0, None, None)..(1, None, None)"
+  },
+  {
+   "name": "projection <= 0.25 and min proj recorded",
+   "ok": true,
+   "detail": "min y -0.096"
+  },
+  {
+   "name": "snap: union volume == sum",
+   "ok": true,
+   "detail": "diff 0.00e+00"
+  },
+  {
+   "name": "snap: seam planes x=0 and x=W",
+   "ok": true,
+   "detail": "x 0.0000..1.0000"
+  },
+  {
+   "name": "manifold",
+   "ok": true,
+   "detail": "NoError"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "20 / 120"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y -0.096"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z -0.072"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

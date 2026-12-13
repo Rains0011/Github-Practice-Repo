@@ -1,0 +1,66 @@
+{
+ "id": "Trim_Cornice_3m",
+ "group": "A",
+ "glb": "district/builds/A/SM_Trim_Cornice_3m.glb",
+ "tris": 24,
+ "budget": 300,
+ "bbox": [
+  [
+   0.0,
+   -0.192,
+   -0.27
+  ],
+  [
+   3.0,
+   0.03,
+   0.0
+  ]
+ ],
+ "nodes": [
+  "SM_Trim_Cornice_3m"
+ ],
+ "checks": [
+  {
+   "name": "length == size_m",
+   "ok": true,
+   "detail": "bbox [0.0, -0.192, -0.27]..[3.0, 0.03, 0.0] expected (0, None, None)..(3, None, None)"
+  },
+  {
+   "name": "projection <= 0.25 and min proj recorded",
+   "ok": true,
+   "detail": "min y -0.192"
+  },
+  {
+   "name": "snap: union volume == sum",
+   "ok": true,
+   "detail": "diff 0.00e+00"
+  },
+  {
+   "name": "snap: seam planes x=0 and x=W",
+   "ok": true,
+   "detail": "x 0.0000..3.0000"
+  },
+  {
+   "name": "manifold",
+   "ok": true,
+   "detail": "NoError"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "24 / 300"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y -0.192"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z -0.270"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

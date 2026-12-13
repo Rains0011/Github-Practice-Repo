@@ -1,0 +1,71 @@
+{
+ "id": "Wall_Plain_2m_G",
+ "group": "A",
+ "glb": "district/builds/A/SM_Wall_Plain_2m_G.glb",
+ "tris": 12,
+ "budget": 200,
+ "bbox": [
+  [
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   2.0,
+   0.5,
+   4.5
+  ]
+ ],
+ "nodes": [
+  "SM_Wall_Plain_2m_G__M_Stone_Sandstone_Soot"
+ ],
+ "checks": [
+  {
+   "name": "wall bbox vs size_m",
+   "ok": true,
+   "detail": "bbox [0.0, 0.0, 0.0]..[2.0, 0.5, 4.5] expected (0, 0, 0)..(2, 0.5, 4.5)"
+  },
+  {
+   "name": "overall x extent 0..W",
+   "ok": true,
+   "detail": "0.000..2.000"
+  },
+  {
+   "name": "overall z extent 0..H",
+   "ok": true,
+   "detail": "0.000..4.500"
+  },
+  {
+   "name": "snap: union volume == sum",
+   "ok": true,
+   "detail": "diff 0.00e+00"
+  },
+  {
+   "name": "snap: seam planes x=0 and x=W",
+   "ok": true,
+   "detail": "x 0.0000..2.0000"
+  },
+  {
+   "name": "manifold",
+   "ok": true,
+   "detail": "NoError"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "12 / 200"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y 0.000"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z 0.000"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

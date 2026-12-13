@@ -1,0 +1,6 @@
+{
+ "front": {"title":"A facade front ortho (2 houses, G+U+U)","eye":[6,-60,6],"at":[6,0,6],"ortho":15,"far":200,"shadow":16,"sunDir":[-6,-10,10],"sunTarget":[6,0,6],"clay":true},
+ "persp34": {"title":"A facade 3/4 view","eye":[-14,-16,9],"at":[4,0,5.5],"fov":38,"far":200,"shadow":18,"sunDir":[-8,-10,12],"sunTarget":[5,0,5],"clay":true},
+ "closeup": {"title":"A window head + left corner (ground to first storey)","eye":[-3.5,-5.5,4.2],"at":[0.8,0,3.6],"fov":40,"far":100,"shadow":8,"sunDir":[-8,-10,10],"sunTarget":[1,0,4],"clay":true},
+ "closeup2": {"title":"A door head + cornice corner","eye":[8.5,-5,10.0],"at":[11,0,10.5],"fov":42,"far":100,"shadow":8,"sunDir":[-4,-10,10],"sunTarget":[11,0,10],"clay":true}
+}

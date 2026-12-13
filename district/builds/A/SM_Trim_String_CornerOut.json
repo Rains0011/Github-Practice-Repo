@@ -1,0 +1,66 @@
+{
+ "id": "Trim_String_CornerOut",
+ "group": "A",
+ "glb": "district/builds/A/SM_Trim_String_CornerOut.glb",
+ "tris": 32,
+ "budget": 200,
+ "bbox": [
+  [
+   -0.596,
+   -0.096,
+   -0.072
+  ],
+  [
+   0.0,
+   0.5,
+   0.036
+  ]
+ ],
+ "nodes": [
+  "SM_Trim_String_CornerOut"
+ ],
+ "checks": [
+  {
+   "name": "covers column x -0.5..0 on front",
+   "ok": true,
+   "detail": "x -0.596..0.000"
+  },
+  {
+   "name": "covers column depth on side (y to 0.5)",
+   "ok": true,
+   "detail": "y max 0.500"
+  },
+  {
+   "name": "mitre symmetric under diagonal swap (rot90)",
+   "ok": true,
+   "detail": "outer x -0.596 y -0.096"
+  },
+  {
+   "name": "single connected body",
+   "ok": true,
+   "detail": "1 component"
+  },
+  {
+   "name": "manifold",
+   "ok": true,
+   "detail": "NoError"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "32 / 200"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y -0.096"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims",
+   "ok": true,
+   "detail": "min z -0.072"
+  }
+ ],
+ "all_pass": true,
+ "notes": ""
+}

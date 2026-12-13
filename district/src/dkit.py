@@ -94,7 +94,9 @@ def export_piece(pid, slots, checks, notes="", extra_nodes=None):
     checks.append(("tri budget", total <= spec["tri_budget"], f"{total} / {spec['tri_budget']}"))
     if group in ("A", "B"):
         checks.append(("projection <= 0.25 m", lo[1] >= -0.25 - 1e-6, f"min y {lo[1]:.3f}"))
-    checks.append(("pivot: nothing below z=0 except roof/chimney embeds", lo[2] >= -1e-6 or group == "C",
+    # String course / cornice pivots sit ON the storey line / eaves; pavement and sagging gutter hang below by design
+    below_ok = group == "C" or pid.startswith(("Trim_String", "Trim_Cornice", "Pavement", "Decay_Gutter"))
+    checks.append(("pivot: nothing below z=0 except roof/chimney embeds and line-pivot trims", lo[2] >= -1e-6 or below_ok,
                    f"min z {lo[2]:.3f}"))
     out_dir = os.path.join(DROOT, "builds", group)
     os.makedirs(out_dir, exist_ok=True)
