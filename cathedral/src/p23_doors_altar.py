@@ -62,7 +62,7 @@ KIND = {"D_main": "main", "D_side": "side", "D_transept": "transept"}
 for fam in ("D_main", "D_side", "D_transept"):
     for op in ops[fam]:
         north = op["center"][1] > 0.1
-        ajar = {"A": 25.0, "B": 82.0} if (fam != "D_main" and north) else None
+        ajar = {"A": 30.0, "B": 90.0} if (fam != "D_main" and north) else None
         d = D.build_door(op, KIND[fam], ajar)
         M = d["M"]
         w_all = union([l["wood"] for l in d["leaves"]]).transform(M)
@@ -88,7 +88,7 @@ altar_iron = union(stands_i)
 gate_parts = []
 gate_info = []
 for sg in (1, -1):
-    fixed, leaves = A.gate_pair(sg * 6.10, sg * 10.10, 75.0, 1)
+    fixed, leaves = A.gate_pair(sg * 6.15, sg * 10.10, 75.0, 1)
     gate_parts.append(fixed)
     gate_parts += leaves
     gate_info.append((sg, fixed, leaves))
@@ -130,7 +130,7 @@ for (px, py, n) in ((0.0, 5.0, (0.0, -1.0)), (10.0, -5.0, (0.0, 1.0))):
     pts = [top, top + [0, 0, -0.9], top + [0, 0, -2.0]]
     ch, cen = A.chain_along([tuple(q) for q in pts], ref=(nn[0], nn[1], 0.0) if False else (1, 0, 0))
     z_end = top[2] - 2.0
-    chain_parts += [lug, ch, A.hook(top + [0, 0, -2.0])]
+    chain_parts += [lug, ch, A.hook(top + [0, 0, -2.0], tuple(nn))]
 swag_specs = [((-14.0, 5.0), (-7.0, 5.0), 1.75), ((-21.0, -5.0), (-14.0, -5.0), 2.0)]
 for (a, b, sag) in swag_specs:
     pa = np.array([a[0], a[1], 4.95])
@@ -167,7 +167,7 @@ for (xc, yc) in ((26.939, 4.045), (26.939, -4.045), (28.755, 1.545), (28.755, -1
     mid = (start + end) / 2 + np.array([0, 0, -0.18])
     rods.append(tube([tuple(start), tuple(mid), tuple(end)], 0.02, 6, nvec=(0, 0, 1)))
     rods.append(box((end[0] - 0.05, end[1] - 0.05, end[2] - 0.08), (end[0] + 0.05, end[1] + 0.05, end[2] + 0.08)) if False else
-                cylinder_between(end - d * 0.06, end, 0.045, 0.045, 8))
+                cylinder_between(end - d * 0.09, end - d * 0.03, 0.04, 0.04, 8))
 chain_parts += rods
 chain_parts.append(cor_i)
 chains = union(chain_parts)
@@ -201,15 +201,15 @@ for k, (m, _, _) in named.items():
 for fam, op, d, ajar, w_all, i_all in door_info:
     M = d["M"]
     # closed-pose slab and dilated slab
-    P = union([prism_sz(l["outer"] if fam != "D_main" else l["outer"], d["d0"], d["d1"]) for l in d["leaves"]]).transform(M)
     Pd = union([prism_sz(l["outer"].offset(0.0205, D.JoinType.Miter), d["d0"], d["d1"]) for l in d["leaves"]]).transform(M)
-    bb = Pd.bounding_box()
+    H = prism_sz(d["hole"].offset(-0.001, D.JoinType.Miter), d["d0"], d["d1"]).transform(M)
+    bb = H.bounding_box()
     W = built_crop((bb[0] - 0.3, bb[1] - 0.3, bb[2] - 0.3), (bb[3] + 0.3, bb[4] + 0.3, bb[5] + 0.3))
     if W is None:
         chk(f"door wall {fam} {op['center']}", False, "no wall found")
         continue
-    gap = ((Pd - P) - W).volume()
-    chk(f"fill {fam} {op['center']} gap<=0.02", gap < 4e-3, f"unfilled ring volume {gap:.5f} m3 (0 = leaves touch/within 2 cm of reveal everywhere)")
+    gap = ((H - W) - Pd).volume()
+    chk(f"fill {fam} {op['center']} gap<=0.02", gap < 2e-3, f"opening volume not covered by a leaf within 2 cm: {gap:.5f} m3")
     ov = (union([w_all, i_all]) ^ W).volume()
     chk(f"no wall intersection {fam} {op['center']}{' (ajar)' if ajar else ''}", ov < 1e-4, f"overlap {ov:.6f} m3")
     if ajar:
@@ -284,6 +284,6 @@ total = sum(m.num_tri() for m, _, _ in named.values())
 chk("triangle budget (<=90k accepted, blueprint 60k)", total <= 90000, f"{total} tris total")
 
 glb, rep, ok = G.export_part(STEP, PID, SLUG, named, checks,
-                             notes="Deviations: ajar doorways use leaf A at 25 deg and leaf B at 82 deg (a lone 25 deg leaf frees <0.4 m); "
+                             notes="Deviations: ajar doorways use leaf A at 30 deg and leaf B at 90 deg (a lone 25-30 deg leaf frees <0.5 m); gates: one leaf ajar 75 deg; chandelier chain top is tied by 4 stay rods to the apse columns because no apse vault exists; saint sockets in builds/sockets/P23.json; "
                                    "triangle budget above the blueprint 60k; altar marble/steps are inside the P23 massing.")
 print(glb, rep, "ALL PASS" if ok else "SOME FAIL", total)

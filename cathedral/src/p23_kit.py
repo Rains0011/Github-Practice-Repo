@@ -20,10 +20,11 @@ INV_YUP = np.array([[1, 0, 0, 0], [0, 0, -1, 0], [0, 1, 0, 0], [0, 0, 0, 1]], fl
 # ------------------------------------------------------------------ small primitives
 
 def poly(pts):
-    cs = CrossSection([list(pts)])
-    if cs.area() < 0:
-        cs = CrossSection([list(reversed(list(pts)))])
-    return cs
+    pts = [tuple(p) for p in pts]
+    a = sum(pts[i][0] * pts[(i + 1) % len(pts)][1] - pts[(i + 1) % len(pts)][0] * pts[i][1] for i in range(len(pts)))
+    if a < 0:
+        pts = list(reversed(pts))
+    return CrossSection([pts])
 
 
 def rect_cs(u0, v0, u1, v1):
@@ -129,7 +130,7 @@ def built_nodes(verbose=False):
     out = []
     for f in sorted(glob.glob(os.path.join(ROOT, "builds", "step*.glb"))):
         b = os.path.basename(f)
-        if b.startswith("step16") or "context" in b:
+        if b.startswith(("step16", "step17")) or "context" in b:
             continue
         sc = trimesh.load(f)
         for n in sc.graph.nodes_geometry:

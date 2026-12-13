@@ -16,7 +16,7 @@ ANG = [-90, -54, -18, 18, 54, 90]
 
 def apse_cs(R, xw=0.0):
     pts = [(CEN[0] + R * math.cos(math.radians(a)), R * math.sin(math.radians(a))) for a in ANG]
-    return CrossSection([pts]) ^ rect_cs(CEN[0] + xw, -20, 60, 20)
+    return CrossSection([pts]) ^ rect_cs(CEN[0] + xw, -3.85, 60, 3.85)
 
 
 def moulded(cs, z0, z1, cham=0.03, inset=0.0):
@@ -152,13 +152,13 @@ def link_template(wire=0.03, W=0.16, Lo=0.30):
     Rc = W / 2 - wire
     a = Lo - 2 * (Rc + wire)
     pts = []
-    for k in range(7):
-        t = math.pi * k / 6
+    for k in range(5):
+        t = math.pi * k / 4
         pts.append((Rc * math.cos(t), a / 2 + Rc * math.sin(t), 0.0))
-    for k in range(7):
-        t = math.pi + math.pi * k / 6
+    for k in range(5):
+        t = math.pi + math.pi * k / 4
         pts.append((Rc * math.cos(t), -a / 2 + Rc * math.sin(t), 0.0))
-    return tube(pts, wire, 5, nvec=(0, 0, 1), closed=True)
+    return tube(pts, wire, 4, nvec=(0, 0, 1), closed=True)
 
 
 def chain_along(points, pitch=0.19, wire=0.03, W=0.16, Lo=0.30, ref=(0, 0, 1)):
@@ -219,10 +219,12 @@ def anchor_lug(p, n_out, size=(0.2, 0.3), thick=0.035):
     return union([plate, eye] + bolts)
 
 
-def hook(p, z_dir=-1.0, r=0.03):
+def hook(p, dirv=(0.0, 1.0, 0.0), r=0.03):
     p = np.asarray(p, float)
-    pts = [p + [0, 0, 0.0], p + [0, 0, -0.1], p + [0.0, 0.07, -0.19], p + [0.0, 0.14, -0.2], p + [0.0, 0.19, -0.15], p + [0.0, 0.2, -0.08]]
-    return tube(pts, r, 5, nvec=(1, 0, 0)) if False else tube([tuple(q) for q in pts], r, 5, nvec=(1.0, 0, 0))
+    d = np.asarray(dirv, float)
+    pts = [p, p + [0, 0, -0.1], p + d * 0.07 + [0, 0, -0.19], p + d * 0.14 + [0, 0, -0.2], p + d * 0.19 + [0, 0, -0.15], p + d * 0.2 + [0, 0, -0.08]]
+    side = np.cross([0, 0, 1.0], d)
+    return tube([tuple(q) for q in pts], r, 5, nvec=tuple(side))
 
 
 def corona(cx, cy, z, R=0.95):
@@ -280,14 +282,13 @@ def _gate_leaf_local(width, height=3.35, scroll=True):
     parts.append(box((width - 0.055, -t, 0.08), (width, t, height)))
     for z0, z1 in ((0.14, 0.2), (2.28, 2.34), (height - 0.06, height)):
         parts.append(box((0, -t, z0), (width, t, z1)))
-    nb = int((width - 0.2) / 0.118)
+    nb = int((width - 0.2) / 0.14)
     for i in range(nb + 1):
         x = 0.1 + (width - 0.2) * i / nb
         tall = (i % 2 == 0)
         ztop = height + (0.2 if tall else 0.08)
-        parts.append(cylinder_between((x, 0, 0.14), (x, 0, ztop), 0.011, 0.011, 6))
-        parts.append(cone((x, 0, ztop - 0.01), (x, 0, ztop + 0.16), 0.026, 5))
-        parts.append(cylinder_between((x, 0, ztop - 0.04), (x, 0, ztop - 0.02), 0.02, 0.02, 6))
+        parts.append(cylinder_between((x, 0, 0.14), (x, 0, ztop), 0.011, 0.011, 4))
+        parts.append(cone((x, 0, ztop - 0.01), (x, 0, ztop + 0.16), 0.026, 4))
     # scroll panel between the mid rail and the top rail
     cell = (width - 0.12) / 4
     for c in range(4):

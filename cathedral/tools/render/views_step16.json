@@ -1,0 +1,10 @@
+{
+ "main_portal": {"title":"P23 - main portal doors (exterior close-up)","sub":"oak leaves behind the trumeau, strap hinges, wicket, ring pulls","eye":[-45,3.5,2.6],"at":[-37.5,0.3,2.6],"fov":50,"shadow":22,"sunTarget":[-37,0,3],"sunDir":[-12,-8,12]},
+ "side_door_ajar": {"title":"P23 - north side door ajar, seen from outside","sub":"leaf A 30 deg, leaf B hanging open","eye":[-44.5,13.5,2.4],"at":[-37,9.5,3.2],"fov":50,"shadow":22,"sunTarget":[-37,9.5,3],"sunDir":[-12,6,12]},
+ "transept_door_ajar": {"title":"P23 - north transept door ajar, from the porch","sub":"","eye":[8,29,2.6],"at":[5,21.5,3.5],"fov":55,"shadow":22,"sunTarget":[5,22,3],"sunDir":[6,14,12]},
+ "altar_choir": {"title":"P23 - high altar and reredos from the choir","sub":"platform steps, mensa, reredos niches, candle stands, corona","eye":[15,0,2.2],"at":[27,0,3.6],"fov":58,"clip":{"n":[0,-1,0],"c":30},"shadow":30,"sunTarget":[25,0,4],"sunDir":[-4,-6,14]},
+ "altar_close": {"title":"P23 - altar close-up from the south-west","sub":"blind arcade, mensa, saint niches","eye":[22.5,-3.6,2.4],"at":[27,0,2.4],"fov":50,"clip":{"n":[0,-1,0],"c":30},"shadow":14,"sunTarget":[27,0,2.5],"sunDir":[-4,-6,14]},
+ "chandelier": {"title":"P23 - corona chandelier and chain above the apse","sub":"stay rods to the apse columns","eye":[17,-2,5],"at":[26.6,0,11],"fov":58,"clip":{"n":[0,-1,0],"c":30},"shadow":30,"sunTarget":[26,0,10],"sunDir":[-4,-6,14]},
+ "gates": {"title":"P23 - choir aisle gates (north ajar, south closed leaf)","sub":"spiked screens at x=24","eye":[17,8,2.4],"at":[24,8.2,2.4],"fov":60,"clip":{"n":[0,-1,0],"c":30},"shadow":14,"sunTarget":[24,8,3],"sunDir":[-4,-6,14]},
+ "chains": {"title":"P23 - chains in the crossing","sub":"hanging chain on a crossing pier, swag across the nave arcade","eye":[3,-1.5,1.6],"at":[-5,4.5,4.0],"fov":62,"clip":{"n":[0,-1,0],"c":30},"shadow":22,"sunTarget":[-3,4.5,4],"sunDir":[-4,-6,14]}
+}

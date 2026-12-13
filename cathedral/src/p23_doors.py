@@ -56,7 +56,7 @@ def strap(s_h, s_end, zc, w0, w1, d1, thick=0.026, scrolls=2):
     pts = [(s_h + sg * t, zc + k) for t, k in outline]
     parts = [prism_sz(poly(pts), d1, d1 + thick)]
     ds = d1 + thick * 0.5
-    parts.append(cylinder_between((s_h + sg * 0.03, zc - 0.58 * w0, ds), (s_h + sg * 0.03, zc + 0.58 * w0, ds), 0.04, 0.04, 8))
+    parts.append(cylinder_between((s_h + sg * 0.045, zc - 0.58 * w0, ds), (s_h + sg * 0.045, zc + 0.58 * w0, ds), 0.032, 0.032, 6))
     for i in range(scrolls):
         up = (i % 2 == 0)
         t0 = L * (0.36 + 0.28 * (i // 2 + (i % 2) * 0.5))
@@ -71,7 +71,7 @@ def strap(s_h, s_end, zc, w0, w1, d1, thick=0.026, scrolls=2):
         base = (s_h + sg * (L - 0.2), zc + vy * 0.5 * w1)
         pts2 = spiral_pts(base, (0.5 * sg, vy), -sg * vy * -1.0, 0.1, n=8)
         parts.append(tube([(p[0], p[1], ds + 0.004) for p in pts2], 0.0095, 5))
-    n_t = max(3, int(L / 0.3))
+    n_t = max(2, int(L / 0.45))
     for j in range(n_t):
         t = 0.3 + (L - 0.75) * j / max(n_t - 1, 1)
         side = 1 if j % 2 == 0 else -1
@@ -136,7 +136,7 @@ def build_door(op, kind, ajar=None):
         full = G.arch(w, spring, apex, 0.0).offset(-CLR, JoinType.Miter)
         specs = [dict(name="A", prof=full ^ rect_cs(-w, -1, -0.006, apex + 1), hinge="lo"),
                  dict(name="B", prof=full ^ rect_cs(0.006, -1, w, apex + 1), hinge="hi")]
-        strap_z = [0.8, 2.35, 3.9, 5.35, 6.6]
+        strap_z = [0.9, 2.6, 4.3, 5.9]
         sw = (0.17, 0.085)
         ring = (1.35, 1.0)
     else:  # transept
@@ -144,7 +144,7 @@ def build_door(op, kind, ajar=None):
         full = G.arch(w, spring, apex, 0.0).offset(-CLR, JoinType.Miter)
         specs = [dict(name="A", prof=full ^ rect_cs(-w, -1, -0.006, apex + 1), hinge="lo"),
                  dict(name="B", prof=full ^ rect_cs(0.006, -1, w, apex + 1), hinge="hi")]
-        strap_z = [0.85, 2.55, 4.2, 5.85, 7.3]
+        strap_z = [0.9, 2.8, 4.7, 6.6]
         sw = (0.19, 0.095)
         ring = (1.4, 1.0)
 
@@ -199,7 +199,7 @@ def build_door(op, kind, ajar=None):
                         continue
             if abs(s_stop - s_start) < 0.4:
                 continue
-            iron_parts.append(strap(s_start, s_stop, zc, sw[0], sw[1], d1))
+            iron_parts.append(strap(s_start, s_stop, zc, sw[0], sw[1], d1, scrolls=2 if kind == 'main' else 1))
         # ring pull + escutcheon near the free edge
         s_e = free_s - sg * (0.34 if kind != "main" else 0.3 if sp["name"] == "A" else 0.52)
         if kind == "main" and sp["name"] == "B":
@@ -215,4 +215,5 @@ def build_door(op, kind, ajar=None):
             wood_all = swing(wood_all, pivot[0], pivot[1], ang)
             iron_all = swing(iron_all, pivot[0], pivot[1], ang)
         leaves.append(dict(name=sp["name"], wood=wood_all, iron=iron_all, outer=outer, hinge=sp["hinge"], pivot=pivot, ang=ang))
-    return dict(leaves=leaves, d0=d0, d1=d1, M=lframe(c, n), kind=kind)
+    hole = rect_cs(-2.5, 0.0, 2.5, 4.3) if kind == "main" else G.arch(w, spring, apex, 0.0)
+    return dict(leaves=leaves, d0=d0, d1=d1, M=lframe(c, n), kind=kind, hole=hole)
