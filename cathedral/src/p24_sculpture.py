@@ -22,6 +22,7 @@ import gothic  # noqa: E402
 from manifold3d import Manifold  # noqa: E402
 from p24_figs import gargoyle, chimera, saint, angel, corbel  # noqa: E402
 from p24_kit import cube  # noqa: E402
+import p24_kit as K  # noqa: E402
 
 BUILD = {"gargoyle": gargoyle, "chimera": chimera, "saint": saint, "angel": angel, "corbel": corbel}
 NVAR = {"gargoyle": 4, "chimera": 4, "saint": 4, "angel": 2, "corbel": 4}
@@ -71,6 +72,7 @@ _masters = {}
 def master(kind, var, mirror, dmg):
     key = (kind, var, mirror, dmg)
     if key not in _masters:
+        K.SEGF[0] = 0.55 if kind in ("gargoyle", "chimera") else 0.8
         m = BUILD[kind](var, dmg)
         if kind == "chimera":
             m = m.translate((-0.28, 0, 0))
@@ -89,32 +91,43 @@ class Fit:
     pass
 
 
-def _first_hits(host, origins, d):
+def _line_hits(host, origins, d, normal_test, reach=0.6):
+    """For each origin, rays along +d and -d; among hit faces satisfying normal_test, the signed distance
+    (along d) of the one nearest to the origin within reach, else None."""
     d = np.asarray(d, float)
     O = np.asarray(origins, float)
-    loc, ri, _ = host.ray.intersects_location(O, np.tile(d, (len(O), 1)), multiple_hits=True)
-    best = {}
-    for p, i in zip(loc, ri):
-        t = float(np.dot(p - O[i], d))
-        if t > 0 and (i not in best or t < best[i]):
-            best[i] = t
-    return [best.get(i) for i in range(len(O))]
+    res = [None] * len(O)
+    for sgn in (1.0, -1.0):
+        loc, ri, ti = host.ray.intersects_location(O, np.tile(sgn * d, (len(O), 1)), multiple_hits=True)
+        for p, i, t in zip(loc, ri, ti):
+            x = float(np.dot(p - O[i], d))
+            if abs(x) > reach or not normal_test(host.face_normals[t]):
+                continue
+            if res[i] is None or abs(x) < abs(res[i]):
+                res[i] = x
+    return res
 
 
-def surface_along(host, pos, f, lat, ys, zs, reach=1.2, lo=-0.7, hi=0.5):
-    """Host surface offset (along f, relative to pos) seen from outside at footprint samples (y,z)."""
+def surface_along(host, pos, f, lat, ys, zs, reach=0.6, **kw):
+    """Outward-facing host surface offsets along f (relative to pos) at footprint samples (y, z)."""
     left = np.array([-f[1], f[0], 0.0])
-    org = [pos + f * reach + left * y + np.array([0, 0, 1.0]) * z for y in ys for z in zs]
-    hits = _first_hits(host, org, -f)
-    xs = [reach - h for h in hits if h is not None and lo < reach - h < hi]
+    org = [pos + left * y + np.array([0, 0, 1.0]) * z for y in ys for z in zs]
+    hits = _line_hits(host, org, f, lambda n: np.dot(n, f) > 0.3, reach)
+    xs = [h for h in hits if h is not None]
+    if not xs and reach < 2.5:
+        return surface_along(host, pos, f, lat, ys, zs, reach=reach + 1.0)
     return xs
 
 
-def surface_below(host, pos, f, ys, xs, lo=-0.5, hi=0.3):
+def surface_below(host, pos, f, ys, xs, lo=-0.6, hi=0.6, reach=0.6):
+    """Upward-facing host surface heights (relative to pos) near the plinth footprint."""
     left = np.array([-f[1], f[0], 0.0])
-    org = [pos + f * x + left * y + np.array([0, 0, hi]) for y in ys for x in xs]
-    hits = _first_hits(host, org, (0, 0, -1))
-    return [hi - h for h in hits if h is not None and lo < hi - h]
+    org = [pos + f * x + left * y for y in ys for x in xs]
+    hits = _line_hits(host, org, (0, 0, 1.0), lambda n: n[2] > 0.5, reach)
+    zs = [h for h in hits if h is not None]
+    if not zs and reach < 2.5:
+        return surface_below(host, pos, f, ys, xs, reach=reach + 1.0)
+    return zs
 
 
 def place(kind, S, mirror_unused, f, pos, host, rng):
@@ -128,26 +141,37 @@ def place(kind, S, mirror_unused, f, pos, host, rng):
     fit.info = {}
     if kind in ("gargoyle", "corbel"):
         ys = [-0.15 * s, 0, 0.15 * s] if kind == "gargoyle" else [-0.3 * s, 0, 0.3 * s]
-        zs = [-0.05 * s, 0.05 * s] if kind == "gargoyle" else [-0.2 * s, 0, 0.25 * s]
-        xs_ = surface_along(host, org, f, 0, ys, zs)
-        fit.info["hits"] = len(xs_)
-        if xs_:
-            xsurf = float(np.median(xs_))
-            org = org + f * (xsurf - 0.02)
-            fit.info["xsurf"] = xsurf
-        if kind == "gargoyle":  # sit the slab on anything below it
-            zb = surface_below(host, org, f, [0], [0.1 * s, 0.25 * s], lo=-0.45, hi=0.3)
+        zs = [-0.04 * s, 0.04 * s] if kind == "gargoyle" else [-0.15 * s, 0.1 * s]
+        if kind == "gargoyle":  # first sit the slab on anything below it
+            zb = surface_below(host, org, f, [0], [0.1 * s, 0.25 * s], reach=0.45)
             fit.info["zhits"] = len(zb)
             if zb:
                 dz = float(np.median(zb)) - (-0.1 * s) - 0.01
-                if -0.4 < dz < 0.4:
+                if -0.5 < dz < 0.5:
                     org[2] += dz
+        tot = 0.0
+        for _ in range(4):
+            xs_ = surface_along(host, org, f, 0, ys, zs)
+            fit.info["hits"] = len(xs_)
+            if not xs_:
+                break
+            dx = float(np.median(xs_)) - 0.02
+            org = org + f * dx
+            tot += dx
+            if abs(dx) < 0.005:
+                break
+        fit.info["xsurf"] = tot
     else:
         ys = [-0.1 * s, 0, 0.1 * s]
-        zb = surface_below(host, org, f, ys, [-0.08 * s, 0.0, 0.08 * s])
-        fit.info["zhits"] = len(zb)
-        if zb:
-            org[2] = org[2] + float(np.median(zb)) - 0.02
+        for _ in range(4):
+            zb = surface_below(host, org, f, ys, [-0.08 * s, 0.0, 0.08 * s], reach=0.5)
+            fit.info["zhits"] = len(zb)
+            if not zb:
+                break
+            dz = float(np.median(zb)) - 0.02
+            org[2] += dz
+            if abs(dz) < 0.005:
+                break
     fit.org = org
     return fit
 
@@ -155,7 +179,7 @@ def place(kind, S, mirror_unused, f, pos, host, rng):
 def spigot(kind, s):
     """Embedded mounting block behind / under the figure (absolute metres)."""
     if kind == "gargoyle":
-        return cube((-0.05, 0, 0), (0.14, 0.38 * s, 0.2 * s))
+        return cube((-0.05, 0, -0.05 * s), (0.14, 0.38 * s, 0.5 * s))
     if kind == "corbel":
         return cube((-0.045, 0, 0.08 * s), (0.15, 0.74 * s, 0.62 * s))
     if kind == "chimera":
@@ -176,9 +200,9 @@ def attach_probe(kind, s, f, fit, host):
     """Independent probe of the placed statue: returns (gap, embed, ok_samples) measured on the final transform."""
     org = fit.org; S = fit.S
     if kind in ("gargoyle", "corbel"):
-        ys = [-0.12 * S, 0, 0.12 * S]
+        ys = [-0.15 * S, 0, 0.15 * S] if kind == "gargoyle" else [-0.3 * S, 0, 0.3 * S]
         zs = [-0.04 * S, 0.04 * S] if kind == "gargoyle" else [-0.15 * S, 0.1 * S]
-        xs_ = surface_along(host, org, f, 0, ys, zs, reach=1.2, lo=-0.7, hi=0.5)
+        xs_ = surface_along(host, org, f, 0, ys, zs, reach=0.5)
         if not xs_:
             return None, None, 0
         # statue back-face is at local x=0 (world origin), spigot tail at -0.14
@@ -186,7 +210,7 @@ def attach_probe(kind, s, f, fit, host):
         emb = [x - (-0.14) for x in xs_]
         return float(np.median(gaps)), float(np.median(emb)), len(xs_)
     ys = [-0.08 * S, 0, 0.08 * S]
-    zb = surface_below(host, org + np.array([0, 0, 0.0]), f, ys, [-0.06 * S, 0, 0.06 * S], lo=-0.5, hi=0.3)
+    zb = surface_below(host, org, f, ys, [-0.06 * S, 0, 0.06 * S], reach=0.5)
     if not zb:
         return None, None, 0
     gaps = [max(0.0, 0.0 - z) for z in zb]
@@ -211,7 +235,8 @@ def in_door(P, o):
     spring, apex = o["spring"], o["apex"]
     frac = np.clip((z - spring) / max(apex - spring, 1e-6), 0, 1)
     hwz = np.where(z < spring, hw, hw * (1 - frac))
-    ins = (z >= o.get("sill", 0.0)) & (z <= apex) & (np.abs(uu) < hwz) & (nn > -o["depth"]) & (nn < 0.5)
+    top = o.get("lintel_z", [apex])[0]   # above a lintel the opening is solid (tympanum)
+    ins = (z >= o.get("sill", 0.0)) & (z <= top) & (np.abs(uu) < hwz) & (nn > -o["depth"]) & (nn < 0.5)
     return ins, uu, hwz
 
 
@@ -228,6 +253,9 @@ def door_push(tm, doors):
     return None
 
 
+ALL = [None]
+
+
 def main():
     socks = load_sockets()
     n_sock = len(socks)
@@ -237,6 +265,7 @@ def main():
     glass = load_mesh("step15_P22_*.glb", only="Glass")
     doors = door_regions()
     named, fits = {}, {}
+    fallback = []
     nudges = []
     for s in socks:
         kind = s["kind"]
@@ -248,7 +277,19 @@ def main():
             dmg = DMG[kind][(h >> 12) % len(DMG[kind])]
         f = np.array(s["facing"], float); f[2] = 0; f /= np.linalg.norm(f)
         rng = np.random.default_rng(h)
-        fit = place(kind, s["scale"], mirror, f, s["pos"], hosts[s["host"]], rng)
+        spos = list(s["pos"])
+        if "trumeau" in s["name"]:   # stands on the trumeau top / lintel ledge, clear of the door leaves
+            spos[2] = 4.8
+        hostm = hosts[s["host"]]
+        fit = place(kind, s["scale"], mirror, f, spos, hostm, rng)
+        if not (fit.info.get("hits") if kind in ("gargoyle", "corbel") else fit.info.get("zhits")):
+            if ALL[0] is None:
+                ALL[0] = load_mesh("step*.glb")
+            hostm = ALL[0]
+            rng = np.random.default_rng(h)
+            fit = place(kind, s["scale"], mirror, f, spos, hostm, rng)
+            fallback.append(s["name"])
+        fit.host = hostm
         mst = master(kind, var, mirror, dmg)
         m = instance(kind, mst, fit)
         push = door_push(to_trimesh(m), doors)
@@ -273,7 +314,7 @@ def main():
     att, miss = [], []
     for n, (m, _, _) in named.items():
         s, fit, f, dmg, var, mirror = fits[n]
-        g, e, k = attach_probe(s["kind"], s["scale"], f, fit, hosts[s["host"]])
+        g, e, k = attach_probe(s["kind"], s["scale"], f, fit, fit.host)
         if g is None:
             miss.append(n)
         else:
@@ -336,7 +377,7 @@ def main():
              "Fit: gargoyle/corbel back plane slid along -facing to the median host surface seen from outside, with a "
              "0.14 m embedded spigot; saint/angel/chimera sit on the host top found by a downward probe, spigot 0.12 m below. "
              "Saints/angels are squeezed to 82-90 % width; statues overlapping a door's clear opening are nudged sideways. "
-             "Helper modules: src/p24_kit.py, src/p24_figs.py.")
+             f"{len(fallback)} sockets found no surface on their own host GLB and were fitted against the union of all built parts: {fallback}. Trumeau saint raised to lintel top z=4.8. Helper modules: src/p24_kit.py, src/p24_figs.py.")
     glb, rep, ok = gothic.export_part(17, "P24", "sculpture_standins", named, checks, notes)
     for c in checks:
         print(("PASS " if c[1] else "FAIL ") + c[0] + " :: " + c[2])

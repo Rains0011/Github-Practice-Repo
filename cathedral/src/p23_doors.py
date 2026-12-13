@@ -160,6 +160,8 @@ def build_door(op, kind, ajar=None):
         wicket = None
         wood_parts, iron_parts = [], []
         hole = None
+        if kind == "main":
+            prof = prof - rect_cs(-0.43, -1, 0.43, 0.5 + CLR)      # trumeau plinth notch
         if kind == "main" and sp["name"] == "B":
             hole = G.arch(0.9, 1.5, 1.98, 0.25).translate((1.25, 0))
             prof = prof - hole

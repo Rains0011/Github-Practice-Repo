@@ -4,14 +4,19 @@ import numpy as np
 from manifold3d import Manifold, Mesh, CrossSection
 from geom import cylinder_between, union, box
 
+SEGF = [1.0]
+
+def sg(n):
+    return max(4, int(round(n * SEGF[0])))
+
 def ell(c, r, rot=None, seg=8):
-    m = Manifold.sphere(1.0, seg).scale(tuple(r))
+    m = Manifold.sphere(1.0, sg(seg)).scale(tuple(r))
     if rot is not None:
         m = m.rotate(tuple(rot))
     return m.translate(tuple(c))
 
 def ball(c, r, seg=6):
-    return Manifold.sphere(r, seg).translate(tuple(c))
+    return Manifold.sphere(r, sg(seg)).translate(tuple(c))
 
 def hullof(items):
     return Manifold.batch_hull(list(items))
@@ -20,7 +25,7 @@ def limb(p0, p1, r0, r1, seg=6):
     return hullof([ball(p0, r0, seg), ball(p1, r1, seg)])
 
 def cone(p0, p1, r0, r1=0.0, seg=6):
-    return cylinder_between(p0, p1, r0, r1, seg)
+    return cylinder_between(p0, p1, r0, r1, sg(seg))
 
 def cube(c, size, rot=None):
     m = Manifold.cube(tuple(size), True)

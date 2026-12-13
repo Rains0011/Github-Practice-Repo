@@ -1,0 +1,47 @@
+[
+ {
+  "name": "P23_reredos_saint_0",
+  "kind": "saint",
+  "pos": [
+   27.33,
+   0.0,
+   2.45
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.55
+ },
+ {
+  "name": "P23_reredos_saint_1",
+  "kind": "saint",
+  "pos": [
+   27.33,
+   -1.05,
+   2.45
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.35
+ },
+ {
+  "name": "P23_reredos_saint_2",
+  "kind": "saint",
+  "pos": [
+   27.33,
+   1.05,
+   2.45
+  ],
+  "facing": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.35
+ }
+]

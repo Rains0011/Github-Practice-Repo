@@ -100,9 +100,10 @@ def reredos():
     for sg in (-1, 1):
         parts.append(G.gablet((27.2, sg * 1.05), (-1, 0, 0), 0.95, z, 1.0, depth=0.2))
     for sg in (-1, 1):
-        parts.append(G.pinnacle((27.4, sg * 1.62), z, 0.3, 0.55, 1.0))
-        parts.append(G.spirelet((27.4, sg * 0.56), z, z + 0.95, 0.2, 0.02, sides=4, rot=45, crockets=3, crocket_size=0.1))
-    parts.append(G.spirelet((27.4, 0.0), z + 1.65, z + 2.35, 0.26, 0.02, sides=4, rot=45, crockets=3, crocket_size=0.1))
+        parts.append(box((27.25, sg * 1.62 - 0.15, z), (27.55, sg * 1.62 + 0.15, z + 0.6)))
+        parts.append(G.spirelet((27.4, sg * 1.62), z + 0.6, z + 1.9, 0.3, 0.02, sides=4, rot=45, crockets=2, crocket_size=0.11))
+        parts.append(G.spirelet((27.4, sg * 0.56), z, z + 0.95, 0.2, 0.02, sides=4, rot=45, crockets=1, crocket_size=0.09))
+    parts.append(G.spirelet((27.4, 0.0), z + 1.65, z + 2.35, 0.26, 0.02, sides=4, rot=45, crockets=2, crocket_size=0.1))
     parts.append(box((27.3, -0.13, z + 1.55), (27.5, 0.13, z + 1.67)))
     return union(parts), niches
 

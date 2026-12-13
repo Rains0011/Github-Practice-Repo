@@ -8,6 +8,13 @@ from p24_kit import *
 
 # ------------------------------------------------------------------ heads
 def beast_head(jaw=22, style="beast", rng=None):
+    old = SEGF[0]; SEGF[0] = 0.75
+    try:
+        return _beast_head(jaw, style)
+    finally:
+        SEGF[0] = old
+
+def _beast_head(jaw, style):
     """Head with skull centre at origin, snout towards +x."""
     parts = [ell((0, 0, 0), (0.12, 0.10, 0.09)),
              hullof([ell((0.08, 0, -0.02), (0.06, 0.065, 0.045)), ell((0.19, 0, -0.025), (0.045, 0.055, 0.035))])]
@@ -18,8 +25,6 @@ def beast_head(jaw=22, style="beast", rng=None):
     parts.append(pivot_rot(jawm, (0.0, 0, -0.05), (0, jaw, 0)))
     for s in (-1, 1):  # fangs
         parts.append(cone((0.15, 0.03 * s, -0.05), (0.155, 0.03 * s, -0.095), 0.012, 0.0, 5))
-        up = cone((0.16, 0.03 * s, -0.12), (0.165, 0.03 * s, -0.075), 0.011, 0.0, 5)
-        parts.append(pivot_rot(up, (0.0, 0, -0.05), (0, jaw, 0)))
     if style == "beast":
         for s in (-1, 1):
             parts.append(cone((-0.03, 0.07 * s, 0.06), (-0.14, 0.13 * s, 0.22), 0.035, 0.0, 6))
@@ -43,6 +48,7 @@ def gargoyle(var=0, dmg=None):
     slab = hullof([cube((0.2, 0, 0.0), (0.4, 0.40, 0.2)), cube((0.66, 0, 0.03), (0.08, 0.26, 0.14))])
     slab = slab - cube((0.45, 0, 0.1), (0.6, 0.07, 0.03))        # shallow gutter channel
     P.append(slab)
+    P.append(hullof([cube((0.03, 0, -0.2), (0.06, 0.3, 0.5)), cube((0.5, 0, -0.01), (0.1, 0.2, 0.04))]))   # support bracket
     for s in (-1, 1):
         P.append(ell((0.17, 0.15 * s, 0.27), (0.16, 0.12, 0.17)))                      # haunches
         P.append(limb((0.14, 0.17 * s, 0.2), (0.3, 0.19 * s, 0.1), 0.06, 0.04))         # hind legs
@@ -50,9 +56,8 @@ def gargoyle(var=0, dmg=None):
         P.append(limb((0.5, 0.17 * s, 0.4), (0.58, 0.21 * s, 0.22), 0.065, 0.05))       # forelegs
         P.append(limb((0.58, 0.21 * s, 0.22), (0.68, 0.15 * s, 0.14), 0.05, 0.04))
         P.append(ell((0.71, 0.15 * s, 0.13), (0.065, 0.05, 0.03)))
-        for c in (-1, 0, 1):                                                           # claws over slab edge
+        for c in (-1, 1):                                                              # claws over slab edge
             P.append(cone((0.74, 0.15 * s + 0.028 * c, 0.14), (0.79, 0.15 * s + 0.032 * c, 0.05), 0.014, 0.0, 5))
-            P.append(cone((0.36, 0.19 * s + 0.028 * c, 0.11), (0.4, 0.19 * s + 0.03 * c, 0.04), 0.013, 0.0, 5))
     P.append(hullof([ell((0.18, 0, 0.3), (0.16, 0.17, 0.17)), ell((0.5, 0, 0.39), (0.15, 0.19, 0.19)),
                      ell((0.48, 0, 0.5 + hunch), (0.13, 0.16, 0.11))]))                  # torso + hunched shoulders
     P.append(limb((0.56, 0, 0.5), (0.7 + hunch, 0, 0.47), 0.1, 0.08))                   # neck
@@ -61,15 +66,14 @@ def gargoyle(var=0, dmg=None):
     P.append(hd)
     # folded wings
     for s in (-1, 1):
-        w = union([plate([(0.46, 0.1 * s, 0.52), (0.28, 0.17 * s, 0.82), (0.08, 0.22 * s, 0.7), (0.14, 0.25 * s, 0.9)], 0.02),
+        w = union([plate([(0.46, 0.1 * s, 0.52), (0.3, 0.2 * s, 0.7), (0.06, 0.24 * s, 0.62), (0.1, 0.26 * s, 0.76)], 0.02),
                    plate([(0.46, 0.12 * s, 0.5), (0.1, 0.27 * s, 0.6), (0.2, 0.2 * s, 0.5)], 0.02)])
         P.append(pivot_rot(w, (0.46, 0.1 * s, 0.52), (wing * s, 0, 0)))
-    for i in range(5):                                                                  # spine spikes
-        x = 0.14 + i * 0.09
+    for i in range(3):                                                                  # spine spikes
+        x = 0.16 + i * 0.15
         P.append(cone((x, 0, 0.44 + 0.04 * (i == 3)), (x - 0.03, 0, 0.55 + 0.02 * (2 - abs(i - 2))), 0.022, 0.0, 5))
     P.append(limb((0.03, 0.12, 0.26), (0.05, 0.28, 0.14), 0.035, 0.03))                # tail along slab
-    P.append(limb((0.05, 0.28, 0.14), (0.45, 0.3, 0.12), 0.03, 0.02))
-    P.append(cone((0.45, 0.3, 0.12), (0.58, 0.28, 0.17), 0.025, 0.0, 5))
+    P.append(limb((0.05, 0.28, 0.14), (0.5, 0.3, 0.12), 0.03, 0.02))
     g = union(P)
     g = g - cone((0.62, 0, 0.395), (0.9, 0, 0.4), 0.03, 0.03, 8)                         # throat bore
     if dmg == "head":
