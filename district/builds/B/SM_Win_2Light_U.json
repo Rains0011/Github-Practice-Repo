@@ -1,0 +1,87 @@
+{
+ "id": "Win_2Light_U",
+ "group": "B",
+ "glb": "district/builds/B/SM_Win_2Light_U.glb",
+ "tris": 404,
+ "budget": 2500,
+ "bbox": [
+  [
+   0.901,
+   0.12,
+   0.601
+  ],
+  [
+   2.099,
+   0.22,
+   3.1267
+  ]
+ ],
+ "nodes": [
+  "SM_Win_2Light_U__M_Wood_Door",
+  "SM_Win_2Light_U__M_Stone_Trim_Carved"
+ ],
+ "checks": [
+  {
+   "name": "bbox vs opening",
+   "ok": true,
+   "detail": "bbox [0.901, 0.12, 0.601]..[2.099, 0.22, 3.127] expected [0.901, None, 0.601]..[2.099, None, 3.1270000000000002]"
+  },
+  {
+   "name": "one connected unit (wood)",
+   "ok": true,
+   "detail": "1 bodies"
+  },
+  {
+   "name": "one connected unit (stone)",
+   "ok": true,
+   "detail": "1 bodies"
+  },
+  {
+   "name": "frame front face y=0.12",
+   "ok": true,
+   "detail": "min y"
+  },
+  {
+   "name": "snap: insert inside its 3 m bay (neighbours meet wall-to-wall)",
+   "ok": true,
+   "detail": "x 0.901..2.099"
+  },
+  {
+   "name": "no wall intersection (Win_2Light_U)",
+   "ok": true,
+   "detail": "0.00e+00 m3 vs A GLB"
+  },
+  {
+   "name": "gap <= 5 mm to opening outline",
+   "ok": true,
+   "detail": "residual area 0.00e+00"
+  },
+  {
+   "name": "insert outline inside opening",
+   "ok": true,
+   "detail": "outside area 0.00e+00"
+  },
+  {
+   "name": "mullion width 0.10 (+-1cm incl overlap)",
+   "ok": true,
+   "detail": "0.100"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "404 / 2500"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y 0.120"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds",
+   "ok": true,
+   "detail": "min z 0.601"
+  }
+ ],
+ "all_pass": true,
+ "notes": "fit vs A GLB"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "Win_2Light_Glass_Broken_G",
+ "group": "B",
+ "glb": "district/builds/B/SM_Win_2Light_Glass_Broken_G.glb",
+ "tris": 132,
+ "budget": 600,
+ "bbox": [
+  [
+   0.961,
+   0.165,
+   1.861
+  ],
+  [
+   2.039,
+   0.175,
+   3.4397
+  ]
+ ],
+ "nodes": [
+  "SM_Win_2Light_Glass_Broken_G"
+ ],
+ "checks": [
+  {
+   "name": "glass inside frame plane (y in frame depth)",
+   "ok": true,
+   "detail": "y 0.165..0.175"
+  },
+  {
+   "name": "panes missing ~40%",
+   "ok": true,
+   "detail": "missing ['L1C1', 'L1C2', 'Rose'], jagged ['L0C0', 'L1C0']"
+  },
+  {
+   "name": "glass area < intact",
+   "ok": true,
+   "detail": "0.0080 < 0.0143"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "132 / 600"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y 0.165"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds",
+   "ok": true,
+   "detail": "min z 1.861"
+  }
+ ],
+ "all_pass": true,
+ "notes": "missing ['L1C1', 'L1C2', 'Rose']; jagged ['L0C0', 'L1C0']"
+}

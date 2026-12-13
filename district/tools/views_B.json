@@ -1,0 +1,112 @@
+{
+ "front": {
+  "title": "front ortho",
+  "eye": [
+   4.5,
+   -30,
+   4.7
+  ],
+  "at": [
+   4.5,
+   0,
+   4.7
+  ],
+  "fov": 30,
+  "ortho": 9.5,
+  "clay": false,
+  "shadow": 14,
+  "sunDir": [
+   -10,
+   -30,
+   40
+  ],
+  "sunTarget": [
+   6,
+   0,
+   5
+  ],
+  "bg": "#9aa0a8",
+  "hemi": 1.0
+ },
+ "close": {
+  "title": "3/4 close eye height",
+  "eye": [
+   -0.5,
+   -4.5,
+   2.6
+  ],
+  "at": [
+   2.2,
+   0,
+   2.6
+  ],
+  "fov": 55,
+  "shadow": 10,
+  "sunDir": [
+   -15,
+   -30,
+   35
+  ],
+  "sunTarget": [
+   3,
+   0,
+   3
+  ],
+  "bg": "#9aa0a8",
+  "hemi": 1.0
+ },
+ "close2": {
+  "title": "3/4 door+broken",
+  "eye": [
+   8,
+   -4.5,
+   2.6
+  ],
+  "at": [
+   4.8,
+   0,
+   2.8
+  ],
+  "fov": 55,
+  "shadow": 10,
+  "sunDir": [
+   15,
+   -30,
+   35
+  ],
+  "sunTarget": [
+   5,
+   0,
+   3
+  ],
+  "bg": "#9aa0a8",
+  "hemi": 1.0
+ },
+ "back": {
+  "title": "interior back",
+  "eye": [
+   4,
+   4.5,
+   3.5
+  ],
+  "at": [
+   4,
+   0,
+   3.5
+  ],
+  "fov": 70,
+  "shadow": 12,
+  "sunDir": [
+   0,
+   30,
+   40
+  ],
+  "sunTarget": [
+   4,
+   0,
+   3
+  ],
+  "bg": "#9aa0a8",
+  "hemi": 1.2
+ }
+}

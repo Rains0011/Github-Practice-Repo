@@ -1,0 +1,61 @@
+{
+ "id": "Win_2Light_Glass_G",
+ "group": "B",
+ "glb": "district/builds/B/SM_Win_2Light_Glass_G.glb",
+ "tris": 188,
+ "budget": 300,
+ "bbox": [
+  [
+   0.961,
+   0.165,
+   1.861
+  ],
+  [
+   2.039,
+   0.175,
+   4.028
+  ]
+ ],
+ "nodes": [
+  "SM_Win_2Light_Glass_G"
+ ],
+ "checks": [
+  {
+   "name": "glass inside frame plane (y in frame depth)",
+   "ok": true,
+   "detail": "y 0.165..0.175"
+  },
+  {
+   "name": "glass inside inner opening",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "glass thickness 0.01",
+   "ok": true,
+   "detail": "0.0100"
+  },
+  {
+   "name": "glass vs wall intersection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "188 / 300"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y 0.165"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds",
+   "ok": true,
+   "detail": "min z 1.861"
+  }
+ ],
+ "all_pass": true,
+ "notes": "7 panes: 2x3 lights + rose"
+}

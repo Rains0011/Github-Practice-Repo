@@ -1,0 +1,92 @@
+{
+ "id": "Door_Front_G",
+ "group": "B",
+ "glb": "district/builds/B/SM_Door_Front_G.glb",
+ "tris": 432,
+ "budget": 2500,
+ "bbox": [
+  [
+   0.901,
+   0.1,
+   1.001
+  ],
+  [
+   2.099,
+   0.22,
+   4.2267
+  ]
+ ],
+ "nodes": [
+  "SM_Door_Front_G__M_Wood_Door",
+  "SM_Door_Front_G__M_Iron_Wrought"
+ ],
+ "checks": [
+  {
+   "name": "bbox vs opening",
+   "ok": true,
+   "detail": "bbox [0.901, 0.1, 1.001]..[2.099, 0.22, 4.227] expected [0.901, None, 1.001]..[2.099, None, 4.226999999999999]"
+  },
+  {
+   "name": "one connected unit (wood)",
+   "ok": true,
+   "detail": "1 bodies"
+  },
+  {
+   "name": "each iron body fixed to the leaf (overlaps wood)",
+   "ok": true,
+   "detail": "4 bodies"
+  },
+  {
+   "name": "threshold at z=1.0",
+   "ok": true,
+   "detail": "min z"
+  },
+  {
+   "name": "transom bar at z=spring",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "min y >= 0.10 (recessed)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "snap: insert inside its 3 m bay (neighbours meet wall-to-wall)",
+   "ok": true,
+   "detail": "x 0.901..2.099"
+  },
+  {
+   "name": "no wall intersection (Door_Front_G)",
+   "ok": true,
+   "detail": "0.00e+00 m3 vs A GLB"
+  },
+  {
+   "name": "gap <= 5 mm to opening outline",
+   "ok": true,
+   "detail": "residual area 0.00e+00"
+  },
+  {
+   "name": "insert outline inside opening",
+   "ok": true,
+   "detail": "outside area 0.00e+00"
+  },
+  {
+   "name": "tri budget",
+   "ok": true,
+   "detail": "432 / 2500"
+  },
+  {
+   "name": "projection <= 0.25 m",
+   "ok": true,
+   "detail": "min y 0.100"
+  },
+  {
+   "name": "pivot: nothing below z=0 except roof/chimney embeds",
+   "ok": true,
+   "detail": "min z 1.001"
+  }
+ ],
+ "all_pass": true,
+ "notes": "fit vs A GLB"
+}
