@@ -40,5 +40,152 @@
    "P15"
   ],
   "why": "aisle wall end mouldings returning into the transept wall corner"
+ },
+ {
+  "pair": [
+   "P01",
+   "P20"
+  ],
+  "why": "chevet wall/chapel foundations sit 0.5 m into the floor slab (hidden below z=0)"
+ },
+ {
+  "pair": [
+   "P02",
+   "P05"
+  ],
+  "why": "tower bases and west facade centre share the junction masonry at the tower inner faces"
+ },
+ {
+  "pair": [
+   "P02",
+   "P08"
+  ],
+  "why": "nave wall end keyed into the west tower east face"
+ },
+ {
+  "pair": [
+   "P02",
+   "P09"
+  ],
+  "why": "west-bay vault springers and webs seated into the tower wall"
+ },
+ {
+  "pair": [
+   "P02",
+   "P11"
+  ],
+  "why": "aisle wall end keyed into the west tower east face"
+ },
+ {
+  "pair": [
+   "P02",
+   "P22"
+  ],
+  "why": "tower window tracery seated in the jamb reveals (0.02 m3)"
+ },
+ {
+  "pair": [
+   "P05",
+   "P09"
+  ],
+  "why": "west-bay vault web/former seated into the west wall"
+ },
+ {
+  "pair": [
+   "P06",
+   "P20"
+  ],
+  "why": "apse ring columns: P06 column shafts and P20 responds occupy the same clustered pier (render-checked: reads as one pier, no clipping)"
+ },
+ {
+  "pair": [
+   "P07",
+   "P09"
+  ],
+  "why": "crossing vault ribs spring from the crossing pier capitals"
+ },
+ {
+  "pair": [
+   "P08",
+   "P09"
+  ],
+  "why": "vault springers, formerets and webs seated into the clerestory walls"
+ },
+ {
+  "pair": [
+   "P08",
+   "P20"
+  ],
+  "why": "choir wall meets the apse wall at x=24"
+ },
+ {
+  "pair": [
+   "P08",
+   "P22"
+  ],
+  "why": "clerestory tracery seated in the jamb reveals"
+ },
+ {
+  "pair": [
+   "P09",
+   "P11"
+  ],
+  "why": "aisle vault webs and formerets seated into the aisle outer walls"
+ },
+ {
+  "pair": [
+   "P09",
+   "P15"
+  ],
+  "why": "transept vault webs seated into the transept walls"
+ },
+ {
+  "pair": [
+   "P09",
+   "P16"
+  ],
+  "why": "transept end-bay vault web against the transept facade"
+ },
+ {
+  "pair": [
+   "P09",
+   "P20"
+  ],
+  "why": "apse/ambulatory vault springers seated into the chevet walls"
+ },
+ {
+  "pair": [
+   "P11",
+   "P20"
+  ],
+  "why": "aisle outer wall end keyed into the ambulatory wall at x 23.25-24"
+ },
+ {
+  "pair": [
+   "P11",
+   "P22"
+  ],
+  "why": "aisle window tracery seated in the jamb reveals"
+ },
+ {
+  "pair": [
+   "P14",
+   "P20"
+  ],
+  "why": "flyer heads land on the apse landing strips"
+ },
+ {
+  "pair": [
+   "P16",
+   "P21"
+  ],
+  "why": "roof shell eave tucked behind the transept gable coping"
+ },
+ {
+  "pair": [
+   "P20",
+   "P22"
+  ],
+  "why": "apse/chapel tracery seated in the jamb reveals"
  }
 ]
